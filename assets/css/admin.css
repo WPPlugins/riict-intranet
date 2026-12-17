@@ -1,0 +1,7 @@
+/* RIICT Intranet – user management in wp-admin. */
+.riict-bu-count { font-size: 14px; font-weight: 400; color: #646970; }
+.riict-bu-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 20px; }
+.riict-bu-badge-self { background: #d1fae5; color: #065f46; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 600; margin-left: 8px; }
+.riict-bu-badge-role { background: #dbeafe; color: #1e40af; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 600; }
+.riict-bu-badge-abt { background: #f3e8ff; color: #7e22ce; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 600; margin-right: 4px; display: inline-block; margin-bottom: 2px; }
+.riict-bu-badge-warn { background: #fef3c7; color: #92400e; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 600; }

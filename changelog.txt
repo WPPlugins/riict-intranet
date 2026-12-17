@@ -1,0 +1,163 @@
+== RIICT Intranet – Changelog ==
+
+= 5.0.0 =
+* New: document templates with placeholders ({{Name}}; {{Datum}}, {{Benutzer}}, {{Abteilung}} and {{Titel}} are filled in automatically), assigned to a type, department and visibility; sample templates for a letter, an invoice and a memo are included.
+* New: Word-like editor – formatting bar, tab stops with ruler, header and footer, page breaks, calculating tables with formulas (also in English), number formats and AutoSum, slides with full-screen presentation, and opening Word (.docx), Excel (.xlsx/.csv) and PowerPoint (.pptx) files directly in the editor.
+* New: images from the computer (button or drag and drop, width and alignment), A4 print preview, a page per post type with [riict_arten_nav], button colours in the settings, and settings & documentation split into tabs.
+* New: global intranet search in the user widget (posts incl. content, templates, file names, people), notifications "New for me", and a keyboard-shortcut overview (? key).
+* New: login protection (2FA) – time-based codes with any authenticator app; devices can be trusted for 30 days; administrators can reset the protection in the WordPress profile.
+* Editions: Community (free) and Pro (licensed, key entered under Settings & documentation → License and verified offline). Everything that was free in 4.3 remains free in Community – including daily snapshots and the recycle bin, file preview, draw.io/DXF drawings, synchronisation between two sites and the emergency takeover of personal folders. The Pro license additionally unlocks the e-mail client (incl. drafts and absence note), chat, batch actions and share links in the file store, and notification mails for new posts.
+* Fixes and hardening from the internal 5.x line: login cookie detection, translatable editor labels, hardened path containment and REST permissions, bundled libraries pinned by manifest (version, licence, SHA256).
+
+= 4.3 =
+* All JavaScript and CSS is now loaded with wp_enqueue_script() / wp_enqueue_style() from assets/; texts are passed with wp_add_inline_script().
+* Synchronisation is limited to content: departments, roles and department memberships are no longer synchronised.
+* The drag-and-drop editor is integrated as riict_fpb_* (no separate copy of the Frontend Page Builder plugin any more).
+* Escaping: JSON in attributes, output of the editor content.
+* Requires WordPress 6.3.
+
+= 4.2 =
+* Fix: with classic themes the scripts are printed in place again (as up to 4.0). Since 4.1 they were only printed in the footer – with themes that do not call wp_footer() the editor, the draw.io editor, drag & drop and the file preview did not work, so posts could not be edited.
+* Form fields renamed so WordPress no longer reads them as query variables ("post_type" in the post form, "name" in the draw.io save request and the department/type forms). Such requests were answered as 404 and could be lost with redirect or caching plugins.
+* draw.io opens in the language of the site.
+
+= 4.1 =
+* WordPress Plugin Check: no errors or warnings left.
+* Late escaping of all output (esc_html, esc_attr, wp_kses with an allow list for intranet markup).
+* Nonce checks in every form handler, also in sub-handlers (sync settings, drawings) and in the custom login form.
+* Request data is unslashed and sanitized; read-only view parameters (tab, folder, filters) go through riict_query_*() helpers.
+* Survey fields sent by the form builder are sanitized field by field before they are stored.
+* Fix: the answer column of survey results was printed without escaping.
+* Uploads use wp_handle_upload() into the protected file store; file operations use WP_Filesystem (riict_fs_*()); large downloads are streamed.
+* LibreOffice conversion: lock without fopen()/flock().
+* Prepared SQL with placeholders for the post type list of the sync interface; table names are no longer interpolated from local variables.
+* No more JavaScript from CDNs: docx-preview, JSZip and libredwg-web (WebAssembly) are bundled in assets/vendor/. SheetJS and pptx-preview are replaced by a built-in reader (assets/js/office-lite.js) for XLSX, XLS, ODS, CSV and PPTX.
+* Inline scripts are added through wp_add_inline_script() and printed in the footer. Fixes broken JavaScript (&& turned into &#038;&#038;) with block themes.
+* Fix: departments set in the WordPress user profile were removed again by WordPress when the profile was saved.
+* Remaining German texts (login placeholders, PDF preview title, empty sheet, interval “alle … Minuten”) are now translatable.
+
+= 4.0 =
+* Internationalisation: all texts of the user interface, e-mails, admin pages and JavaScript messages are translatable (text domain `riict-intranet`).
+* English is now the base language. A complete German translation is included for de_DE, de_CH (with "ss" instead of "ß"), de_AT, de_DE_formal and de_CH_informal; sites running in German look as before.
+* `languages/riict-intranet.pot` as template for further translations (Loco Translate, Poedit or translate.wordpress.org).
+* Sentences with numbers use proper plural forms ("1 day" / "7 days").
+* Department and user page titles and department role names follow the site language ("Department: Sales" / "Abteilung: Verkauf"). On a German site nothing changes; on an English site user page titles are updated to "Employee: …" on the next profile change.
+* Error message of the DXF converter in English.
+
+= 3.9 =
+* Backend menu unified: "News & Berichte" no longer has its own top-level menu; it is listed under "RIICT Intranet" together with "Neuer News-Beitrag" and "News-Kategorien".
+* New: drawings with draw.io. "Neue Zeichnung" in the file browser creates a drawing; `.drawio` files open in the editor and are saved directly in the file store.
+* New: DWG/DXF preview with "In draw.io bearbeiten" and "Als .drawio ablegen" (layers stay layers, blocks become groups).
+* Without write permission, drawings open read-only.
+* New allowed file types: drawio, dxf, dwg.
+* New setting for a self-hosted draw.io instance.
+
+= 3.8 =
+* New: file preview in the file browser. Clicking a file opens a preview instead of downloading it (download button next to it; Ctrl/Cmd+click downloads).
+* Images (JPG, PNG, GIF, WebP, BMP) with arrow-key navigation, PDF, text.
+* Word (DOCX), spreadsheets (XLSX, XLS, ODS, CSV, with sheet tabs), PowerPoint (PPTX) and OpenDocument text (ODT) in the browser.
+* DOC, PPT, ODP and RTF through LibreOffice on the server (detected automatically). With LibreOffice, all office documents are converted to PDF and cached.
+* Preview also works for previous versions and in the recycle bin.
+* New settings "Dateivorschau" and optional LibreOffice path.
+* BMP added as allowed file type.
+
+= 3.7 =
+* New: two-way synchronisation with a second intranet site on another server (frontend admin → tab "Sync").
+* Synchronised: documents, news, form answers (with categories, attached files and featured images), departments, types, department memberships and the complete file store.
+* User accounts are not transferred; users and personal folders are matched by e-mail address (e.g. LDAP).
+* Conflicts: for posts the newer version wins; for files the older version is kept as a conflict copy; a change wins over a deletion; deletions go to the partner's recycle bin.
+* Security: each site only pulls changes, the interface is read-only, all requests are signed (HMAC-SHA256, timestamp, one-time nonce).
+* Changes are announced to the partner immediately; additionally a regular sync every 5–60 minutes.
+
+= 3.6 =
+* Renamed to "RIICT Intranet" (folder `riict-intranet`, main file `riict-intranet.php`).
+* All data is kept (settings, posts, departments, file store).
+
+= 3.5 =
+* New: previous versions ("shadow copies") – the state of the file store is saved every night, retention 1–14 days.
+* New: recycle bin – deleted files and folders can be restored within the same period, including files uploaded on the same day.
+* New: "Aktuell / Papierkorb / Früherer Stand" switch in the file browser with restore button and download of old versions. Nothing is ever overwritten.
+* Snapshots use hard links; unchanged files take no extra space.
+* New: frontend admin → "Ordner": list of snapshots and "Jetzt Sicherung erstellen".
+* Personal folders stay private in previous versions as well.
+* Forms are saved atomically; the form list only scans department folders.
+
+= 3.4 =
+* New: drag-and-drop block editor (Frontend Page Builder 2.6.0) for documents and news in the frontend form. A separately installed "Frontend Page Builder" plugin takes precedence.
+* New: setting to switch back to the classic editor.
+* Existing posts are converted to a text block when edited.
+* Single views render page-builder content with its own styles.
+* In the backend, page-builder content opens in text mode with a link to edit it in the frontend.
+* Fix: news could not be edited through the document form page.
+* Fix: excerpts in cards no longer show editor-only elements.
+
+= 3.3 =
+* Fix: files and folders could be uploaded into departments the user does not belong to. Department folders are now only accessible to members; administrators only if "Administratoren sehen die Dateiablage aller Abteilungen" is enabled.
+* Fix: department membership is checked directly against the user's roles.
+* Fix: users could assign departments to themselves in their WordPress profile.
+* Fix: every file of a folder upload is checked individually.
+* New: drag-and-drop upload of files and whole folders (including subfolders); large uploads are split automatically.
+* New: "Formulare" link in the sidebar filter.
+* New: sidebar filter, department submenu and department navigation only show departments the user may access.
+* Protection against the plugin being loaded twice (shows the paths of both copies).
+
+= 3.2 =
+* Fix: "cookies are blocked" on the first login attempt – the test cookie is now set by the custom login page, which is no longer cached.
+* New: forms can be created by editors by default (configurable: administrators / editors / everyone).
+* New: administrators no longer have access to personal folders. Emergency access through the frontend admin panel – time-limited, with a reason, logged and optionally reported to the user by e-mail.
+* New: upload of complete folders including subfolders (migration).
+* New: optional "open in Office" links (Office URI scheme) for Word, Excel and PowerPoint files.
+
+= 3.1 =
+* New: file store on every department page (virtual directory with subfolders).
+* New: automatic page per user with profile, own posts and personal file store.
+* New: shortcodes `[riict_user_page]`, `[riict_user_page_link]`, `[riict_benutzer_liste]`.
+* New: attribute `root` for `[riict_folders]`.
+* New: tab "Seiten" in the frontend admin panel and button "Fehlende Seiten & Ordner jetzt erzeugen".
+* New: file store locked with .htaccess, delivery only after a permission check.
+* Fix: subfolders in the file store were not reachable.
+* Fix: fatal error in the frontend admin tab "Umfragen".
+* Fix: department page and folder were not created when adding a department.
+* Fix: login redirect failed because wp_signon() ran after output had started.
+* Fix: search hid normal pages and posts.
+* Fix: users in several departments only saw content of one department.
+* Fix: private posts could appear in lists as draft or trash.
+* Fix: the department role stayed with users after deleting a department.
+* Fix: settings overwrote each other when saved.
+* Fix: SVG upload removed; upload errors and file types are checked correctly.
+* Fix: forms were saved in the root folder without a department.
+* Fix: form slugs were not protected against directory traversal.
+* Fix: answers could be sent to forms of other departments.
+* Fix: deleting a user also deleted their documents and posts.
+* Fix: an administrator took over the authorship of posts when editing them.
+* Fix: backslashes in title and content (missing wp_unslash).
+* Fix: department roles could be set as primary role.
+* Fix: deleting a role in the backend did not remove the department page and folder.
+* Fix: time zone in the file list, CSS class typo, several escaping issues.
+
+= 3.0 =
+* Complete restructuring as a modular plugin.
+* Custom login page with password toggle.
+* Frontend admin panel with tabs (settings, departments, types, users).
+* User management in frontend and backend.
+* Visibility levels: public, all employees, department, private.
+* Sidebar widgets for filters and user info.
+* User bar with navigation and logout.
+* WordPress admin bar only for administrators.
+* Configurable public pages.
+* Role management in the backend.
+* Improved redirect after saving.
+* Automatic permalink flush on activation and update.
+
+= 2.1 =
+* Page selection instead of path settings.
+* Shortcode documentation in the settings.
+
+= 2.0 =
+* Custom types ("Arten").
+* Departments as roles.
+* Access restriction by department.
+* Frontend form with file upload.
+
+= 1.0 =
+* Initial version: document post type, frontend form, basic protection.

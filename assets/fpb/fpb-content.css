@@ -1,0 +1,141 @@
+/* ==================================================================
+   Inhalt (Editor UND Ausgabe) – damit beides gleich aussieht.
+   Alle Regeln hängen an .fpb-widget, funktionieren also auch, wenn der
+   gespeicherte Inhalt ohne Wrapper ausgegeben wird.
+   ================================================================== */
+.fpb-content{font-family:inherit;}
+.fpb-content::after{content:"";display:table;clear:both;}
+.fpb-widget{position:relative;padding:12px 14px;margin:2px;border-radius:2px;box-sizing:border-box;}
+.fpb-widget *{box-sizing:border-box;}
+
+.fpb-widget .fpb-w-heading{font-weight:700;line-height:1.25;margin:0;padding:0;font-family:inherit;letter-spacing:normal;text-transform:none;}
+.fpb-widget h1.fpb-w-heading{font-size:34px;}
+.fpb-widget h2.fpb-w-heading{font-size:28px;}
+.fpb-widget h3.fpb-w-heading{font-size:22px;}
+.fpb-widget h4.fpb-w-heading{font-size:18px;}
+
+.fpb-widget .fpb-w-text{font-size:15px;line-height:1.7;margin:0;}
+.fpb-widget .fpb-w-text p{margin:0 0 .75em 0;padding:0;}
+.fpb-widget .fpb-w-text ul,.fpb-widget .fpb-w-text ol{margin:0 0 .75em 0;padding-left:22px;}
+.fpb-widget .fpb-w-text li{margin-bottom:2px;}
+.fpb-widget .fpb-w-text > :last-child{margin-bottom:0;}
+.fpb-widget .fpb-w-text a,.fpb-widget .fpb-w-list a,.fpb-widget .fpb-w-group-text a,.fpb-widget .fpb-w-quote a,.fpb-widget .fpb-w-table a{color:var(--fpb-accent,#ee3b6c);text-decoration:underline;}
+
+.fpb-widget .fpb-w-button{display:inline-block;padding:11px 22px;border-radius:4px;background:var(--fpb-accent,#ee3b6c);color:#fff;font-size:14px;font-weight:600;text-decoration:none;}
+.fpb-widget .fpb-w-image{max-width:100%;height:auto;display:block;}
+.fpb-widget .fpb-w-image-placeholder{background:#f1f2f4;border:1px dashed #c9cdd3;border-radius:3px;padding:48px 20px;text-align:center;color:#9a9ea5;font-size:13px;}
+.fpb-widget .fpb-w-image-placeholder svg{stroke:currentColor;}
+.fpb-widget .fpb-w-divider{border:none;border-top:2px solid #dfe2e6;margin:0;height:0;background:none;}
+.fpb-widget .fpb-w-spacer{width:100%;}
+.fpb-widget .fpb-w-icon-box{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center;}
+.fpb-widget .fpb-w-icon-circle{width:50px;height:50px;border-radius:50%;background:var(--fpb-accent-soft,rgba(238,59,108,.15));display:flex;align-items:center;justify-content:center;color:var(--fpb-accent,#ee3b6c);}
+.fpb-widget .fpb-w-icon-circle svg{width:24px;height:24px;stroke:currentColor;fill:none;}
+.fpb-widget .fpb-w-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.fpb-widget .fpb-w-col-drop{min-height:70px;border:1px dashed #c9cdd3;border-radius:3px;padding:10px;font-size:12px;color:#9a9ea5;}
+
+.fpb-widget .fpb-w-list{margin:0;padding-left:22px;font-size:15px;line-height:1.7;}
+.fpb-widget .fpb-w-list li{margin-bottom:4px;}
+
+.fpb-widget .fpb-w-grouplist{display:flex;flex-direction:column;gap:14px;}
+.fpb-widget .fpb-w-group-item{display:flex;gap:12px;align-items:flex-start;position:relative;}
+.fpb-widget .fpb-w-group-icon{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--fpb-accent-soft,rgba(238,59,108,.15));display:flex;align-items:center;justify-content:center;color:var(--fpb-accent,#ee3b6c);}
+.fpb-widget .fpb-w-group-icon svg{width:17px;height:17px;stroke:currentColor;fill:none;}
+.fpb-widget .fpb-w-group-body{flex:1;min-width:0;}
+.fpb-widget .fpb-w-group-title{font-size:14.5px;font-weight:700;margin:0 0 2px 0;}
+.fpb-widget .fpb-w-group-text{font-size:13.5px;line-height:1.55;color:#5b5f66;}
+.fpb-widget .fpb-w-group-del{position:absolute;top:0;right:0;width:18px;height:18px;border:none;background:transparent;color:#c1c5cb;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;}
+.fpb-widget .fpb-w-group-del:hover{color:#e5484d;}
+.fpb-widget .fpb-w-group-del svg{stroke:currentColor;}
+.fpb-widget .fpb-w-group-add{margin-top:2px;border:1px dashed #c9cdd3;border-radius:4px;background:transparent;color:#7a7f87;font-size:12px;padding:6px 10px;cursor:pointer;align-self:flex-start;}
+.fpb-widget .fpb-w-group-add:hover{border-color:var(--fpb-accent,#ee3b6c);color:var(--fpb-accent,#ee3b6c);}
+
+.fpb-widget .fpb-w-yesno{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:20px;font-size:13.5px;font-weight:700;}
+.fpb-widget .fpb-w-yesno svg{stroke:currentColor;fill:none;}
+.fpb-widget .fpb-w-yesno[data-value="ja"]{background:#e3f6e8;color:#1e7d3a;}
+.fpb-widget .fpb-w-yesno[data-value="nein"]{background:#fbe6e7;color:#c62839;}
+
+/* Zitat (2.5) */
+.fpb-widget .fpb-w-quote-box{margin:0;padding:0;}
+.fpb-widget .fpb-w-quote{margin:0;padding:4px 0 4px 18px;border:none;border-left:4px solid var(--fpb-accent,#ee3b6c);font-size:17px;line-height:1.6;font-style:italic;color:#3a3d42;background:none;quotes:none;}
+.fpb-widget .fpb-w-quote::before,.fpb-widget .fpb-w-quote::after{content:none;}
+.fpb-widget .fpb-w-quote-cite{margin:8px 0 0 0;padding-left:22px;font-size:13px;font-style:normal;color:#7a7f87;}
+.fpb-widget .fpb-w-quote-cite:not(:empty)::before{content:"— ";}
+
+/* Code (2.5) */
+.fpb-widget .fpb-w-code{margin:0;padding:14px 16px;border:none;border-radius:6px;background:#1e2126;color:#e6e8eb;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;tab-size:2;min-height:1.6em;}
+
+/* Tabelle (2.6) */
+.fpb-widget .fpb-w-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.fpb-widget .fpb-w-table{width:100%;border-collapse:collapse;border-spacing:0;font-size:14px;line-height:1.5;margin:0;border:none;background:none;}
+.fpb-widget .fpb-w-table th,.fpb-widget .fpb-w-table td{padding:8px 10px;text-align:left;vertical-align:top;border:0;min-width:64px;background:none;}
+.fpb-widget .fpb-w-table th{font-weight:700;background:#f3f4f6;}
+.fpb-widget .fpb-tbl-lines th,.fpb-widget .fpb-tbl-lines td{border-bottom:1px solid #e3e5e8;}
+.fpb-widget .fpb-tbl-lines thead th{border-bottom:2px solid #d0d3d8;}
+.fpb-widget .fpb-tbl-grid th,.fpb-widget .fpb-tbl-grid td{border:1px solid #d7dadf;}
+.fpb-widget .fpb-tbl-none th,.fpb-widget .fpb-tbl-none td{border:0;}
+.fpb-widget .fpb-tbl-striped tbody tr:nth-child(even) td{background:#f7f8f9;}
+
+/* Nur im Editor nötige Teile in der Ausgabe ausblenden */
+:not(.fpb-page) > .fpb-widget .fpb-w-group-add,
+:not(.fpb-page) > .fpb-widget .fpb-w-group-del,
+:not(.fpb-page) > .fpb-widget .fpb-w-image-placeholder,
+:not(.fpb-page) > .fpb-widget .fpb-w-quote-cite:empty,
+.fpb-content:not(.fpb-page) .fpb-table-bar,
+.fpb-content:not(.fpb-page) .fpb-widget-toolbar{display:none;}
+
+/* Schmale Bildschirme: im Editor und in der Ausgabe gleich */
+@media (max-width:782px){
+  .fpb-widget{padding:10px 8px;}
+  .fpb-widget h1.fpb-w-heading{font-size:28px;}
+  .fpb-widget h2.fpb-w-heading{font-size:23px;}
+  .fpb-widget h3.fpb-w-heading{font-size:19px;}
+  .fpb-widget h4.fpb-w-heading{font-size:17px;}
+  .fpb-widget .fpb-w-columns{grid-template-columns:1fr;gap:12px;}
+  .fpb-widget .fpb-w-image-placeholder{padding:32px 16px;}
+}
+
+/* Druck und PDF */
+@media print{
+  .fpb-widget{break-inside:avoid;page-break-inside:avoid;}
+  .fpb-widget[data-type="text"],.fpb-widget[data-type="table"],.fpb-widget[data-type="code"],.fpb-widget[data-type="list"]{break-inside:auto;page-break-inside:auto;}
+  .fpb-widget[data-type="heading"]{break-after:avoid;page-break-after:avoid;}
+  .fpb-widget .fpb-w-table-wrap{overflow:visible;}
+  .fpb-widget .fpb-w-table thead{display:table-header-group;}
+  .fpb-widget .fpb-w-table tr{break-inside:avoid;page-break-inside:avoid;}
+  .fpb-widget .fpb-w-code{white-space:pre-wrap;}
+  .fpb-widget,.fpb-widget *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .fpb-widget .fpb-w-group-add,.fpb-widget .fpb-w-group-del,.fpb-widget .fpb-w-image-placeholder,.fpb-widget-toolbar,.fpb-table-bar{display:none !important;}
+}
+/* Bilder mit einstellbarer Breite (RIICT Intranet) */
+.fpb-widget .fpb-w-image-frame{display:inline-block;position:relative;max-width:100%;vertical-align:top;line-height:0;}
+.fpb-widget .fpb-w-image-frame .fpb-w-image{width:100%;max-width:100%;height:auto;display:block;}
+/* Tabulatoren, Seitenumbruch, Kopf-/Fusszeile (RIICT Intranet) */
+.fpb-tab{display:inline-block;white-space:pre;overflow:hidden;vertical-align:baseline;line-height:1;height:1em;min-width:.1mm;}
+.fpb-widget .fpb-w-pagebreak{height:0;border-top:1px dashed #c9cdd3;margin:6px 0;}
+.fpb-w-inline-image{max-width:100%;height:auto;}
+.riict-doc-header,.riict-doc-footer{border-color:#e2e8f0;border-style:solid;border-width:0;color:#334155;font-size:.92em;}
+.riict-doc-header{border-bottom-width:1px;margin-bottom:1.2em;padding-bottom:.6em;}
+.riict-doc-footer{border-top-width:1px;margin-top:1.6em;padding-top:.6em;}
+@media print{
+  .fpb-widget .fpb-w-pagebreak{border:0;margin:0;break-after:page;page-break-after:always;}
+}
+
+/* ===== 4.6: calculating tables and slides ===== */
+.fpb-cell-err{color:#c62828;}
+.fpb-w-table td[data-nf],.fpb-w-table td[data-f],.fpb-w-table th[data-f]{white-space:nowrap;}
+.fpb-w-table.fpb-tbl-calc td,.fpb-w-table.fpb-tbl-calc th{padding:4px 8px;}
+.fpb-w-slide{position:relative;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;background:#fff;border:1px solid #d7dadf;box-sizing:border-box;line-height:1.2;color:#1c1d21;font-size:2.5cqw;}
+.fpb-w-slide .fpb-sl-bg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;z-index:0;max-width:none;}
+.fpb-w-slide .fpb-sl-item{position:absolute;box-sizing:border-box;z-index:1;}
+.fpb-w-slide .fpb-sl-text{outline:none;padding:.7cqw 1.1cqw;box-sizing:border-box;width:100%;overflow-wrap:break-word;}
+.fpb-w-slide .fpb-sl-text p{margin:0;line-height:1.2;}
+.fpb-w-slide .fpb-sl-text ul,.fpb-w-slide .fpb-sl-text ol{margin:0;padding-left:1.4em;}
+.fpb-w-slide .fpb-sl-text li{margin:.35em 0;line-height:1.2;}
+.fpb-w-slide .fpb-sl-pic img{display:block;width:100%;height:100%;object-fit:fill;max-width:none;margin:0;}
+.fpb-w-slide .fpb-sl-table{width:100%;height:100%;border-collapse:collapse;font-size:1.7cqw;}
+.fpb-w-slide .fpb-sl-table td{border:1px solid #fff;padding:.5cqw .8cqw;background:#e8ecf4;vertical-align:middle;}
+.fpb-w-slide .fpb-sl-table p{margin:0;}
+.fpb-content .fpb-widget[data-type="slide"]{margin:0 0 14px;}
+@media print{
+  .fpb-widget[data-type="slide"]{break-inside:avoid;page-break-inside:avoid;}
+}

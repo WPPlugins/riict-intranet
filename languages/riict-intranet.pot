@@ -1,0 +1,6003 @@
+# Copyright (C) 2026 Reto Ineichen
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: RIICT Intranet 5.0.0\n"
+"Report-Msgid-Bugs-To: https://rineichen.ch\n"
+"POT-Creation-Date: 2026-11-25 12:00+0000
+"
+"PO-Revision-Date: 2026-11-29 12:00+0000
+"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: riict-intranet\n"
+
+#: riict-intranet.php:59
+msgid "(could not be determined)"
+msgstr ""
+
+#: riict-intranet.php:62
+msgid "RIICT Intranet is installed twice."
+msgstr ""
+
+#: riict-intranet.php:63
+msgid "Active (version"
+msgstr ""
+
+#: riict-intranet.php:64
+msgid "Skipped:"
+msgstr ""
+
+#: riict-intranet.php:65
+msgid "So the copy named above is running, not the skipped one."
+msgstr ""
+
+#: riict-intranet.php:66
+msgid "Please remove the extra copy (plugin list, folder"
+msgstr ""
+
+#: riict-intranet.php:66
+msgid "or by FTP)."
+msgstr ""
+
+#: includes/abteilung-pages.php:40 includes/frontend-admin.php:227 includes/settings.php:395 includes/templates.php:742
+msgid "Department:"
+msgstr ""
+
+#: includes/abteilung-pages.php:141
+msgid "This department no longer exists."
+msgstr ""
+
+#: includes/abteilung-pages.php:208 includes/user-pages.php:250
+msgid "🌐 Public"
+msgstr ""
+
+#: includes/abteilung-pages.php:209 includes/frontend-form.php:345 includes/mail.php:1219 includes/meta-boxes.php:103 includes/templates.php:171 includes/templates.php:194
+msgid "👥 All employees"
+msgstr ""
+
+#: includes/abteilung-pages.php:210 includes/user-pages.php:252
+msgid "🏢 Department"
+msgstr ""
+
+#: includes/abteilung-pages.php:211 includes/templates.php:187 includes/user-pages.php:253
+msgid "🔒 Private"
+msgstr ""
+
+#: includes/abteilung-pages.php:221
+msgid "articles ·"
+msgstr ""
+
+#: includes/abteilung-pages.php:222 includes/art-pages.php:303 includes/settings.php:1070 includes/settings.php:1075 includes/settings.php:1080 includes/settings.php:1085
+msgid "Forms"
+msgstr ""
+
+#: includes/abteilung-pages.php:223
+msgid "items in the file store"
+msgstr ""
+
+#: includes/abteilung-pages.php:229 includes/abteilung-pages.php:236 includes/art-pages.php:285 includes/frontend-admin.php:91 includes/sidebar-filter.php:157 includes/survey-builder.php:807
+msgid "📋 Forms"
+msgstr ""
+
+#: includes/abteilung-pages.php:230 includes/abteilung-pages.php:264
+msgid "📄 Articles"
+msgstr ""
+
+#: includes/abteilung-pages.php:231 includes/abteilung-pages.php:313 includes/folder-system.php:980 includes/folder-system.php:1125 includes/folder-versions.php:628
+msgid "📂 File store"
+msgstr ""
+
+#: includes/abteilung-pages.php:247 includes/survey-builder.php:824
+msgid "questions ·"
+msgstr ""
+
+#: includes/abteilung-pages.php:248 includes/survey-builder.php:67 includes/survey-builder.php:825 includes/survey-builder.php:1041 includes/survey-builder.php:1119
+msgid "Answers"
+msgstr ""
+
+#: includes/abteilung-pages.php:255 includes/survey-builder.php:832
+msgid "✏️ Fill in"
+msgstr ""
+
+#: includes/abteilung-pages.php:267
+msgid "No published articles in this department yet."
+msgstr ""
+
+#: includes/abteilung-pages.php:296 includes/backend-users.php:507
+msgid "Unknown"
+msgstr ""
+
+#: includes/abteilung-pages.php:300 includes/user-pages.php:339
+msgid "👁️ View"
+msgstr ""
+
+#: includes/abteilung-pages.php:302 includes/user-pages.php:341
+msgid "⬇️ File"
+msgstr ""
+
+#: includes/abteilung-pages.php:317
+msgid "The file store of this department is only visible to its members."
+msgstr ""
+
+#: includes/art-pages.php:275 includes/sidebar-filter.php:137
+msgid "📄 All posts"
+msgstr ""
+
+#: includes/art-pages.php:289 includes/frontend-display.php:102 includes/sidebar-filter.php:163
+msgid "📑 Templates"
+msgstr ""
+
+#: includes/art-pages.php:303
+msgid "Templates"
+msgstr ""
+
+#: includes/art-pages.php:303
+msgid "All posts"
+msgstr ""
+
+#: includes/assets.php:185
+msgid "No write permission in this folder."
+msgstr ""
+
+#: includes/assets.php:186 includes/folder-system.php:892 includes/frontend-admin.php:125 includes/settings.php:539
+msgid "Please enter a name."
+msgstr ""
+
+#: includes/assets.php:187
+msgid "Invalid drawing."
+msgstr ""
+
+#: includes/assets.php:188
+msgid "The drawing is too large."
+msgstr ""
+
+#: includes/assets.php:189 includes/assets.php:265 includes/folder-system.php:896 includes/mail.php:1645 includes/mail.php:1688
+msgid "Folder not found."
+msgstr ""
+
+#: includes/assets.php:190 includes/assets.php:194
+msgid "Saving failed."
+msgstr ""
+
+#: includes/assets.php:191
+msgid "draw.io – "
+msgstr ""
+
+#: includes/assets.php:192 includes/assets.php:197 includes/assets.php:201
+msgid "Drawing"
+msgstr ""
+
+#: includes/assets.php:193
+msgid "Drawing.drawio"
+msgstr ""
+
+#: includes/assets.php:195
+msgid "Saved: "
+msgstr ""
+
+#: includes/assets.php:196
+msgid "The drawing was not saved: "
+msgstr ""
+
+#: includes/assets.php:198
+msgid "View only – changes cannot be saved here."
+msgstr ""
+
+#: includes/assets.php:199
+msgid "The drawing could not be loaded: "
+msgstr ""
+
+#: includes/assets.php:200
+msgid "Name of the new drawing:"
+msgstr ""
+
+#: includes/assets.php:202
+msgid "Converter could not be loaded"
+msgstr ""
+
+#: includes/assets.php:203
+msgid "LibreDWG module incomplete"
+msgstr ""
+
+#: includes/assets.php:204
+msgid "Reading DWG … LibreDWG is loaded the first time (approx. 10 MB)."
+msgstr ""
+
+#: includes/assets.php:205
+msgid "LibreDWG could not convert the file. Tip: convert it to DXF with the ODA File Converter."
+msgstr ""
+
+#: includes/assets.php:206
+msgid "no drawable elements found in model space"
+msgstr ""
+
+#: includes/assets.php:207
+msgid " elements · "
+msgstr ""
+
+#: includes/assets.php:208
+msgid " layers · "
+msgstr ""
+
+#: includes/assets.php:209
+msgid " groups"
+msgstr ""
+
+#: includes/assets.php:210
+msgid "Not converted: "
+msgstr ""
+
+#: includes/assets.php:211
+msgid "✏️ Edit in draw.io"
+msgstr ""
+
+#: includes/assets.php:212
+msgid "👁️ View in draw.io"
+msgstr ""
+
+#: includes/assets.php:213 includes/assets.php:215
+msgid "💾 Save as .drawio"
+msgstr ""
+
+#: includes/assets.php:214
+msgid "Saving …"
+msgstr ""
+
+#: includes/assets.php:228
+msgid "Previous image (←)"
+msgstr ""
+
+#: includes/assets.php:229
+msgid "Next image (→)"
+msgstr ""
+
+#: includes/assets.php:230 includes/assets.php:235
+msgid "📝 Open in Office"
+msgstr ""
+
+#: includes/assets.php:231 includes/assets.php:234 includes/frontend-display.php:193
+msgid "⬇️ Download"
+msgstr ""
+
+#: includes/assets.php:232
+msgid "Close (Esc)"
+msgstr ""
+
+#: includes/assets.php:233 includes/mail.php:1166
+msgid "Loading …"
+msgstr ""
+
+#: includes/assets.php:236
+msgid "PDF preview"
+msgstr ""
+
+#: includes/assets.php:237
+msgid "Creating preview …"
+msgstr ""
+
+#: includes/assets.php:238
+msgid "no PDF preview"
+msgstr ""
+
+#: includes/assets.php:239
+msgid "The image could not be displayed."
+msgstr ""
+
+#: includes/assets.php:240
+msgid "Reading drawing …"
+msgstr ""
+
+#: includes/assets.php:241
+msgid "Drawing module not loaded"
+msgstr ""
+
+#: includes/assets.php:242
+msgid "No preview could be created for this file."
+msgstr ""
+
+#: includes/assets.php:243
+msgid "This format ("
+msgstr ""
+
+#: includes/assets.php:244
+msgid ") cannot be previewed in the browser. With LibreOffice on the server, these files can be displayed as well."
+msgstr ""
+
+#: includes/assets.php:245
+msgid "There is no preview for this file type."
+msgstr ""
+
+#: includes/assets.php:246
+msgid "The preview could not be displayed ("
+msgstr ""
+
+#: includes/assets.php:247
+msgid "Empty sheet"
+msgstr ""
+
+#. translators: %d: number of rows
+#: includes/assets.php:249
+#, php-format
+msgid "Only the first %d rows are shown – download the file for all data."
+msgstr ""
+
+#. translators: %d: number of rows
+#: includes/assets.php:250
+msgid "not a valid ODT file"
+msgstr ""
+
+#: includes/assets.php:251
+msgid "no text content found"
+msgstr ""
+
+#: includes/assets.php:262
+msgid " files ("
+msgstr ""
+
+#: includes/assets.php:263
+msgid "Please select a folder first."
+msgstr ""
+
+#: includes/assets.php:264 includes/folder-system.php:887 includes/folder-system.php:1060
+msgid "No permission for this folder."
+msgstr ""
+
+#: includes/assets.php:266
+msgid "No files received."
+msgstr ""
+
+#: includes/assets.php:267 includes/assets.php:273 includes/folder-system.php:891
+msgid "Error while uploading."
+msgstr ""
+
+#: includes/assets.php:268
+msgid " file(s) uploaded"
+msgstr ""
+
+#: includes/assets.php:269
+msgid " skipped"
+msgstr ""
+
+#: includes/assets.php:270
+msgid ". Reloading page …"
+msgstr ""
+
+#: includes/assets.php:271
+msgid "Uploading … "
+msgstr ""
+
+#: includes/assets.php:272
+msgid "Upload aborted."
+msgstr ""
+
+#: includes/assets.php:274
+msgid "No matching files found."
+msgstr ""
+
+#: includes/assets.php:285
+msgid "Select document"
+msgstr ""
+
+#: includes/assets.php:286
+msgid "Set as file"
+msgstr ""
+
+#: includes/assets.php:297
+msgid "✅ Copied"
+msgstr ""
+
+#: includes/assets.php:298 includes/survey-builder.php:835
+msgid "🔗 Share"
+msgstr ""
+
+#: includes/assets.php:310 includes/assets.php:325 includes/assets.php:326 includes/survey-builder.php:306
+msgid "New field"
+msgstr ""
+
+#: includes/assets.php:311 includes/backend-users.php:337 includes/frontend-admin.php:671 includes/frontend-admin.php:726 includes/mail.php:1008 includes/survey-builder.php:90
+msgid "🗑️ Delete"
+msgstr ""
+
+#: includes/assets.php:312 includes/folder-system.php:1380 includes/frontend-form.php:322 includes/mail.php:1216 includes/meta-boxes.php:77 includes/survey-builder.php:312
+msgid "Type"
+msgstr ""
+
+#: includes/assets.php:313 includes/survey-builder.php:323
+msgid "Question/text"
+msgstr ""
+
+#: includes/assets.php:314
+msgid "Enter question..."
+msgstr ""
+
+#: includes/assets.php:315 includes/survey-builder.php:329
+msgid "Help text"
+msgstr ""
+
+#: includes/assets.php:316
+msgid "e.g. Please fill in"
+msgstr ""
+
+#: includes/assets.php:317 includes/survey-builder.php:334
+msgid "Placeholder"
+msgstr ""
+
+#: includes/assets.php:318
+msgid "e.g. Enter text"
+msgstr ""
+
+#: includes/assets.php:319 includes/survey-builder.php:341
+msgid "Required"
+msgstr ""
+
+#: includes/assets.php:320 includes/survey-builder.php:348
+msgid "Options (one per line)"
+msgstr ""
+
+#: includes/assets.php:321
+msgid "Option 1\nOption 2\nOption 3"
+msgstr ""
+
+#: includes/assets.php:324
+msgid "Really remove this field?"
+msgstr ""
+
+#: includes/backend-users.php:11 includes/backend-users.php:228 includes/frontend-admin.php:763
+msgid "Manage users"
+msgstr ""
+
+#: includes/backend-users.php:12 includes/backend-users.php:372 includes/folder-system.php:1443 includes/settings.php:1020 includes/settings.php:1025 includes/settings.php:1030
+msgid "User"
+msgstr ""
+
+#: includes/backend-users.php:190
+msgid "User has been created."
+msgstr ""
+
+#: includes/backend-users.php:191
+msgid "User has been updated."
+msgstr ""
+
+#: includes/backend-users.php:192
+msgid "User has been deleted."
+msgstr ""
+
+#: includes/backend-users.php:193
+msgid "Role has been deleted."
+msgstr ""
+
+#: includes/backend-users.php:194 includes/frontend-admin.php:128
+msgid "Please enter username, e-mail and password."
+msgstr ""
+
+#: includes/backend-users.php:195
+msgid "This username already exists."
+msgstr ""
+
+#: includes/backend-users.php:196
+msgid "This e-mail address is already in use."
+msgstr ""
+
+#: includes/backend-users.php:197 includes/frontend-admin.php:131
+msgid "The password must have at least 6 characters."
+msgstr ""
+
+#: includes/backend-users.php:198
+msgid "Error while creating the user."
+msgstr ""
+
+#: includes/backend-users.php:199
+msgid "User not found."
+msgstr ""
+
+#: includes/backend-users.php:200
+msgid "Error while updating."
+msgstr ""
+
+#: includes/backend-users.php:201 includes/frontend-admin.php:132
+msgid "You cannot delete your own account."
+msgstr ""
+
+#: includes/backend-users.php:202
+msgid "This role is still assigned to users. Remove the assignment first."
+msgstr ""
+
+#: includes/backend-users.php:203
+msgid "This role cannot be deleted. Only department roles can be deleted here."
+msgstr ""
+
+#: includes/backend-users.php:220 includes/backend-users.php:414 includes/folder-system.php:1506
+msgid "Administrator"
+msgstr ""
+
+#: includes/backend-users.php:221 includes/backend-users.php:415 includes/frontend-admin.php:757 includes/frontend-admin.php:875 includes/settings.php:718
+msgid "Editor"
+msgstr ""
+
+#: includes/backend-users.php:222 includes/backend-users.php:416 includes/frontend-admin.php:758 includes/frontend-admin.php:876 includes/templates.php:434
+msgid "Author"
+msgstr ""
+
+#: includes/backend-users.php:223 includes/backend-users.php:417 includes/frontend-admin.php:653 includes/frontend-admin.php:759 includes/frontend-admin.php:877 includes/settings.php:815
+msgid "Contributor"
+msgstr ""
+
+#: includes/backend-users.php:224 includes/backend-users.php:418 includes/frontend-admin.php:760 includes/frontend-admin.php:878
+msgid "Subscriber"
+msgstr ""
+
+#: includes/backend-users.php:234 includes/frontend-admin.php:768
+msgid "➕ Create new user"
+msgstr ""
+
+#: includes/backend-users.php:241 includes/frontend-admin.php:775
+msgid "Username *"
+msgstr ""
+
+#: includes/backend-users.php:245 includes/frontend-admin.php:779
+msgid "E-mail *"
+msgstr ""
+
+#: includes/backend-users.php:249
+msgid "Password * <small>(min. 6 characters)</small>"
+msgstr ""
+
+#: includes/backend-users.php:253 includes/backend-users.php:456 includes/frontend-admin.php:787 includes/frontend-admin.php:904
+msgid "First name"
+msgstr ""
+
+#: includes/backend-users.php:257 includes/backend-users.php:460 includes/frontend-admin.php:791 includes/frontend-admin.php:908
+msgid "Last name"
+msgstr ""
+
+#: includes/backend-users.php:261 includes/backend-users.php:304 includes/backend-users.php:464 includes/frontend-admin.php:795 includes/frontend-admin.php:912
+msgid "Role"
+msgstr ""
+
+#: includes/backend-users.php:272 includes/backend-users.php:305 includes/backend-users.php:484 includes/frontend-admin.php:806 includes/frontend-admin.php:928 includes/settings.php:804
+msgid "Departments"
+msgstr ""
+
+#: includes/backend-users.php:285
+msgid "Create user"
+msgstr ""
+
+#: includes/backend-users.php:292
+msgid "All users"
+msgstr ""
+
+#: includes/backend-users.php:295
+msgid "No users found."
+msgstr ""
+
+#: includes/backend-users.php:301 includes/frontend-admin.php:653 includes/frontend-admin.php:707 includes/settings.php:815 includes/settings.php:860
+msgid "Name"
+msgstr ""
+
+#: includes/backend-users.php:302 includes/backend-users.php:445 includes/custom-login.php:206 includes/frontend-admin.php:895
+msgid "Username"
+msgstr ""
+
+#: includes/backend-users.php:306 includes/survey-builder.php:68
+msgid "Actions"
+msgstr ""
+
+#: includes/backend-users.php:320 includes/frontend-admin.php:839
+msgid "You"
+msgstr ""
+
+#: includes/backend-users.php:331 includes/frontend-admin.php:850 includes/frontend-display.php:201 includes/mail.php:801 includes/mail.php:1004 includes/survey-builder.php:85
+msgid "✏️ Edit"
+msgstr ""
+
+#. translators: %s: user's display name
+#: includes/backend-users.php:333
+#, php-format
+msgid "Really delete user “%s”?"
+msgstr ""
+
+#: includes/backend-users.php:350
+msgid "Department roles"
+msgstr ""
+
+#: includes/backend-users.php:351
+msgid "Here you can delete department roles that are no longer needed. Standard WordPress roles cannot be deleted here."
+msgstr ""
+
+#: includes/backend-users.php:365
+msgid "No department roles."
+msgstr ""
+
+#: includes/backend-users.php:370
+msgid "Role name"
+msgstr ""
+
+#: includes/backend-users.php:371 includes/frontend-admin.php:653 includes/frontend-admin.php:707 includes/settings.php:860
+msgid "Slug"
+msgstr ""
+
+#: includes/backend-users.php:373 includes/folder-system.php:1443 includes/folder-system.php:1506 includes/settings.php:815 includes/settings.php:860
+msgid "Action"
+msgstr ""
+
+#: includes/backend-users.php:386 includes/frontend-admin.php:665
+msgid "In use"
+msgstr ""
+
+#: includes/backend-users.php:388
+msgid "Really delete this role?"
+msgstr ""
+
+#: includes/backend-users.php:392
+msgid "🗑️ Delete role"
+msgstr ""
+
+#: includes/backend-users.php:433 includes/frontend-admin.php:942
+msgid "← Back"
+msgstr ""
+
+#: includes/backend-users.php:434
+msgid "Edit user:"
+msgstr ""
+
+#: includes/backend-users.php:448 includes/frontend-admin.php:897
+msgid "Cannot be changed."
+msgstr ""
+
+#: includes/backend-users.php:476 includes/frontend-admin.php:920
+msgid "New password"
+msgstr ""
+
+#: includes/backend-users.php:478
+msgid "Leave empty = keep"
+msgstr ""
+
+#: includes/backend-users.php:479
+msgid "At least 6 characters. Leave empty to keep the current password."
+msgstr ""
+
+#: includes/backend-users.php:497 includes/frontend-form.php:365
+msgid "Save changes"
+msgstr ""
+
+#: includes/backend-users.php:503
+msgid "User information"
+msgstr ""
+
+#: includes/backend-users.php:506
+msgid "Registered on"
+msgstr ""
+
+#: includes/backend-users.php:507
+msgid "Last login"
+msgstr ""
+
+#: includes/backend-users.php:508
+msgid "Number of posts"
+msgstr ""
+
+#: includes/custom-login.php:69
+msgid "The login form has expired. Please try again."
+msgstr ""
+
+#: includes/custom-login.php:85 includes/custom-login.php:156
+msgid "Please enter username and password."
+msgstr ""
+
+#: includes/custom-login.php:91
+msgid "Your browser does not accept cookies. Please allow cookies for this site."
+msgstr ""
+
+#: includes/custom-login.php:100 includes/custom-login.php:153
+msgid "Wrong username or password."
+msgstr ""
+
+#: includes/custom-login.php:102
+msgid "Login failed. Please try again."
+msgstr ""
+
+#: includes/custom-login.php:128
+msgid "Welcome,"
+msgstr ""
+
+#: includes/custom-login.php:129
+msgid "You are already logged in."
+msgstr ""
+
+#: includes/custom-login.php:130 includes/custom-login.php:269
+msgid "Go to dashboard"
+msgstr ""
+
+#: includes/custom-login.php:131 includes/settings.php:513
+msgid "Log out"
+msgstr ""
+
+#: includes/custom-login.php:137
+msgid "Intranet login"
+msgstr ""
+
+#: includes/custom-login.php:159
+msgid "You have been logged out."
+msgstr ""
+
+#: includes/custom-login.php:162
+msgid "Check your e-mail for the password reset link."
+msgstr ""
+
+#: includes/custom-login.php:184
+msgid "Log in to access the intranet."
+msgstr ""
+
+#: includes/custom-login.php:211
+msgid "Your username"
+msgstr ""
+
+#: includes/custom-login.php:220
+msgid "Password"
+msgstr ""
+
+#: includes/custom-login.php:225
+msgid "Your password"
+msgstr ""
+
+#: includes/custom-login.php:229
+msgid "Show/hide password"
+msgstr ""
+
+#: includes/custom-login.php:238
+msgid "Remember me"
+msgstr ""
+
+#: includes/custom-login.php:242
+msgid "Log in"
+msgstr ""
+
+#: includes/custom-login.php:246 includes/custom-login.php:288
+msgid "Forgot your password?"
+msgstr ""
+
+#: includes/custom-login.php:268
+msgid "Already logged in"
+msgstr ""
+
+#: includes/custom-login.php:276
+msgid "E-mail sent"
+msgstr ""
+
+#: includes/custom-login.php:277
+msgid "Check your e-mail for the link to reset your password."
+msgstr ""
+
+#: includes/custom-login.php:278
+msgid "Back to login"
+msgstr ""
+
+#: includes/custom-login.php:289
+msgid "Enter your username or e-mail address."
+msgstr ""
+
+#: includes/custom-login.php:294 includes/custom-login.php:299
+msgid "Username or e-mail"
+msgstr ""
+
+#: includes/custom-login.php:306
+msgid "Request link"
+msgstr ""
+
+#: includes/custom-login.php:310
+msgid "← Back to login"
+msgstr ""
+
+#: includes/doc-parts.php:52
+msgid "📄 Header"
+msgstr ""
+
+#: includes/doc-parts.php:52
+msgid "📄 Footer"
+msgstr ""
+
+#: includes/doc-parts.php:54
+msgid "Letterhead, logo, sender – printed at the top of every page."
+msgstr ""
+
+#: includes/doc-parts.php:55
+msgid "Address, bank details, page footer – printed at the bottom of every page."
+msgstr ""
+
+#: includes/editor.php:161
+msgid "This content was created with the drag-and-drop editor. Please edit it in the frontend to keep the layout."
+msgstr ""
+
+#: includes/editor.php:164
+msgid "Edit in the frontend"
+msgstr ""
+
+#: includes/file-viewer.php:109
+msgid "LibreOffice: not usable (the PHP function exec is disabled on this server). doc, ppt, odp and rtf are only offered for download."
+msgstr ""
+
+#: includes/file-viewer.php:113
+msgid "LibreOffice: not found. doc, ppt, odp and rtf are only offered for download (install e.g. with “apt install libreoffice-core libreoffice-writer libreoffice-calc libreoffice-impress”)."
+msgstr ""
+
+#: includes/file-viewer.php:116
+msgid "LibreOffice:"
+msgstr ""
+
+#: includes/file-viewer.php:116
+msgid "– office documents are converted to PDF for the preview."
+msgstr ""
+
+#: includes/file-viewer.php:118
+msgid "Last error ("
+msgstr ""
+
+#: includes/file-viewer.php:118
+msgid "Code"
+msgstr ""
+
+#: includes/file-viewer.php:213
+msgid "Preview not possible."
+msgstr ""
+
+#: includes/folder-system.php:394
+msgid "Access to your personal file store"
+msgstr ""
+
+#. translators: %s: user's display name
+#: includes/folder-system.php:396
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#. translators: %s: user's display name
+#: includes/folder-system.php:397
+msgid "an administrator has taken over access to your personal file store in the intranet."
+msgstr ""
+
+#. translators: %s: administrator's display name
+#: includes/folder-system.php:399
+#, php-format
+msgid "Administrator: %s"
+msgstr ""
+
+#. translators: %d: duration in minutes
+#: includes/folder-system.php:401
+#, php-format
+msgid "Duration: %d minutes"
+msgstr ""
+
+#. translators: %s: reason entered by the administrator
+#: includes/folder-system.php:404
+#, php-format
+msgid "Reason: %s"
+msgstr ""
+
+#: includes/folder-system.php:406
+msgid "This message was generated automatically."
+msgstr ""
+
+#: includes/folder-system.php:416 includes/mail.php:1207 includes/mail.php:1228 includes/settings.php:985 includes/settings.php:990 includes/settings.php:995
+msgid "File store"
+msgstr ""
+
+#: includes/folder-system.php:423 includes/folder-system.php:989 includes/folder-system.php:1385
+msgid "Shared"
+msgstr ""
+
+#: includes/folder-system.php:424 includes/folder-system.php:1401 includes/settings.php:1146
+msgid "Personal folders"
+msgstr ""
+
+#: includes/folder-system.php:541
+msgid "No permission for this file."
+msgstr ""
+
+#: includes/folder-system.php:541 includes/protection.php:112
+msgid "No access"
+msgstr ""
+
+#: includes/folder-system.php:550 includes/sync.php:284 includes/sync.php:292 includes/sync.php:299
+msgid "File not found."
+msgstr ""
+
+#: includes/folder-system.php:550
+msgid "Not found"
+msgstr ""
+
+#: includes/folder-system.php:591 includes/frontend-form.php:36 includes/mail.php:558 includes/mail.php:594 includes/mail.php:1747 includes/survey-builder.php:567
+msgid "Security check failed."
+msgstr ""
+
+#: includes/folder-system.php:876
+msgid "File uploaded."
+msgstr ""
+
+#: includes/folder-system.php:877
+msgid "Folder created."
+msgstr ""
+
+#: includes/folder-system.php:878
+msgid "Folder uploaded."
+msgstr ""
+
+#: includes/folder-system.php:879
+msgid "File deleted."
+msgstr ""
+
+#: includes/folder-system.php:880
+msgid "File moved to the recycle bin – it can be restored under “Recycle bin”."
+msgstr ""
+
+#: includes/folder-system.php:881
+msgid "Folder moved to the recycle bin – it can be restored under “Recycle bin”."
+msgstr ""
+
+#: includes/folder-system.php:882
+msgid "Restored."
+msgstr ""
+
+#: includes/folder-system.php:883
+msgid "Drawing saved."
+msgstr ""
+
+#: includes/folder-system.php:884
+msgid "Restoring failed."
+msgstr ""
+
+#: includes/folder-system.php:885
+msgid "Deleting failed."
+msgstr ""
+
+#: includes/folder-system.php:886
+msgid "Folder deleted."
+msgstr ""
+
+#: includes/folder-system.php:888
+msgid "Please select a file."
+msgstr ""
+
+#: includes/folder-system.php:889
+msgid "This file type is not allowed."
+msgstr ""
+
+#: includes/folder-system.php:890
+msgid "File is too large (max."
+msgstr ""
+
+#: includes/folder-system.php:893
+msgid "A folder with this name already exists."
+msgstr ""
+
+#: includes/folder-system.php:894
+msgid "Error while creating the folder."
+msgstr ""
+
+#: includes/folder-system.php:895
+msgid "File/folder not found."
+msgstr ""
+
+#. translators: %s/%d: value
+#: includes/folder-system.php:909
+#, php-format
+msgid "%d file(s) uploaded."
+msgstr ""
+
+#. translators: %s/%d: value
+#: includes/folder-system.php:911
+#, php-format
+msgid "%d skipped (file type not allowed, too large or error)."
+msgstr ""
+
+#: includes/folder-system.php:981
+msgid "Choose a folder to browse."
+msgstr ""
+
+#: includes/folder-system.php:990
+msgid "For all employees ·"
+msgstr ""
+
+#: includes/folder-system.php:990 includes/folder-system.php:1002 includes/folder-system.php:1013 includes/folder-system.php:1237 includes/folder-system.php:1380 includes/folder-system.php:1443
+msgid "Elements"
+msgstr ""
+
+#: includes/folder-system.php:1001
+msgid "My files"
+msgstr ""
+
+#: includes/folder-system.php:1002
+msgid "Only for you ·"
+msgstr ""
+
+#: includes/folder-system.php:1049
+msgid "No folder specified."
+msgstr ""
+
+#: includes/folder-system.php:1066
+msgid "Invalid path."
+msgstr ""
+
+#: includes/folder-system.php:1148
+msgid "⬆️ Choose file"
+msgstr ""
+
+#: includes/folder-system.php:1151
+msgid "Upload"
+msgstr ""
+
+#: includes/folder-system.php:1160
+msgid "🗂️ Choose folder"
+msgstr ""
+
+#: includes/folder-system.php:1166
+msgid "Upload folder"
+msgstr ""
+
+#: includes/folder-system.php:1169
+msgid "📐 New drawing"
+msgstr ""
+
+#: includes/folder-system.php:1176
+msgid "New folder..."
+msgstr ""
+
+#: includes/folder-system.php:1177
+msgid "📁 Create"
+msgstr ""
+
+#: includes/folder-system.php:1189
+msgid "Drag files or folders here"
+msgstr ""
+
+#: includes/folder-system.php:1190
+msgid "Subfolders are kept · Target:"
+msgstr ""
+
+#: includes/folder-system.php:1198
+msgid "Folder uploads keep the subfolder structure. Server limit: max."
+msgstr ""
+
+#: includes/folder-system.php:1198
+msgid "files per upload, max."
+msgstr ""
+
+#: includes/folder-system.php:1198
+msgid "per file. With drag and drop, large amounts are transferred in parts automatically."
+msgstr ""
+
+#: includes/folder-system.php:1204
+msgid "This folder is empty."
+msgstr ""
+
+#: includes/folder-system.php:1220 includes/frontend-form.php:357
+msgid "View"
+msgstr ""
+
+#: includes/folder-system.php:1220 includes/folder-system.php:1225
+msgid "Download"
+msgstr ""
+
+#: includes/folder-system.php:1231
+msgid "Open in the Office application (read-only)"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/folder-system.php:1245
+#, php-format
+msgid "Move to the recycle bin? Can be restored for %d day."
+msgid_plural "Move to the recycle bin? Can be restored for %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of days
+#: includes/folder-system.php:1245
+msgid "Really delete permanently?"
+msgstr ""
+
+#: includes/folder-system.php:1251 includes/settings.php:840 includes/settings.php:873
+msgid "Delete"
+msgstr ""
+
+#: includes/folder-system.php:1373
+msgid "Folder structure"
+msgstr ""
+
+#: includes/folder-system.php:1375
+msgid "The folders are created automatically in the upload directory: <code>/wp-content/uploads/riict/</code><br> The directory is protected against direct access by <code>.htaccess</code> – files are only delivered after a permission check."
+msgstr ""
+
+#: includes/folder-system.php:1380 includes/folder-system.php:1443 includes/folder-system.php:1506 includes/settings.php:815 includes/settings.php:1155 includes/survey-builder.php:65
+msgid "Folder"
+msgstr ""
+
+#: includes/folder-system.php:1380 includes/settings.php:1125
+msgid "Access"
+msgstr ""
+
+#: includes/folder-system.php:1386 includes/settings.php:1128 includes/settings.php:1141
+msgid "All employees"
+msgstr ""
+
+#: includes/folder-system.php:1393 includes/frontend-form.php:333 includes/mail.php:1217 includes/meta-boxes.php:89 includes/settings.php:1010 includes/settings.php:1015
+msgid "Department"
+msgstr ""
+
+#: includes/folder-system.php:1402
+msgid "The user"
+msgstr ""
+
+#: includes/folder-system.php:1410
+msgid "Subfolders are created directly in the file browser – on the file store page, on every department page and on the personal user page. When a department is deleted, a folder that is not empty is renamed to <code>_archiv-{slug}-{date}</code> so that no data is lost."
+msgstr ""
+
+#: includes/folder-system.php:1436
+msgid "🔐 Personal folders – emergency access"
+msgstr ""
+
+#: includes/folder-system.php:1438
+msgid "Administrators have <strong>no</strong> access to personal folders. In an emergency (employee leaving, long absence, audit) access can be taken over here for a limited time. Every takeover is logged"
+msgstr ""
+
+#: includes/folder-system.php:1438
+msgid "and reported to the affected user by e-mail"
+msgstr ""
+
+#: includes/folder-system.php:1443
+msgid "Status"
+msgstr ""
+
+#: includes/folder-system.php:1462
+msgid "taken over by"
+msgstr ""
+
+#: includes/folder-system.php:1469
+msgid "no access"
+msgstr ""
+
+#: includes/folder-system.php:1478
+msgid "🔒 End"
+msgstr ""
+
+#: includes/folder-system.php:1483
+msgid "📂 Open"
+msgstr ""
+
+#: includes/folder-system.php:1486
+msgid "Really take over access to this personal file store? The action is logged."
+msgstr ""
+
+#: includes/folder-system.php:1490 includes/folder-system.php:1506
+msgid "Reason"
+msgstr ""
+
+#: includes/folder-system.php:1491 includes/settings.php:709
+msgid "minutes"
+msgstr ""
+
+#: includes/folder-system.php:1492
+msgid "🔓 Take over"
+msgstr ""
+
+#: includes/folder-system.php:1504 includes/sync.php:1421
+msgid "Log"
+msgstr ""
+
+#: includes/folder-system.php:1506 includes/sync.php:1426
+msgid "Time"
+msgstr ""
+
+#: includes/folder-system.php:1513
+msgid "🔓 Takeover ("
+msgstr ""
+
+#: includes/folder-system.php:1513 includes/sync.php:1220
+msgid "min.)"
+msgstr ""
+
+#: includes/folder-system.php:1513
+msgid "🔒 Ended"
+msgstr ""
+
+#: includes/folder-versions.php:91
+msgid "Recycle bin"
+msgstr ""
+
+#: includes/folder-versions.php:93
+msgid "As of"
+msgstr ""
+
+#: includes/folder-versions.php:541
+msgid "📂 Current"
+msgstr ""
+
+#: includes/folder-versions.php:543
+msgid "🗑️ Recycle bin"
+msgstr ""
+
+#: includes/folder-versions.php:549
+msgid "Previous state …"
+msgstr ""
+
+#: includes/folder-versions.php:557
+msgid "No snapshot yet – the first one will be created tonight."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/folder-versions.php:645
+#, php-format
+msgid "<strong>🗑️ Recycle bin</strong> – deleted items from this folder. They are removed permanently after %d day."
+msgid_plural "<strong>🗑️ Recycle bin</strong> – deleted items from this folder. They are removed permanently after %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of days
+#: includes/folder-versions.php:647
+msgid "– this is how the folder looked at that time. Restored files never overwrite anything: if the file already exists, it is saved as “…-wiederhergestellt”."
+msgstr ""
+
+#: includes/folder-versions.php:653
+msgid "The recycle bin is empty for this folder."
+msgstr ""
+
+#: includes/folder-versions.php:653
+msgid "This folder was empty at that time."
+msgstr ""
+
+#: includes/folder-versions.php:653
+msgid "This folder did not exist at that time."
+msgstr ""
+
+#: includes/folder-versions.php:679 includes/folder-versions.php:690
+msgid "deleted"
+msgstr ""
+
+#: includes/folder-versions.php:701
+msgid "Restore to the current folder"
+msgstr ""
+
+#: includes/folder-versions.php:701
+msgid "↩️ Restore"
+msgstr ""
+
+#: includes/folder-versions.php:727
+msgid "🕘 Previous versions & recycle bin"
+msgstr ""
+
+#: includes/folder-versions.php:731
+msgid "Disabled – deleted files are gone immediately. Enable it in the “Settings” tab under “Previous versions”."
+msgstr ""
+
+#: includes/folder-versions.php:737
+msgid "Every night at approx."
+msgstr ""
+
+#: includes/folder-versions.php:737
+msgid "the state of the whole file store is saved. Snapshots and recycle bin are kept for"
+msgstr ""
+
+#: includes/folder-versions.php:737
+msgid "days. Users restore files themselves – in the file browser under “Recycle bin” or “Previous state”."
+msgstr ""
+
+#: includes/folder-versions.php:738
+msgid "Next run:"
+msgstr ""
+
+#: includes/folder-versions.php:744
+msgid "The server does not support hard links, so every snapshot uses additional disk space (unchanged files are still copied only once per day). Please keep an eye on disk space or shorten the retention period."
+msgstr ""
+
+#: includes/folder-versions.php:749
+msgid "During the last snapshot,"
+msgstr ""
+
+#: includes/folder-versions.php:749
+msgid "element(s) could not be saved (check write permissions/disk space)."
+msgstr ""
+
+#: includes/folder-versions.php:757
+msgid "📸 Create snapshot now"
+msgstr ""
+
+#: includes/folder-versions.php:761
+msgid "No snapshot yet."
+msgstr ""
+
+#: includes/folder-versions.php:764
+msgid "Snapshot"
+msgstr ""
+
+#: includes/folder-versions.php:764
+msgid "Removed on"
+msgstr ""
+
+#: includes/folder-versions.php:779
+msgid "Last run:"
+msgstr ""
+
+#: includes/folder-versions.php:780
+msgid "files ·"
+msgstr ""
+
+#: includes/folder-versions.php:781
+msgid "linked,"
+msgstr ""
+
+#: includes/folder-versions.php:781
+msgid "copied ·"
+msgstr ""
+
+#: includes/folder-versions.php:787
+msgid "WordPress only runs scheduled tasks when the website is visited. For reliable nightly snapshots, a server cron job is recommended (e.g. in Plesk under “Scheduled Tasks”) that every 15 minutes calls"
+msgstr ""
+
+#: includes/folder-versions.php:788
+msgid ". Personal folders are included in the snapshots but stay just as private as in the current state."
+msgstr ""
+
+#: includes/frontend-admin.php:24
+msgid "⚙️ Intranet administration"
+msgstr ""
+
+#: includes/frontend-admin.php:62
+msgid "The forms module is not available."
+msgstr ""
+
+#: includes/frontend-admin.php:84
+msgid "📄 Settings"
+msgstr ""
+
+#: includes/frontend-admin.php:85
+msgid "🏢 Departments"
+msgstr ""
+
+#: includes/frontend-admin.php:86
+msgid "🏷️ Types"
+msgstr ""
+
+#: includes/frontend-admin.php:87
+msgid "👥 Users"
+msgstr ""
+
+#: includes/frontend-admin.php:88
+msgid "✉️ E-mail"
+msgstr ""
+
+#: includes/frontend-admin.php:89
+msgid "📑 Pages"
+msgstr ""
+
+#: includes/frontend-admin.php:90
+msgid "📂 Folders"
+msgstr ""
+
+#: includes/frontend-admin.php:92
+msgid "🔄 Sync"
+msgstr ""
+
+#: includes/frontend-admin.php:110
+msgid "Settings saved."
+msgstr ""
+
+#: includes/frontend-admin.php:111 includes/settings.php:533
+msgid "Department created."
+msgstr ""
+
+#: includes/frontend-admin.php:112 includes/settings.php:534
+msgid "Department deleted."
+msgstr ""
+
+#: includes/frontend-admin.php:113 includes/settings.php:535
+msgid "Type created."
+msgstr ""
+
+#: includes/frontend-admin.php:114 includes/settings.php:536
+msgid "Type deleted."
+msgstr ""
+
+#: includes/frontend-admin.php:115
+msgid "User created."
+msgstr ""
+
+#: includes/frontend-admin.php:116
+msgid "User updated."
+msgstr ""
+
+#: includes/frontend-admin.php:117
+msgid "User deleted."
+msgstr ""
+
+#: includes/frontend-admin.php:118 includes/settings.php:532
+msgid "Missing pages and folders have been created."
+msgstr ""
+
+#: includes/frontend-admin.php:119
+msgid "Access taken over. The action has been logged."
+msgstr ""
+
+#: includes/frontend-admin.php:120
+msgid "Access released again."
+msgstr ""
+
+#: includes/frontend-admin.php:121
+msgid "Snapshot created."
+msgstr ""
+
+#: includes/frontend-admin.php:122
+msgid "A snapshot is already running. Please try again later."
+msgstr ""
+
+#: includes/frontend-admin.php:123
+msgid "Snapshot failed (check write permissions/disk space)."
+msgstr ""
+
+#: includes/frontend-admin.php:124
+msgid "Please enter a reason."
+msgstr ""
+
+#: includes/frontend-admin.php:126 includes/settings.php:537
+msgid "Department already exists."
+msgstr ""
+
+#: includes/frontend-admin.php:127 includes/settings.php:538
+msgid "Type already exists."
+msgstr ""
+
+#: includes/frontend-admin.php:129
+msgid "Username already exists."
+msgstr ""
+
+#: includes/frontend-admin.php:130
+msgid "E-mail address is already in use."
+msgstr ""
+
+#: includes/frontend-admin.php:469
+msgid "Assign pages"
+msgstr ""
+
+#: includes/frontend-admin.php:470
+msgid "Select the pages that contain the shortcodes."
+msgstr ""
+
+#: includes/frontend-admin.php:477 includes/settings.php:575
+msgid "Dashboard page"
+msgstr ""
+
+#: includes/frontend-admin.php:478
+msgid "Page with <code>[intranet_dokumente]</code>"
+msgstr ""
+
+#: includes/frontend-admin.php:479 includes/frontend-admin.php:485 includes/frontend-admin.php:491 includes/frontend-admin.php:497 includes/frontend-admin.php:502 includes/frontend-admin.php:508
+msgid "— Please select —"
+msgstr ""
+
+#: includes/frontend-admin.php:483 includes/settings.php:582
+msgid "Form page"
+msgstr ""
+
+#: includes/frontend-admin.php:484
+msgid "Page with <code>[riict_form]</code>"
+msgstr ""
+
+#: includes/frontend-admin.php:489 includes/settings.php:589
+msgid "Login page"
+msgstr ""
+
+#: includes/frontend-admin.php:490
+msgid "Page with <code>[riict_login]</code>"
+msgstr ""
+
+#: includes/frontend-admin.php:495 includes/settings.php:596
+msgid "Admin page"
+msgstr ""
+
+#: includes/frontend-admin.php:496
+msgid "Page with <code>[riict_admin]</code>"
+msgstr ""
+
+#: includes/frontend-admin.php:500 includes/settings.php:603
+msgid "Survey/form page"
+msgstr ""
+
+#: includes/frontend-admin.php:501
+msgid "Page with <code>[riict_survey_list]</code> and <code>[riict_survey_builder]</code>"
+msgstr ""
+
+#: includes/frontend-admin.php:506 includes/settings.php:610
+msgid "File store page"
+msgstr ""
+
+#: includes/frontend-admin.php:507
+msgid "Page with <code>[riict_folders]</code>"
+msgstr ""
+
+#: includes/frontend-admin.php:511 includes/settings.php:554 includes/settings.php:644 includes/user-pages.php:461
+msgid "Automatic pages"
+msgstr ""
+
+#: includes/frontend-admin.php:512 includes/settings.php:645
+msgid "A page with its own file store is created automatically for every department and every user."
+msgstr ""
+
+#: includes/frontend-admin.php:517
+msgid "Create department pages automatically"
+msgstr ""
+
+#: includes/frontend-admin.php:519
+msgid "<code>[riict_abteilung_page abt=\"{slug}\"]</code> – forms, articles and file store of the department"
+msgstr ""
+
+#: includes/frontend-admin.php:525
+msgid "Create user pages automatically"
+msgstr ""
+
+#: includes/frontend-admin.php:527
+msgid "<code>[riict_user_page user=\"{ID}\"]</code> – profile, own posts and personal file store"
+msgstr ""
+
+#: includes/frontend-admin.php:531 includes/settings.php:682
+msgid "Visibility of user pages"
+msgstr ""
+
+#: includes/frontend-admin.php:533
+msgid "🔒 Only the user + admins"
+msgstr ""
+
+#: includes/frontend-admin.php:534
+msgid "👥 All logged-in employees"
+msgstr ""
+
+#: includes/frontend-admin.php:536
+msgid "The personal file store and private posts always stay visible to the owner only."
+msgstr ""
+
+#: includes/frontend-admin.php:539 includes/settings.php:555 includes/settings.php:692
+msgid "Forms & files"
+msgstr ""
+
+#: includes/frontend-admin.php:542
+msgid "Who can create forms?"
+msgstr ""
+
+#: includes/frontend-admin.php:544 includes/settings.php:698
+msgid "Administrators only"
+msgstr ""
+
+#: includes/frontend-admin.php:545 includes/settings.php:699
+msgid "Editors and administrators"
+msgstr ""
+
+#: includes/frontend-admin.php:546 includes/settings.php:700 includes/settings.php:1157
+msgid "All logged-in employees"
+msgstr ""
+
+#: includes/frontend-admin.php:548
+msgid "Applies to the form editor, editing, deleting and the results including CSV export."
+msgstr ""
+
+#: includes/frontend-admin.php:552
+msgid "Duration of an emergency access (minutes)"
+msgstr ""
+
+#: includes/frontend-admin.php:555
+msgid "Default when an administrator takes over a personal folder."
+msgstr ""
+
+#: includes/frontend-admin.php:561
+msgid "Notify the user by e-mail on emergency access"
+msgstr ""
+
+#: includes/frontend-admin.php:568
+msgid "Use the drag-and-drop editor for documents and news"
+msgstr ""
+
+#: includes/frontend-admin.php:570
+msgid "Without the checkmark, the classic WordPress editor is used. Existing content is kept."
+msgstr ""
+
+#: includes/frontend-admin.php:576
+msgid "Administrators see the file store of all departments"
+msgstr ""
+
+#: includes/frontend-admin.php:578
+msgid "Without the checkmark, administrators also only see the folders and menu items of their own departments."
+msgstr ""
+
+#: includes/frontend-admin.php:582 includes/settings.php:738
+msgid "Previous versions & recycle bin"
+msgstr ""
+
+#: includes/frontend-admin.php:585 includes/settings.php:741
+msgid "Off (deleting is permanent)"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/frontend-admin.php:587
+#, php-format
+msgid "Keep %d day"
+msgid_plural "Keep %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/frontend-admin.php:590
+msgid "Snapshot at"
+msgstr ""
+
+#: includes/frontend-admin.php:597
+msgid "Nightly snapshot of the file store plus recycle bin. Users restore deleted or previous files in the file browser themselves."
+msgstr ""
+
+#: includes/frontend-admin.php:603
+msgid "View files in the file browser with one click (preview)"
+msgstr ""
+
+#: includes/frontend-admin.php:605
+msgid "Images, PDF, text, docx, xlsx/xls/ods/csv, pptx and odt in the browser. doc, ppt, odp and rtf need LibreOffice on the server."
+msgstr ""
+
+#: includes/frontend-admin.php:607
+msgid "LibreOffice path (empty = automatic)"
+msgstr ""
+
+#: includes/frontend-admin.php:611 includes/settings.php:771
+msgid "Drawings (draw.io)"
+msgstr ""
+
+#: includes/frontend-admin.php:613
+msgid "Empty = official draw.io editor. Enter your own installation here (e.g. Docker <code>jgraph/drawio</code>)."
+msgstr ""
+
+#: includes/frontend-admin.php:619
+msgid "Show \"Open in Office\" links for Word, Excel and PowerPoint files"
+msgstr ""
+
+#: includes/frontend-admin.php:621
+msgid "Opens the file in the installed Office application. Read-only without a WebDAV/WOPI server."
+msgstr ""
+
+#: includes/frontend-admin.php:624 includes/frontend-admin.php:941 includes/sync.php:1391
+msgid "💾 Save"
+msgstr ""
+
+#: includes/frontend-admin.php:638
+msgid "Manage departments"
+msgstr ""
+
+#: includes/frontend-admin.php:639
+msgid "Departments are created as roles and assigned to users."
+msgstr ""
+
+#: includes/frontend-admin.php:644 includes/settings.php:810
+msgid "e.g. Sales, HR, IT ..."
+msgstr ""
+
+#: includes/frontend-admin.php:645 includes/frontend-admin.php:699
+msgid "+ Add"
+msgstr ""
+
+#: includes/frontend-admin.php:649 includes/settings.php:818 includes/user-pages.php:474
+msgid "No departments yet."
+msgstr ""
+
+#: includes/frontend-admin.php:667 includes/frontend-admin.php:722 includes/frontend-display.php:202
+msgid "Really delete?"
+msgstr ""
+
+#: includes/frontend-admin.php:692
+msgid "Manage types"
+msgstr ""
+
+#: includes/frontend-admin.php:693
+msgid "Types classify posts (e.g. news, article, report). Every type gets its own page with a link in the menu."
+msgstr ""
+
+#: includes/frontend-admin.php:698
+msgid "e.g. News, Article, Report ..."
+msgstr ""
+
+#: includes/frontend-admin.php:703 includes/settings.php:863
+msgid "No types yet."
+msgstr ""
+
+#: includes/frontend-admin.php:707
+msgid "Page / link"
+msgstr ""
+
+#: includes/frontend-admin.php:756 includes/frontend-admin.php:874 includes/settings.php:965
+msgid "Admin"
+msgstr ""
+
+#: includes/frontend-admin.php:764
+msgid "Create users, edit them or assign departments."
+msgstr ""
+
+#: includes/frontend-admin.php:783
+msgid "Password * <small>(min. 6)</small>"
+msgstr ""
+
+#: includes/frontend-admin.php:818
+msgid "👤 Create user"
+msgstr ""
+
+#: includes/frontend-admin.php:823
+msgid "All users ("
+msgstr ""
+
+#: includes/frontend-admin.php:826
+msgid "No users."
+msgstr ""
+
+#. translators: %s: user's display name
+#: includes/frontend-admin.php:852
+#, php-format
+msgid "Delete user “%s”?"
+msgstr ""
+
+#: includes/frontend-admin.php:885
+msgid "✏️ Edit user:"
+msgstr ""
+
+#: includes/frontend-admin.php:921
+msgid "Empty = keep"
+msgstr ""
+
+#: includes/frontend-admin.php:922
+msgid "At least 6 characters."
+msgstr ""
+
+#: includes/frontend-display.php:71 includes/frontend-form.php:274
+msgid "✅ Your post has been saved."
+msgstr ""
+
+#: includes/frontend-display.php:80
+msgid "+ Create new post / document"
+msgstr ""
+
+#: includes/frontend-display.php:83
+msgid "+ Create new form"
+msgstr ""
+
+#: includes/frontend-display.php:86
+msgid "+ Create new template"
+msgstr ""
+
+#: includes/frontend-display.php:95 includes/settings.php:302
+msgid "⚙️ Administration"
+msgstr ""
+
+#: includes/frontend-display.php:165 includes/settings.php:1127
+msgid "Public"
+msgstr ""
+
+#: includes/frontend-display.php:167
+msgid "Private – only visible to you"
+msgstr ""
+
+#: includes/frontend-display.php:169 includes/frontend-display.php:172
+msgid "Only visible to this department"
+msgstr ""
+
+#: includes/frontend-display.php:188
+msgid "Created by"
+msgstr ""
+
+#: includes/frontend-display.php:195
+msgid "📖 Read"
+msgstr ""
+
+#: includes/frontend-display.php:197
+msgid "Print preview"
+msgstr ""
+
+#: includes/frontend-display.php:213
+msgid "No posts found."
+msgstr ""
+
+#: includes/frontend-form.php:42 includes/survey-builder.php:770 includes/templates.php:338
+msgid "Please enter a title."
+msgstr ""
+
+#: includes/frontend-form.php:54
+msgid "You are not allowed to edit this post."
+msgstr ""
+
+#: includes/frontend-form.php:68 includes/templates.php:331 includes/templates.php:482 includes/templates.php:767
+msgid "You are not allowed to create templates."
+msgstr ""
+
+#: includes/frontend-form.php:134
+msgid "Post not found."
+msgstr ""
+
+#: includes/frontend-form.php:151
+msgid "Error while saving:"
+msgstr ""
+
+#: includes/frontend-form.php:195 includes/mail.php:1283 includes/user-pages.php:180
+msgid "Please log in."
+msgstr ""
+
+#: includes/frontend-form.php:277 includes/post-types.php:44
+msgid "Edit post"
+msgstr ""
+
+#: includes/frontend-form.php:277
+msgid "Create new"
+msgstr ""
+
+#: includes/frontend-form.php:293 includes/templates.php:620
+msgid "Title *"
+msgstr ""
+
+#: includes/frontend-form.php:302
+msgid "Description / content"
+msgstr ""
+
+#: includes/frontend-form.php:309
+msgid "Category"
+msgstr ""
+
+#: includes/frontend-form.php:311 includes/frontend-form.php:324 includes/frontend-form.php:335 includes/mail.php:1222 includes/meta-boxes.php:79 includes/meta-boxes.php:91
+msgid "-- None --"
+msgstr ""
+
+#: includes/frontend-form.php:343 includes/mail.php:1218 includes/meta-boxes.php:100
+msgid "Visibility"
+msgstr ""
+
+#: includes/frontend-form.php:344 includes/meta-boxes.php:102
+msgid "🌐 Public (visible to everyone)"
+msgstr ""
+
+#: includes/frontend-form.php:346 includes/mail.php:1220 includes/meta-boxes.php:104 includes/templates.php:172
+msgid "🏢 Only members of the selected department"
+msgstr ""
+
+#: includes/frontend-form.php:347 includes/mail.php:1221 includes/meta-boxes.php:105 includes/templates.php:173
+msgid "🔒 Private (only visible to me)"
+msgstr ""
+
+#: includes/frontend-form.php:353
+msgid "Upload file"
+msgstr ""
+
+#: includes/frontend-form.php:357
+msgid "Current file:"
+msgstr ""
+
+#: includes/frontend-form.php:358
+msgid "Select a new file to replace the old one."
+msgstr ""
+
+#: includes/frontend-form.php:365
+msgid "Publish"
+msgstr ""
+
+#: includes/frontend-form.php:370
+msgid "📄 Save as template"
+msgstr ""
+
+#: includes/frontend-form.php:374 includes/mail.php:915 includes/mail.php:977 includes/mail.php:1210 includes/survey-builder.php:176 includes/survey-builder.php:277
+msgid "Cancel"
+msgstr ""
+
+#. translators: 1: host, 2: error message
+#: includes/mail-imap.php:131
+#, php-format
+msgid "Cannot connect to %1$s (%2$s)."
+msgstr ""
+
+#: includes/mail-imap.php:136
+msgid "The mail server did not answer as an IMAP server."
+msgstr ""
+
+#: includes/mail-imap.php:142
+msgid "STARTTLS failed."
+msgstr ""
+
+#: includes/mail-imap.php:181
+msgid "Login failed. Please check the e-mail address and the password."
+msgstr ""
+
+#: includes/mail-imap.php:475
+msgid "The server refused to store the message."
+msgstr ""
+
+#: includes/mail-imap.php:501
+msgid "Not connected to the mail server."
+msgstr ""
+
+#: includes/mail-imap.php:508
+msgid "The connection to the mail server was interrupted."
+msgstr ""
+
+#: includes/mail-imap.php:523 includes/mail-imap.php:542
+msgid "The mail server did not answer in time."
+msgstr ""
+
+#: includes/mail.php:133 includes/mail.php:2235 includes/settings.php:507 includes/settings.php:556 includes/settings.php:1099
+msgid "E-mail"
+msgstr ""
+
+#: includes/mail.php:245 includes/mail.php:504
+msgid "Please enter a valid e-mail address."
+msgstr ""
+
+#. translators: %s: domain
+#: includes/mail.php:276
+#, php-format
+msgid "The mail servers of %s could not be found automatically. Please choose your provider or enter the servers manually."
+msgstr ""
+
+#: includes/mail.php:426
+msgid "Server of the intranet"
+msgstr ""
+
+#: includes/mail.php:455 includes/mail.php:1842
+msgid "No mailbox is set up yet."
+msgstr ""
+
+#: includes/mail.php:459
+msgid "The stored password cannot be read any more. Please enter it again under \"Account\"."
+msgstr ""
+
+#: includes/mail.php:463 includes/mail.php:1939
+msgid "No mail server is set for this mailbox."
+msgstr ""
+
+#: includes/mail.php:511
+msgid "Please ask an administrator to set up the mailbox."
+msgstr ""
+
+#: includes/mail.php:523
+msgid "Please enter the incoming and the outgoing mail server."
+msgstr ""
+
+#: includes/mail.php:536
+msgid "Please enter the password of the mailbox."
+msgstr ""
+
+#: includes/mail.php:741
+msgid "The e-mail client is not set up yet. An administrator can switch it on under Settings & documentation → E-mail."
+msgstr ""
+
+#: includes/mail.php:749 includes/mail.php:928
+msgid "Mailbox saved."
+msgstr ""
+
+#: includes/mail.php:750 includes/mail.php:929
+msgid "Mailbox removed from the intranet."
+msgstr ""
+
+#: includes/mail.php:751 includes/mail.php:930
+msgid "The mailbox could not be saved."
+msgstr ""
+
+#: includes/mail.php:792
+msgid "✉️ My mailboxes"
+msgstr ""
+
+#: includes/mail.php:793 includes/mail.php:831 includes/mail.php:998
+msgid "E-mail address"
+msgstr ""
+
+#: includes/mail.php:793 includes/mail.php:998
+msgid "Server"
+msgstr ""
+
+#: includes/mail.php:797
+msgid "set up by the administration"
+msgstr ""
+
+#: includes/mail.php:800 includes/mail.php:1225
+msgid "Open"
+msgstr ""
+
+#: includes/mail.php:805
+msgid "➕ Add mailbox"
+msgstr ""
+
+#: includes/mail.php:806
+msgid "← Back to the mail"
+msgstr ""
+
+#: includes/mail.php:833
+msgid "Password of the mailbox"
+msgstr ""
+
+#: includes/mail.php:836
+msgid "Leave empty to keep the stored password."
+msgstr ""
+
+#: includes/mail.php:840
+msgid "Mail server"
+msgstr ""
+
+#. translators: %s: host name
+#: includes/mail.php:843
+#, php-format
+msgid "Server of the intranet (%s)"
+msgstr ""
+
+#: includes/mail.php:846
+msgid "🔍 Find automatically from the e-mail address"
+msgstr ""
+
+#: includes/mail.php:847
+msgid "Provider"
+msgstr ""
+
+#: includes/mail.php:852
+msgid "✏️ Enter manually"
+msgstr ""
+
+#: includes/mail.php:859
+msgid "None"
+msgstr ""
+
+#: includes/mail.php:865 includes/mail.php:2183
+msgid "Incoming mail (IMAP)"
+msgstr ""
+
+#: includes/mail.php:866 includes/mail.php:869 includes/mail.php:2186 includes/mail.php:2195
+msgid "Port"
+msgstr ""
+
+#: includes/mail.php:867 includes/mail.php:870
+msgid "Encryption"
+msgstr ""
+
+#: includes/mail.php:868 includes/mail.php:2192
+msgid "Outgoing mail (SMTP)"
+msgstr ""
+
+#: includes/mail.php:872
+msgid "User name for the server (if not the e-mail address)"
+msgstr ""
+
+#: includes/mail.php:873
+msgid "Check the certificate of the server (recommended)"
+msgstr ""
+
+#: includes/mail.php:875
+msgid "Gmail, iCloud and others with two-step login need an app password instead of the normal password."
+msgstr ""
+
+#: includes/mail.php:878
+msgid "Sender name"
+msgstr ""
+
+#: includes/mail.php:884 includes/mail.php:1058
+msgid "Signature"
+msgstr ""
+
+#: includes/mail.php:886
+msgid "Own text (below)"
+msgstr ""
+
+#. translators: %s: template name
+#: includes/mail.php:888
+#, php-format
+msgid "Template: %s"
+msgstr ""
+
+#: includes/mail.php:892
+msgid "Simple HTML is allowed (e.g. <b>, <br>). Placeholders: {{Name}}, {{E-Mail}}, {{Abteilung}}, {{Datum}}."
+msgstr ""
+
+#: includes/mail.php:893
+msgid "A template used as signature can contain a logo, a table and the placeholders {{Name}}, {{E-Mail}}, {{Benutzer}}, {{Abteilung}}, {{Telefon}} – they are filled in for every mailbox. Templates whose name starts with \"Signatur\" (or of a type \"Signatur\") are offered here."
+msgstr ""
+
+#: includes/mail.php:905
+msgid "✉️ Mailbox"
+msgstr ""
+
+#: includes/mail.php:905
+msgid "✉️ Add mailbox"
+msgstr ""
+
+#: includes/mail.php:905
+msgid "✉️ Set up your mailbox"
+msgstr ""
+
+#: includes/mail.php:907
+msgid "Enter the e-mail address and the password of the mailbox. The server is found from the address or chosen from the list; the password is stored encrypted and tested before saving."
+msgstr ""
+
+#: includes/mail.php:913 includes/mail.php:975
+msgid "💾 Test and save"
+msgstr ""
+
+#: includes/mail.php:918 includes/mail.php:1005
+msgid "Remove the mailbox from the intranet? The mails on the server are not touched."
+msgstr ""
+
+#: includes/mail.php:918
+msgid "Remove mailbox"
+msgstr ""
+
+#: includes/mail.php:946
+msgid "✉️ Mailboxes"
+msgstr ""
+
+#: includes/mail.php:948
+msgid "The e-mail client is switched off (Settings & documentation → E-mail)."
+msgstr ""
+
+#: includes/mail.php:950
+msgid "Set up mailboxes for employees, e.g. when every mailbox is created separately at the provider. The employee then finds the mailbox on the mail page without entering anything. Several mailboxes per employee are possible (e.g. info@)."
+msgstr ""
+
+#: includes/mail.php:961
+msgid "Change mailbox"
+msgstr ""
+
+#: includes/mail.php:961
+msgid "➕ Add mailbox for an employee"
+msgstr ""
+
+#: includes/mail.php:965 includes/mail.php:998
+msgid "Employee"
+msgstr ""
+
+#: includes/mail.php:993
+msgid "Mailboxes of the employees"
+msgstr ""
+
+#: includes/mail.php:995
+msgid "No mailboxes yet."
+msgstr ""
+
+#: includes/mail.php:998
+msgid "Set up by"
+msgstr ""
+
+#: includes/mail.php:1003
+msgid "the employee"
+msgstr ""
+
+#: includes/mail.php:1023
+msgid "✏️ New e-mail"
+msgstr ""
+
+#: includes/mail.php:1024
+msgid "Search subject, sender, recipient …"
+msgstr ""
+
+#: includes/mail.php:1025
+msgid "Refresh"
+msgstr ""
+
+#: includes/mail.php:1027
+msgid "Mailbox"
+msgstr ""
+
+#: includes/mail.php:1035
+msgid "⚙️ Mailboxes"
+msgstr ""
+
+#: includes/mail.php:1038
+msgid "Folders"
+msgstr ""
+
+#: includes/mail.php:1039
+msgid "Messages"
+msgstr ""
+
+#: includes/mail.php:1040
+msgid "Message"
+msgstr ""
+
+#: includes/mail.php:1040
+msgid "Select a message."
+msgstr ""
+
+#. translators: 1: first message, 2: last message, 3: number of messages
+#: includes/mail.php:1046 includes/mail.php:1191
+msgid "New e-mail"
+msgstr ""
+
+#: includes/mail.php:1047 includes/print.php:45
+msgid "Close"
+msgstr ""
+
+#: includes/mail.php:1049 includes/mail.php:1169 includes/mail.php:2098
+msgid "From"
+msgstr ""
+
+#: includes/mail.php:1050 includes/mail.php:1170 includes/mail.php:2098
+msgid "To"
+msgstr ""
+
+#: includes/mail.php:1051 includes/mail.php:1171
+msgid "Cc"
+msgstr ""
+
+#: includes/mail.php:1052
+msgid "Bcc"
+msgstr ""
+
+#: includes/mail.php:1053 includes/templates.php:705 includes/templates.php:744
+msgid "Subject"
+msgstr ""
+
+#: includes/mail.php:1057
+msgid "📑 Insert template …"
+msgstr ""
+
+#: includes/mail.php:1059
+msgid "📎 From the computer"
+msgstr ""
+
+#: includes/mail.php:1060
+msgid "📂 From the file store"
+msgstr ""
+
+#: includes/mail.php:1061
+msgid "+ Bcc"
+msgstr ""
+
+#: includes/mail.php:1081
+msgid "📤 Send"
+msgstr ""
+
+#: includes/mail.php:1160
+msgid "Inbox"
+msgstr ""
+
+#: includes/mail.php:1161
+msgid "Sent"
+msgstr ""
+
+#: includes/mail.php:1162
+msgid "Trash"
+msgstr ""
+
+#: includes/mail.php:1163
+msgid "Drafts"
+msgstr ""
+
+#: includes/mail.php:1164
+msgid "Junk"
+msgstr ""
+
+#: includes/mail.php:1165
+msgid "Archive"
+msgstr ""
+
+#: includes/mail.php:1167
+msgid "No messages in this folder."
+msgstr ""
+
+#: includes/mail.php:1168 includes/mail.php:2094
+msgid "(no subject)"
+msgstr ""
+
+#: includes/mail.php:1172 includes/mail.php:2098 includes/survey-builder.php:393 includes/survey-builder.php:731 includes/templates.php:704 includes/templates.php:718
+msgid "Date"
+msgstr ""
+
+#: includes/mail.php:1173
+msgid "↩ Reply"
+msgstr ""
+
+#: includes/mail.php:1174
+msgid "↩↩ Reply all"
+msgstr ""
+
+#: includes/mail.php:1175
+msgid "↪ Forward"
+msgstr ""
+
+#: includes/mail.php:1176
+msgid "🗑 Delete"
+msgstr ""
+
+#: includes/mail.php:1177
+msgid "Move to …"
+msgstr ""
+
+#: includes/mail.php:1178
+msgid "Mark as unread"
+msgstr ""
+
+#: includes/mail.php:1179
+msgid "⚑ Flag"
+msgstr ""
+
+#: includes/mail.php:1180
+msgid "⚑ Remove flag"
+msgstr ""
+
+#: includes/mail.php:1181
+msgid "📄 Save as post"
+msgstr ""
+
+#: includes/mail.php:1182
+msgid "📂 Save in the file store"
+msgstr ""
+
+#: includes/mail.php:1183
+msgid "⬇ Download"
+msgstr ""
+
+#: includes/mail.php:1184 includes/mail.php:2113
+msgid "Attachments"
+msgstr ""
+
+#: includes/mail.php:1185
+msgid "External images are blocked to protect your privacy."
+msgstr ""
+
+#: includes/mail.php:1186
+msgid "Load images"
+msgstr ""
+
+#: includes/mail.php:1187
+msgid "‹ Newer"
+msgstr ""
+
+#: includes/mail.php:1188
+msgid "Older ›"
+msgstr ""
+
+#. translators: 1: first message, 2: last message, 3: number of messages
+#: includes/mail.php:1190
+#, php-format
+msgid "%1$d–%2$d of %3$d"
+msgstr ""
+
+#: includes/mail.php:1192
+msgid "Reply"
+msgstr ""
+
+#: includes/mail.php:1193
+msgid "Forward"
+msgstr ""
+
+#. translators: 1: date, 2: sender
+#: includes/mail.php:1195
+#, php-format
+msgid "On %1$s, %2$s wrote:"
+msgstr ""
+
+#. translators: 1: date, 2: sender
+#: includes/mail.php:1196
+msgid "-------- Forwarded message --------"
+msgstr ""
+
+#: includes/mail.php:1197
+msgid "Sending …"
+msgstr ""
+
+#: includes/mail.php:1198
+msgid "The e-mail has been sent."
+msgstr ""
+
+#: includes/mail.php:1199
+msgid "Please enter at least one recipient."
+msgstr ""
+
+#: includes/mail.php:1200
+msgid "Send without a subject?"
+msgstr ""
+
+#: includes/mail.php:1201
+msgid "Discard this e-mail?"
+msgstr ""
+
+#: includes/mail.php:1202
+msgid "Delete this message permanently?"
+msgstr ""
+
+#: includes/mail.php:1203
+msgid "The file is too large."
+msgstr ""
+
+#: includes/mail.php:1204
+msgid "Choose files from the file store"
+msgstr ""
+
+#: includes/mail.php:1205
+msgid "Choose a folder in the file store"
+msgstr ""
+
+#: includes/mail.php:1206
+msgid "⬆ Up"
+msgstr ""
+
+#: includes/mail.php:1208
+msgid "📂 Save here"
+msgstr ""
+
+#: includes/mail.php:1209
+msgid "Add"
+msgstr ""
+
+#: includes/mail.php:1211 includes/settings.php:793 includes/settings.php:1242
+msgid "Save"
+msgstr ""
+
+#. translators: %s: path of the saved file
+#: includes/mail.php:1213
+#, php-format
+msgid "Saved: %s"
+msgstr ""
+
+#. translators: %s: path of the saved file
+#: includes/mail.php:1214
+msgid "Save e-mail as post"
+msgstr ""
+
+#: includes/mail.php:1215 includes/survey-builder.php:64 includes/survey-builder.php:131 includes/survey-builder.php:224
+msgid "Title"
+msgstr ""
+
+#: includes/mail.php:1223
+msgid "Save the attachments in the file store (folder below)"
+msgstr ""
+
+#: includes/mail.php:1224
+msgid "The post has been created."
+msgstr ""
+
+#: includes/mail.php:1226
+msgid "Error"
+msgstr ""
+
+#: includes/mail.php:1227
+msgid "Replace the current text with the template?"
+msgstr ""
+
+#: includes/mail.php:1229 includes/sidebar-filter.php:112 includes/sidebar-filter.php:118 includes/sidebar-filter.php:124
+msgid "Remove"
+msgstr ""
+
+#: includes/mail.php:1230
+msgid "Select"
+msgstr ""
+
+#: includes/mail.php:1231
+msgid "✍ No signature"
+msgstr ""
+
+#: includes/mail.php:1232
+msgid "✍ My signature"
+msgstr ""
+
+#. translators: %s: template name
+#: includes/mail.php:1234
+#, php-format
+msgid "✍ Template: %s"
+msgstr ""
+
+#: includes/mail.php:1286
+msgid "The e-mail client is switched off."
+msgstr ""
+
+#: includes/mail.php:1429
+msgid "The message no longer exists."
+msgstr ""
+
+#: includes/mail.php:1636
+msgid "My folder"
+msgstr ""
+
+#: includes/mail.php:1641 includes/mail.php:1684
+msgid "No access to this folder."
+msgstr ""
+
+#. translators: %s: file name
+#: includes/mail.php:1694
+#, php-format
+msgid "This file type cannot be stored in the file store: %s"
+msgstr ""
+
+#: includes/mail.php:1705
+msgid "The file could not be saved."
+msgstr ""
+
+#: includes/mail.php:1732 includes/mail.php:1765
+msgid "Attachment not found."
+msgstr ""
+
+#: includes/mail.php:1790
+msgid "Template not found."
+msgstr ""
+
+#: includes/mail.php:1848
+msgid "Please enter at least one valid recipient."
+msgstr ""
+
+#. translators: %s: file
+#: includes/mail.php:1889
+#, php-format
+msgid "No access to %s."
+msgstr ""
+
+#: includes/mail.php:1920
+msgid "The attachments are larger than 25 MB."
+msgstr ""
+
+#. translators: %s: error message of the mail server
+#: includes/mail.php:1985
+#, php-format
+msgid "The e-mail could not be sent: %s"
+msgstr ""
+
+#. translators: %s: error message of the mail server
+#: includes/mail.php:1985
+msgid "unknown error"
+msgstr ""
+
+#: includes/mail.php:2155
+msgid "None (not recommended)"
+msgstr ""
+
+#: includes/mail.php:2161 includes/mail.php:2165
+msgid "E-mail client"
+msgstr ""
+
+#: includes/mail.php:2162
+msgid "Employees read and send the mail of their own mailboxes in the intranet. Every mailbox can use its own server (provider list or automatic detection) – a central server is optional: if all addresses are at the same provider, enter it below and employees only need address and password. Administrators can set up mailboxes for employees in the frontend admin panel (tab \"E-mail\")."
+msgstr ""
+
+#: includes/mail.php:2166
+msgid "Switch on the e-mail client"
+msgstr ""
+
+#: includes/mail.php:2169
+msgid "Mail page"
+msgstr ""
+
+#: includes/mail.php:2171
+msgid "— create automatically —"
+msgstr ""
+
+#: includes/mail.php:2172
+msgid "Page with <code>[riict_mail]</code>."
+msgstr ""
+
+#: includes/mail.php:2176
+msgid "Own servers"
+msgstr ""
+
+#: includes/mail.php:2177
+msgid "Employees may add mailboxes of any provider themselves (otherwise only administrators, or the central server)"
+msgstr ""
+
+#: includes/mail.php:2180
+msgid "Central server (optional)"
+msgstr ""
+
+#: includes/mail.php:2188
+msgid "Usually port 993 with SSL/TLS."
+msgstr ""
+
+#: includes/mail.php:2197
+msgid "Usually port 465 with SSL/TLS or 587 with STARTTLS. The same user name and password as for IMAP are used."
+msgstr ""
+
+#: includes/mail.php:2201
+msgid "User name"
+msgstr ""
+
+#: includes/mail.php:2203
+msgid "the complete e-mail address (most providers)"
+msgstr ""
+
+#: includes/mail.php:2204
+msgid "only the part before the @"
+msgstr ""
+
+#: includes/mail.php:2208
+msgid "Domain"
+msgstr ""
+
+#: includes/mail.php:2211
+msgid "Optional: domain of the company addresses, shown as an example when a user sets up the mailbox."
+msgstr ""
+
+#: includes/mail.php:2215
+msgid "Certificates"
+msgstr ""
+
+#: includes/mail.php:2216
+msgid "Check the certificate of the mail server (recommended; switch off only for servers with a self-signed certificate)"
+msgstr ""
+
+#: includes/meta-boxes.php:11
+msgid "Attached file"
+msgstr ""
+
+#: includes/meta-boxes.php:24
+msgid "No file selected"
+msgstr ""
+
+#: includes/meta-boxes.php:25
+msgid "Choose file from media library"
+msgstr ""
+
+#: includes/meta-boxes.php:58
+msgid "Classification (type & department)"
+msgstr ""
+
+#: includes/post-types.php:8 includes/post-types.php:14 includes/sidebar-filter.php:109
+msgid "Documents"
+msgstr ""
+
+#: includes/post-types.php:9 includes/print.php:47
+msgid "Document"
+msgstr ""
+
+#: includes/post-types.php:10
+msgid "RIICT Intranet"
+msgstr ""
+
+#: includes/post-types.php:11
+msgid "New document"
+msgstr ""
+
+#: includes/post-types.php:12
+msgid "Create new document"
+msgstr ""
+
+#: includes/post-types.php:13
+msgid "Edit document"
+msgstr ""
+
+#: includes/post-types.php:15
+msgid "View document"
+msgstr ""
+
+#: includes/post-types.php:30
+msgid "Document categories"
+msgstr ""
+
+#: includes/post-types.php:39 includes/post-types.php:41 includes/post-types.php:45
+msgid "News & reports"
+msgstr ""
+
+#: includes/post-types.php:40
+msgid "Post"
+msgstr ""
+
+#: includes/post-types.php:42 includes/settings.php:504 includes/sidebar-user.php:115
+msgid "New post"
+msgstr ""
+
+#: includes/post-types.php:43
+msgid "Create new post"
+msgstr ""
+
+#: includes/post-types.php:46
+msgid "View post"
+msgstr ""
+
+#: includes/post-types.php:62 includes/post-types.php:99 includes/post-types.php:99
+msgid "News categories"
+msgstr ""
+
+#: includes/post-types.php:71
+msgid "Form answers"
+msgstr ""
+
+#: includes/post-types.php:72
+msgid "Answer"
+msgstr ""
+
+#: includes/post-types.php:98 includes/post-types.php:98
+msgid "New news post"
+msgstr ""
+
+#: includes/print.php:33 includes/print.php:70
+msgid "🖨️ Print preview"
+msgstr ""
+
+#: includes/print.php:43
+msgid "Print preview (A4)"
+msgstr ""
+
+#: includes/print.php:44
+msgid "🖨️ Print"
+msgstr ""
+
+#: includes/print.php:46
+msgid "There is no content to print yet."
+msgstr ""
+
+#: includes/print.php:48
+msgid "Print title"
+msgstr ""
+
+#: includes/print.php:49
+msgid "Presentation"
+msgstr ""
+
+#: includes/print.php:50
+msgid "Previous slide"
+msgstr ""
+
+#: includes/print.php:51
+msgid "Next slide"
+msgstr ""
+
+#: includes/print.php:52
+msgid "End presentation (Esc)"
+msgstr ""
+
+#: includes/print.php:68
+msgid "▶ Present"
+msgstr ""
+
+#: includes/protection.php:112
+msgid "You do not have permission to view this content."
+msgstr ""
+
+#: includes/settings.php:125 includes/sidebar-filter.php:109
+msgid "News"
+msgstr ""
+
+#: includes/settings.php:126
+msgid "Article"
+msgstr ""
+
+#: includes/settings.php:127
+msgid "Report"
+msgstr ""
+
+#: includes/settings.php:316 includes/settings.php:317
+msgid "Settings & documentation"
+msgstr ""
+
+#: includes/settings.php:324 includes/settings.php:325 includes/settings.php:1219
+msgid "Public pages"
+msgstr ""
+
+#: includes/settings.php:502 includes/settings.php:900 includes/settings.php:905 includes/settings.php:910 includes/settings.php:915 includes/settings.php:920
+msgid "Dashboard"
+msgstr ""
+
+#: includes/settings.php:510 includes/sidebar-user.php:161
+msgid "Administration"
+msgstr ""
+
+#: includes/settings.php:513 includes/sidebar-user.php:169
+msgid "🚪 Log out"
+msgstr ""
+
+#: includes/settings.php:531
+msgid "Pages saved."
+msgstr ""
+
+#: includes/settings.php:547
+msgid "RIICT Intranet – Settings & documentation"
+msgstr ""
+
+#: includes/settings.php:552 includes/settings.php:567
+msgid "Pages"
+msgstr ""
+
+#: includes/settings.php:553
+msgid "Appearance"
+msgstr ""
+
+#: includes/settings.php:557
+msgid "Departments & types"
+msgstr ""
+
+#: includes/settings.php:558
+msgid "Shortcodes"
+msgstr ""
+
+#: includes/settings.php:559
+msgid "Help"
+msgstr ""
+
+#: includes/settings.php:568
+msgid "Assign the shortcodes to their pages. After saving a post, the user is redirected to the dashboard page."
+msgstr ""
+
+#: includes/settings.php:578
+msgid "<code>[intranet_dokumente]</code> – overview of all posts and documents"
+msgstr ""
+
+#: includes/settings.php:585
+msgid "<code>[riict_form]</code> – create/edit a post or document"
+msgstr ""
+
+#: includes/settings.php:592
+msgid "<code>[riict_login]</code> – custom login page (replaces wp-login.php if configured)"
+msgstr ""
+
+#: includes/settings.php:599
+msgid "<code>[riict_admin]</code> – complete admin panel in the front end"
+msgstr ""
+
+#: includes/settings.php:606
+msgid "<code>[riict_survey_list]</code> and <code>[riict_survey_builder]</code> – create and evaluate forms"
+msgstr ""
+
+#: includes/settings.php:613
+msgid "<code>[riict_folders]</code> – overview of all folders (shared, departments, personal)"
+msgstr ""
+
+#: includes/settings.php:618
+msgid "Buttons"
+msgstr ""
+
+#: includes/settings.php:619
+msgid "Colours of the button types in the frontend. Leave the default to use the colour of the plugin."
+msgstr ""
+
+#: includes/settings.php:640
+msgid "Reset all button colours to the default"
+msgstr ""
+
+#: includes/settings.php:648
+msgid "Department pages"
+msgstr ""
+
+#: includes/settings.php:652
+msgid "Create a page for every department automatically"
+msgstr ""
+
+#: includes/settings.php:654
+msgid "Page title <code>Department: {Name}</code> with <code>[riict_abteilung_page abt=\"{slug}\"]</code> – contains forms, articles and the department's file store."
+msgstr ""
+
+#: includes/settings.php:658
+msgid "Type pages"
+msgstr ""
+
+#: includes/settings.php:662
+msgid "Create a page for every type automatically"
+msgstr ""
+
+#: includes/settings.php:666
+msgid "Add the pages to the menu of the theme"
+msgstr ""
+
+#: includes/settings.php:668
+msgid "Page with the name of the type and <code>[intranet_dokumente art=\"{slug}\"]</code>, below the dashboard page. Classic menus get a menu item; block themes show the page in the \"Page list\" navigation. <code>[riict_arten_nav]</code> shows all types, forms and templates as a list."
+msgstr ""
+
+#: includes/settings.php:672
+msgid "User pages"
+msgstr ""
+
+#: includes/settings.php:676
+msgid "Create a page for every user automatically"
+msgstr ""
+
+#: includes/settings.php:678
+msgid "Page title <code>Employee: {Name}</code> with <code>[riict_user_page user=\"{ID}\"]</code> – contains profile, own posts and the personal file store."
+msgstr ""
+
+#: includes/settings.php:685
+msgid "🔒 Only the user + administrators"
+msgstr ""
+
+#: includes/settings.php:686
+msgid "👥 All logged-in employees (profile & public posts)"
+msgstr ""
+
+#: includes/settings.php:688
+msgid "In both cases, the personal file store and private posts are only visible to the owner and administrators."
+msgstr ""
+
+#: includes/settings.php:695
+msgid "Create forms"
+msgstr ""
+
+#: includes/settings.php:702
+msgid "Applies to the form editor, editing and deleting as well as the results including CSV export. The capability <code>edit_others_posts</code> is checked (editor and above)."
+msgstr ""
+
+#: includes/settings.php:706
+msgid "Emergency access to personal folders"
+msgstr ""
+
+#: includes/settings.php:710
+msgid "In principle, administrators have <strong>no</strong> access to personal folders. In the frontend panel under <strong>📂 Folders</strong> access can be taken over for a limited time – with a reason and a log entry."
+msgstr ""
+
+#: includes/settings.php:713
+msgid "Inform the affected user by e-mail"
+msgstr ""
+
+#: includes/settings.php:722
+msgid "Use the drag-and-drop editor (Frontend Page Builder) for documents and news"
+msgstr ""
+
+#: includes/settings.php:724
+msgid "If the plugin “Frontend Page Builder” is installed, it is used; otherwise the bundled copy. Without the checkmark, the classic WordPress editor is used. Existing content is kept in both cases."
+msgstr ""
+
+#: includes/settings.php:728
+msgid "Department folders for admins"
+msgstr ""
+
+#: includes/settings.php:732
+msgid "Administrators see the file store of <strong>all</strong> departments"
+msgstr ""
+
+#: includes/settings.php:734
+msgid "Without the checkmark, administrators also only see the folders and menu items of the departments they are assigned to."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/settings.php:743
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/settings.php:746
+msgid "Daily snapshot at"
+msgstr ""
+
+#: includes/settings.php:751
+msgid "(local time)"
+msgstr ""
+
+#: includes/settings.php:752
+msgid "Every night the state of the file store is saved (“shadow copy”), deleted files go to the recycle bin. Users can open previous states in the file browser and restore files themselves. Thanks to hard links, unchanged files take no extra space."
+msgstr ""
+
+#: includes/settings.php:756
+msgid "File preview"
+msgstr ""
+
+#: includes/settings.php:760
+msgid "View files in the file browser with one click instead of downloading them"
+msgstr ""
+
+#: includes/settings.php:762
+msgid "Images, PDF, text, Word (docx), Excel/spreadsheets (xlsx, xls, ods, csv), PowerPoint (pptx) and odt are displayed in the browser. All display libraries are included in the plugin – the files never leave the intranet."
+msgstr ""
+
+#: includes/settings.php:764
+msgid "LibreOffice path (optional)"
+msgstr ""
+
+#: includes/settings.php:765
+msgid "automatic, e.g. /usr/bin/soffice"
+msgstr ""
+
+#: includes/settings.php:774
+msgid "Empty = official draw.io editor (embed.diagrams.net). The drawing is only passed on in the browser and saved in the file store, not at draw.io. To run the editor yourself (e.g. Docker image <code>jgraph/drawio</code>), enter its address here."
+msgstr ""
+
+#: includes/settings.php:778
+msgid "Office documents"
+msgstr ""
+
+#: includes/settings.php:782
+msgid "Show an \"Open in Office\" link for Word, Excel and PowerPoint files"
+msgstr ""
+
+#: includes/settings.php:784
+msgid "Uses the Office URI scheme (<code>ms-word:ofe|u|…</code>). Word, Excel and PowerPoint open the file directly from the intranet. <strong>Saving back</strong> only works with a WebDAV or WOPI server (e.g. Collabora Online, ONLYOFFICE Docs) – without one, Office opens the file read-only."
+msgstr ""
+
+#: includes/settings.php:799 includes/user-pages.php:469
+msgid "🔄 Create missing pages & folders now"
+msgstr ""
+
+#: includes/settings.php:800
+msgid "Creates missing department and user pages as well as all folders in the file store."
+msgstr ""
+
+#: includes/settings.php:805
+msgid "Departments are created as roles (<code>riict_abt_*</code>) and control access to posts, folders and forms."
+msgstr ""
+
+#: includes/settings.php:811
+msgid "+ Add department"
+msgstr ""
+
+#: includes/settings.php:815
+msgid "Role slug"
+msgstr ""
+
+#: includes/settings.php:815 includes/settings.php:889 includes/settings.php:1251 includes/user-pages.php:477 includes/user-pages.php:503
+msgid "Page"
+msgstr ""
+
+#: includes/settings.php:832
+msgid "open"
+msgstr ""
+
+#: includes/settings.php:836
+msgid "Really delete this department?"
+msgstr ""
+
+#: includes/settings.php:849 includes/sync.php:1376
+msgid "Types"
+msgstr ""
+
+#: includes/settings.php:850
+msgid "Types classify posts and are used as a filter on the dashboard."
+msgstr ""
+
+#: includes/settings.php:855
+msgid "e.g. News, Article, Report, Circular ..."
+msgstr ""
+
+#: includes/settings.php:856
+msgid "+ Add type"
+msgstr ""
+
+#: includes/settings.php:869
+msgid "Really delete this type?"
+msgstr ""
+
+#: includes/settings.php:882
+msgid "Shortcode documentation"
+msgstr ""
+
+#: includes/settings.php:887 includes/user-pages.php:477 includes/user-pages.php:503
+msgid "Shortcode"
+msgstr ""
+
+#: includes/settings.php:888 includes/survey-builder.php:136 includes/survey-builder.php:229 includes/templates.php:724
+msgid "Description"
+msgstr ""
+
+#: includes/settings.php:895
+msgid "DASHBOARD & CONTENT"
+msgstr ""
+
+#: includes/settings.php:899
+msgid "Dashboard: all posts and documents as cards with a filter bar"
+msgstr ""
+
+#: includes/settings.php:904
+msgid "Show only one post type: <code>riict_document</code> or <code>riict_news</code>"
+msgstr ""
+
+#: includes/settings.php:909
+msgid "Show only one type (see the table above for the slug)"
+msgstr ""
+
+#: includes/settings.php:914
+msgid "Only posts of one department (slug without <code>riict_abt_</code>)"
+msgstr ""
+
+#: includes/settings.php:919
+msgid "Only posts of one category"
+msgstr ""
+
+#: includes/settings.php:929
+msgid "Form for documents (including file upload, type, department, visibility)"
+msgstr ""
+
+#: includes/settings.php:930 includes/settings.php:935 includes/survey-builder.php:1119
+msgid "Form"
+msgstr ""
+
+#: includes/settings.php:934
+msgid "Form for news & reports (without file upload)"
+msgstr ""
+
+#: includes/settings.php:944
+msgid "Custom login page (theme logo, password toggle)"
+msgstr ""
+
+#: includes/settings.php:945 includes/settings.php:950 includes/settings.php:955
+msgid "Login"
+msgstr ""
+
+#: includes/settings.php:949
+msgid "Custom title"
+msgstr ""
+
+#: includes/settings.php:954
+msgid "Lost password page (optional)"
+msgstr ""
+
+#: includes/settings.php:960
+msgid "ADMINISTRATION (admins only)"
+msgstr ""
+
+#: includes/settings.php:964
+msgid "Complete admin panel: settings, departments, types, users, folders, forms"
+msgstr ""
+
+#: includes/settings.php:969
+msgid "Link to the admin panel (only visible to admins)"
+msgstr ""
+
+#: includes/settings.php:970 includes/settings.php:975 includes/settings.php:1000 includes/settings.php:1035 includes/settings.php:1040 includes/settings.php:1045
+msgid "Any"
+msgstr ""
+
+#: includes/settings.php:974
+msgid "Link with custom text"
+msgstr ""
+
+#: includes/settings.php:984
+msgid "Virtual directory: overview of all folders with upload, download and subfolders"
+msgstr ""
+
+#: includes/settings.php:989
+msgid "Without the shared folder"
+msgstr ""
+
+#: includes/settings.php:994
+msgid "Without the personal file store"
+msgstr ""
+
+#: includes/settings.php:999
+msgid "Show only one folder (its root cannot be left)"
+msgstr ""
+
+#: includes/settings.php:1005
+msgid "DEPARTMENT & USER PAGES (created automatically)"
+msgstr ""
+
+#: includes/settings.php:1009
+msgid "Department page: forms, articles <strong>and file store</strong> of the department"
+msgstr ""
+
+#: includes/settings.php:1014
+msgid "Department page without file store (likewise <code>artikel=\"false\"</code>, <code>formulare=\"false\"</code>)"
+msgstr ""
+
+#: includes/settings.php:1019
+msgid "Page of the logged-in user: profile, own posts, personal file store"
+msgstr ""
+
+#: includes/settings.php:1024
+msgid "Page of a specific user (ID or username)"
+msgstr ""
+
+#: includes/settings.php:1029
+msgid "Without file store (likewise <code>beitraege=\"false\"</code>, <code>profil=\"false\"</code>)"
+msgstr ""
+
+#: includes/settings.php:1034
+msgid "Link to the user's own page (e.g. in the menu or sidebar)"
+msgstr ""
+
+#: includes/settings.php:1039
+msgid "Overview of all employee pages (only with visibility “All employees”)"
+msgstr ""
+
+#: includes/settings.php:1044
+msgid "Only employees of one department"
+msgstr ""
+
+#: includes/settings.php:1054
+msgid "Filter by post type, type, department (alternative to the widget)"
+msgstr ""
+
+#: includes/settings.php:1055 includes/settings.php:1060
+msgid "Sidebar"
+msgstr ""
+
+#: includes/settings.php:1059
+msgid "User info box with navigation and logout (alternative to the widget)"
+msgstr ""
+
+#: includes/settings.php:1069
+msgid "Overview of all available forms"
+msgstr ""
+
+#: includes/settings.php:1074
+msgid "Form editor: create and edit surveys"
+msgstr ""
+
+#: includes/settings.php:1079
+msgid "Loaded automatically when a form is opened"
+msgstr ""
+
+#: includes/settings.php:1084
+msgid "Results with evaluation and CSV export (admins only)"
+msgstr ""
+
+#: includes/settings.php:1089
+msgid "Header submenu"
+msgstr ""
+
+#: includes/settings.php:1093
+msgid "all departments as a submenu"
+msgstr ""
+
+#: includes/settings.php:1094
+msgid "Submenu"
+msgstr ""
+
+#: includes/settings.php:1098
+msgid "e-mail client of the logged-in user (switch on under E-mail)"
+msgstr ""
+
+#: includes/settings.php:1103
+msgid "all posts, every type, forms and templates as links"
+msgstr ""
+
+#: includes/settings.php:1104
+msgid "Navigation"
+msgstr ""
+
+#: includes/settings.php:1110
+msgid "URL filter parameters"
+msgstr ""
+
+#: includes/settings.php:1111
+msgid "Appended to the dashboard URL; they override shortcode attributes. Can be combined:"
+msgstr ""
+
+#: includes/settings.php:1113
+msgid "Parameter"
+msgstr ""
+
+#: includes/settings.php:1113
+msgid "Example"
+msgstr ""
+
+#: includes/settings.php:1120
+msgid "<strong>Combined:</strong> <code>?typ=riict_news&art=report</code>"
+msgstr ""
+
+#: includes/settings.php:1123
+msgid "Visibility levels"
+msgstr ""
+
+#: includes/settings.php:1125
+msgid "Level"
+msgstr ""
+
+#: includes/settings.php:1125
+msgid "Icon"
+msgstr ""
+
+#: includes/settings.php:1127
+msgid "Everyone – also without login"
+msgstr ""
+
+#: includes/settings.php:1128
+msgid "All logged-in users"
+msgstr ""
+
+#: includes/settings.php:1129
+msgid "Department only"
+msgstr ""
+
+#: includes/settings.php:1129
+msgid "Only members of the selected department + admins"
+msgstr ""
+
+#: includes/settings.php:1130
+msgid "Private"
+msgstr ""
+
+#: includes/settings.php:1130
+msgid "Only the author + admins"
+msgstr ""
+
+#: includes/settings.php:1135
+msgid "File store (virtual directory)"
+msgstr ""
+
+#: includes/settings.php:1136
+msgid "The folders are created automatically in the upload directory:"
+msgstr ""
+
+#: includes/settings.php:1140
+msgid "blocks direct access through the URL"
+msgstr ""
+
+#: includes/settings.php:1142
+msgid "Sales + admins only (department page)"
+msgstr ""
+
+#: includes/settings.php:1145
+msgid "IT + admins only"
+msgstr ""
+
+#: includes/settings.php:1147
+msgid "Max only (user page)"
+msgstr ""
+
+#: includes/settings.php:1149
+msgid "Uploads from forms"
+msgstr ""
+
+#: includes/settings.php:1150
+msgid "Folders of deleted departments"
+msgstr ""
+
+#: includes/settings.php:1155
+msgid "Who has access"
+msgstr ""
+
+#: includes/settings.php:1155
+msgid "Where visible"
+msgstr ""
+
+#: includes/settings.php:1158
+msgid "Only members of the department (admins only if allowed in the settings)"
+msgstr ""
+
+#: includes/settings.php:1158
+msgid "Department page + <code>[riict_folders]</code>"
+msgstr ""
+
+#: includes/settings.php:1159
+msgid "<strong>Only the user</strong> – administrators only through the time-limited emergency access"
+msgstr ""
+
+#: includes/settings.php:1159
+msgid "User page + <code>[riict_folders]</code>"
+msgstr ""
+
+#: includes/settings.php:1164
+msgid "<strong>Security:</strong> the directory is protected against direct access by <code>.htaccess</code>. Files are delivered through <code>?riict_dl=...</code> – the plugin checks the permission on the server. On <strong>nginx</strong> the <code>.htaccess</code> has no effect; please add the following rule to the server configuration:"
+msgstr ""
+
+#: includes/settings.php:1168
+msgid "Allowed file types:"
+msgstr ""
+
+#: includes/settings.php:1169
+msgid "Maximum file size:"
+msgstr ""
+
+#: includes/settings.php:1170
+msgid "(adjustable with the filters <code>riict_allowed_extensions</code> and <code>riict_max_upload_size</code>)"
+msgstr ""
+
+#: includes/settings.php:1173
+msgid "Widgets"
+msgstr ""
+
+#: includes/settings.php:1174
+msgid "Available under <strong>Appearance → Widgets</strong>:"
+msgstr ""
+
+#: includes/settings.php:1176
+msgid "Widget"
+msgstr ""
+
+#: includes/settings.php:1176
+msgid "Function"
+msgstr ""
+
+#: includes/settings.php:1178 includes/sidebar-filter.php:13
+msgid "Intranet filter"
+msgstr ""
+
+#: includes/settings.php:1178
+msgid "Filter by post type, type, department"
+msgstr ""
+
+#: includes/settings.php:1179 includes/sidebar-user.php:13
+msgid "Intranet user"
+msgstr ""
+
+#: includes/settings.php:1179
+msgid "User info, navigation, logout"
+msgstr ""
+
+#: includes/settings.php:1184
+msgid "Important notes"
+msgstr ""
+
+#: includes/settings.php:1186
+msgid "After <strong>plugin activation</strong> and <strong>updates</strong>: save the permalinks again under Settings → Permalinks"
+msgstr ""
+
+#: includes/settings.php:1187
+msgid "The <strong>login page</strong> should be selected under \"Public pages\""
+msgstr ""
+
+#: includes/settings.php:1188
+msgid "When a <strong>department</strong> is created, its role, folder and department page are created automatically"
+msgstr ""
+
+#: includes/settings.php:1189
+msgid "When a <strong>user</strong> is created, the personal folder and the user page are created automatically"
+msgstr ""
+
+#: includes/settings.php:1190
+msgid "Something missing (e.g. after an update)? Use the button <strong>“Create missing pages &amp; folders now”</strong> above"
+msgstr ""
+
+#: includes/settings.php:1191
+msgid "Deleted departments: the page is moved to the trash, a folder that is not empty is renamed to <code>_archiv-{slug}-{date}</code>"
+msgstr ""
+
+#: includes/settings.php:1192
+msgid "Deleted users: the page is moved to the trash, posts are assigned to the administrator who deleted the user, the personal folder is kept"
+msgstr ""
+
+#: includes/settings.php:1193
+msgid "<strong>Personal folders:</strong> administrators have no access. Emergency access in the frontend panel under <strong>📂 Folders</strong> – time-limited, with a reason, logged"
+msgstr ""
+
+#: includes/settings.php:1194
+msgid "<strong>Folder upload:</strong> a whole folder including subfolders can be uploaded in the file browser (migration). The limit is <code>max_file_uploads</code> in the PHP configuration – 20 files per upload by default"
+msgstr ""
+
+#: includes/settings.php:1195
+msgid "<strong>Forms:</strong> enabled for editors and administrators by default, can be changed above under \"Forms &amp; files\""
+msgstr ""
+
+#: includes/settings.php:1196
+msgid "The <strong>admin page</strong> does not need to be public – the ⚙️ link in the user bar works without it"
+msgstr ""
+
+#: includes/settings.php:1197
+msgid "Forms are saved as JSON files – they can be backed up or migrated by FTP"
+msgstr ""
+
+#: includes/settings.php:1198
+msgid "All CSS classes use the prefix <code>riict-</code> and can be overridden in the theme"
+msgstr ""
+
+#: includes/settings.php:1211
+msgid "✅ Public pages saved."
+msgstr ""
+
+#: includes/settings.php:1220
+msgid "These pages are accessible <strong>without login</strong>. All other pages redirect visitors who are not logged in to the login page."
+msgstr ""
+
+#: includes/settings.php:1226
+msgid "Select pages"
+msgstr ""
+
+#: includes/settings.php:1228
+msgid "No published pages found."
+msgstr ""
+
+#: includes/settings.php:1246
+msgid "Currently public pages"
+msgstr ""
+
+#: includes/settings.php:1248
+msgid "No pages selected – the whole intranet is protected."
+msgstr ""
+
+#: includes/settings.php:1333
+msgid "📁 All"
+msgstr ""
+
+#: includes/settings.php:1361
+msgid "Create buttons"
+msgstr ""
+
+#: includes/settings.php:1362
+msgid "\"Create new post\", \"Create new form\", \"Create new template\" on the dashboard."
+msgstr ""
+
+#: includes/settings.php:1364 includes/settings.php:1373 includes/settings.php:1382 includes/settings.php:1390
+msgid "Background"
+msgstr ""
+
+#: includes/settings.php:1365 includes/settings.php:1374 includes/settings.php:1383 includes/settings.php:1391
+msgid "Mouse over"
+msgstr ""
+
+#: includes/settings.php:1366 includes/settings.php:1375
+msgid "Text"
+msgstr ""
+
+#: includes/settings.php:1370
+msgid "Action buttons"
+msgstr ""
+
+#: includes/settings.php:1371
+msgid "Open, download, save, print preview, templates …"
+msgstr ""
+
+#: includes/settings.php:1379
+msgid "Edit buttons"
+msgstr ""
+
+#: includes/settings.php:1380
+msgid "\"Edit\" on posts."
+msgstr ""
+
+#: includes/settings.php:1387
+msgid "Delete buttons"
+msgstr ""
+
+#: includes/settings.php:1388
+msgid "\"Delete\" on posts and files."
+msgstr ""
+
+#: includes/sidebar-filter.php:15
+msgid "Filter by post type, type and department on the intranet dashboard."
+msgstr ""
+
+#: includes/sidebar-filter.php:26 includes/sidebar-filter.php:35 includes/sidebar-filter.php:48
+msgid "Filter"
+msgstr ""
+
+#: includes/sidebar-filter.php:38
+msgid "Title:"
+msgstr ""
+
+#: includes/sidebar-filter.php:105
+msgid "Active filters:"
+msgstr ""
+
+#: includes/sidebar-filter.php:127
+msgid "Clear all"
+msgstr ""
+
+#: includes/sidebar-filter.php:177 includes/templates.php:414
+msgid "All"
+msgstr ""
+
+#: includes/sidebar-user.php:14
+msgid "Shows user info, navigation and logout."
+msgstr ""
+
+#: includes/sidebar-user.php:30
+msgid "Title (empty = no title):"
+msgstr ""
+
+#: includes/sidebar-user.php:33
+msgid "My account"
+msgstr ""
+
+#: includes/sidebar-user.php:102 includes/sync.php:1431 includes/user-pages.php:285
+msgid "Posts"
+msgstr ""
+
+#: includes/sidebar-user.php:123 includes/templates.php:489
+msgid "New template"
+msgstr ""
+
+#: includes/sidebar-user.php:131
+msgid "My page"
+msgstr ""
+
+#: includes/survey-builder.php:10
+msgid "No permission. Only administrators can edit forms."
+msgstr ""
+
+#: includes/survey-builder.php:45
+msgid "📝 Form builder"
+msgstr ""
+
+#: includes/survey-builder.php:46
+msgid "Create and edit forms for your surveys."
+msgstr ""
+
+#: includes/survey-builder.php:49 includes/survey-builder.php:845
+msgid "➕ Create new form"
+msgstr ""
+
+#: includes/survey-builder.php:50 includes/survey-builder.php:118 includes/survey-builder.php:210 includes/survey-builder.php:1004
+msgid "← Back to overview"
+msgstr ""
+
+#: includes/survey-builder.php:56
+msgid "Existing forms"
+msgstr ""
+
+#: includes/survey-builder.php:59
+msgid "No forms yet. Create your first form!"
+msgstr ""
+
+#: includes/survey-builder.php:66 includes/survey-builder.php:152 includes/survey-builder.php:247 includes/survey-builder.php:1119
+msgid "Questions"
+msgstr ""
+
+#: includes/survey-builder.php:86
+msgid "Really delete? All answers will be deleted as well."
+msgstr ""
+
+#: includes/survey-builder.php:116
+msgid "📝 Create new form"
+msgstr ""
+
+#: includes/survey-builder.php:128 includes/survey-builder.php:221
+msgid "Form settings"
+msgstr ""
+
+#: includes/survey-builder.php:141 includes/survey-builder.php:234
+msgid "Department / folder"
+msgstr ""
+
+#: includes/survey-builder.php:155 includes/survey-builder.php:250
+msgid "➕ Text field"
+msgstr ""
+
+#: includes/survey-builder.php:156 includes/survey-builder.php:251
+msgid "➕ Text area"
+msgstr ""
+
+#: includes/survey-builder.php:157 includes/survey-builder.php:252
+msgid "➕ Number"
+msgstr ""
+
+#: includes/survey-builder.php:158 includes/survey-builder.php:253
+msgid "➕ E-mail"
+msgstr ""
+
+#: includes/survey-builder.php:159 includes/survey-builder.php:254
+msgid "➕ Date"
+msgstr ""
+
+#: includes/survey-builder.php:160 includes/survey-builder.php:255
+msgid "➕ Dropdown"
+msgstr ""
+
+#: includes/survey-builder.php:161 includes/survey-builder.php:256
+msgid "➕ Single choice"
+msgstr ""
+
+#: includes/survey-builder.php:162 includes/survey-builder.php:257
+msgid "➕ Multiple choice"
+msgstr ""
+
+#: includes/survey-builder.php:163 includes/survey-builder.php:258
+msgid "➕ Heading"
+msgstr ""
+
+#: includes/survey-builder.php:164 includes/survey-builder.php:259
+msgid "➕ Info text"
+msgstr ""
+
+#: includes/survey-builder.php:175 includes/survey-builder.php:276
+msgid "💾 Save form"
+msgstr ""
+
+#: includes/survey-builder.php:194 includes/survey-builder.php:716 includes/survey-builder.php:772 includes/survey-builder.php:1032
+msgid "Form not found."
+msgstr ""
+
+#: includes/survey-builder.php:208
+msgid "✏️ Edit form:"
+msgstr ""
+
+#: includes/survey-builder.php:211
+msgid "👁️ Preview"
+msgstr ""
+
+#: includes/survey-builder.php:387
+msgid "Heading"
+msgstr ""
+
+#: includes/survey-builder.php:388
+msgid "Info text"
+msgstr ""
+
+#: includes/survey-builder.php:389
+msgid "Text field"
+msgstr ""
+
+#: includes/survey-builder.php:390
+msgid "Text area"
+msgstr ""
+
+#: includes/survey-builder.php:391
+msgid "Number"
+msgstr ""
+
+#: includes/survey-builder.php:394
+msgid "Dropdown"
+msgstr ""
+
+#: includes/survey-builder.php:395
+msgid "Single choice"
+msgstr ""
+
+#: includes/survey-builder.php:396
+msgid "Multiple choice"
+msgstr ""
+
+#: includes/survey-builder.php:437
+msgid "Untitled"
+msgstr ""
+
+#: includes/survey-builder.php:668
+msgid "Answer:"
+msgstr ""
+
+#: includes/survey-builder.php:731
+msgid "No."
+msgstr ""
+
+#: includes/survey-builder.php:742 includes/survey-builder.php:1061
+msgid "Deleted"
+msgstr ""
+
+#: includes/survey-builder.php:766
+msgid "Form saved."
+msgstr ""
+
+#: includes/survey-builder.php:767
+msgid "Form deleted."
+msgstr ""
+
+#: includes/survey-builder.php:768
+msgid "Answer saved."
+msgstr ""
+
+#: includes/survey-builder.php:769
+msgid "No permission."
+msgstr ""
+
+#: includes/survey-builder.php:771
+msgid "Please fill in all required fields."
+msgstr ""
+
+#: includes/survey-builder.php:773
+msgid "Please select a department."
+msgstr ""
+
+#: includes/survey-builder.php:808
+msgid "Forms available to fill in."
+msgstr ""
+
+#: includes/survey-builder.php:811 includes/survey-builder.php:1115
+msgid "No forms yet."
+msgstr ""
+
+#: includes/survey-builder.php:834 includes/survey-builder.php:1147
+msgid "📊 Results"
+msgstr ""
+
+#: includes/survey-builder.php:835
+msgid "Copy link"
+msgstr ""
+
+#: includes/survey-builder.php:878
+msgid "This form does not exist or has been deleted."
+msgstr ""
+
+#: includes/survey-builder.php:885
+msgid "No permission for this form."
+msgstr ""
+
+#: includes/survey-builder.php:903
+msgid "👁️ Preview mode: you are viewing the form. Input is disabled."
+msgstr ""
+
+#: includes/survey-builder.php:999
+msgid "← Back to editing"
+msgstr ""
+
+#: includes/survey-builder.php:1002
+msgid "📤 Submit"
+msgstr ""
+
+#: includes/survey-builder.php:1026
+msgid "No form specified."
+msgstr ""
+
+#: includes/survey-builder.php:1040
+msgid "📊 Results:"
+msgstr ""
+
+#: includes/survey-builder.php:1047
+msgid "📥 Export as CSV"
+msgstr ""
+
+#: includes/survey-builder.php:1050
+msgid "Individual answers"
+msgstr ""
+
+#: includes/survey-builder.php:1053
+msgid "No answers yet."
+msgstr ""
+
+#: includes/survey-builder.php:1099
+msgid "Forms & surveys"
+msgstr ""
+
+#: includes/survey-builder.php:1101
+msgid "Forms are saved as JSON files in the folder of the file store (<code>/wp-content/uploads/riict/{folder}/{form}.json</code>) and appear automatically on the page of the department."
+msgstr ""
+
+#: includes/survey-builder.php:1106
+msgid "➕ Open form editor"
+msgstr ""
+
+#: includes/survey-builder.php:1110
+msgid "No forms page has been assigned yet. Please select a page with <code>[riict_survey_list]</code> or <code>[riict_survey_builder]</code> in the “Settings” tab."
+msgstr ""
+
+#: includes/sync.php:170
+msgid "Synchronisation is not active on this site."
+msgstr ""
+
+#: includes/sync.php:177
+msgid "Signature missing or expired (check the server clocks)."
+msgstr ""
+
+#: includes/sync.php:183
+msgid "Invalid signature – is the key the same on both sites?"
+msgstr ""
+
+#: includes/sync.php:188
+msgid "Request has already been used."
+msgstr ""
+
+#: includes/sync.php:491
+msgid "Media file"
+msgstr ""
+
+#: includes/sync.php:491
+msgid "incomplete"
+msgstr ""
+
+#: includes/sync.php:557
+msgid "not saved"
+msgstr ""
+
+#: includes/sync.php:868
+msgid "Download incomplete"
+msgstr ""
+
+#: includes/sync.php:1003
+msgid "File list:"
+msgstr ""
+
+#: includes/sync.php:1108
+msgid "Changes:"
+msgstr ""
+
+#: includes/sync.php:1117
+msgid "Different versions: here"
+msgstr ""
+
+#: includes/sync.php:1117
+msgid ", partner"
+msgstr ""
+
+#: includes/sync.php:1117
+msgid ". Please bring both sites to the same version."
+msgstr ""
+
+#: includes/sync.php:1171
+msgid "Aborted:"
+msgstr ""
+
+#: includes/sync.php:1220
+msgid "RIICT Sync ("
+msgstr ""
+
+#: includes/sync.php:1277
+msgid "✅ Connected to “"
+msgstr ""
+
+#: includes/sync.php:1277
+msgid "), version"
+msgstr ""
+
+#: includes/sync.php:1279
+msgid "– ⚠️ the server clocks differ by"
+msgstr ""
+
+#: includes/sync.php:1279
+msgid "s."
+msgstr ""
+
+#: includes/sync.php:1282
+msgid "– ⚠️ different plugin version than here ("
+msgstr ""
+
+#: includes/sync.php:1306
+msgid "Synchronisation settings saved."
+msgstr ""
+
+#: includes/sync.php:1307
+msgid "Connection test done – see the result below."
+msgstr ""
+
+#: includes/sync.php:1308
+msgid "Sync completed – see the log for the result."
+msgstr ""
+
+#: includes/sync.php:1309
+msgid "File sync reset. The next run compares all files again (nothing is deleted)."
+msgstr ""
+
+#: includes/sync.php:1310
+msgid "A sync is already running."
+msgstr ""
+
+#: includes/sync.php:1311
+msgid "Please enter the partner address and key and activate first."
+msgstr ""
+
+#: includes/sync.php:1312
+msgid "The key must be at least 32 characters long (letters and digits)."
+msgstr ""
+
+#: includes/sync.php:1313
+msgid "This site cannot be its own partner."
+msgstr ""
+
+#: includes/sync.php:1324
+msgid "🔄 Synchronisation with a second site"
+msgstr ""
+
+#: includes/sync.php:1326
+msgid "Keeps two intranet sites on different servers up to date in both directions: documents, news, form answers, departments, types, department memberships and the complete file store. User accounts are not transferred – they are matched by e-mail address (LDAP)."
+msgstr ""
+
+#: includes/sync.php:1330
+msgid "Setup"
+msgstr ""
+
+#: includes/sync.php:1332
+msgid "Install the same plugin version on <strong>both</strong> sites."
+msgstr ""
+
+#: includes/sync.php:1333
+msgid "On site A, generate a key and save it."
+msgstr ""
+
+#: includes/sync.php:1334
+msgid "On site B, enter the address of A and the <strong>same</strong> key; on A, enter the address of B."
+msgstr ""
+
+#: includes/sync.php:1335
+msgid "On both sites click “Test connection”, then activate."
+msgstr ""
+
+#: includes/sync.php:1345
+msgid "Synchronisation active"
+msgstr ""
+
+#: includes/sync.php:1351
+msgid "Name of this site"
+msgstr ""
+
+#: includes/sync.php:1353
+msgid "Appears in conflict copies, e.g. “report-konflikt-bern-….pdf”."
+msgstr ""
+
+#: includes/sync.php:1356
+msgid "Address of the partner site"
+msgstr ""
+
+#: includes/sync.php:1358
+msgid "This site:"
+msgstr ""
+
+#: includes/sync.php:1363
+msgid "Shared key"
+msgstr ""
+
+#: includes/sync.php:1366
+msgid "🔑 Generate"
+msgstr ""
+
+#: includes/sync.php:1368
+msgid "Identical on both sites. Keep it confidential – anyone who knows it can read all intranet data."
+msgstr ""
+
+#: includes/sync.php:1372
+msgid "What is synchronised?"
+msgstr ""
+
+#: includes/sync.php:1374
+msgid "Documents, news, form answers"
+msgstr ""
+
+#: includes/sync.php:1378
+msgid "Departments and department membership are not synchronised – the partner site cannot create roles or assign them to users. Create departments with the same names on both sites."
+msgstr ""
+
+#: includes/sync.php:1382
+msgid "Regular sync"
+msgstr ""
+
+#. translators: %d: number of minutes
+#: includes/sync.php:1385
+#, php-format
+msgid "every %d minute"
+msgid_plural "every %d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/sync.php:1388
+msgid "In addition, each site reports changes to the other immediately."
+msgstr ""
+
+#: includes/sync.php:1399
+msgid "🔌 Test connection"
+msgstr ""
+
+#: includes/sync.php:1404
+msgid "🔄 Sync now"
+msgstr ""
+
+#: includes/sync.php:1406
+msgid "Reset the file sync? The next run compares all files again. Nothing is deleted; different versions are kept as conflict copies."
+msgstr ""
+
+#: includes/sync.php:1409
+msgid "♻️ Reset file sync"
+msgstr ""
+
+#: includes/sync.php:1418
+msgid "Next regular sync:"
+msgstr ""
+
+#: includes/sync.php:1423
+msgid "No sync has run yet."
+msgstr ""
+
+#: includes/sync.php:1426
+msgid "Trigger"
+msgstr ""
+
+#: includes/sync.php:1426
+msgid "Taken over"
+msgstr ""
+
+#: includes/sync.php:1426
+msgid "Conflicts"
+msgstr ""
+
+#: includes/sync.php:1426
+msgid "Notes"
+msgstr ""
+
+#: includes/sync.php:1432
+msgid "posts deleted"
+msgstr ""
+
+#: includes/sync.php:1433
+msgid "files ("
+msgstr ""
+
+#: includes/sync.php:1434
+msgid "files removed"
+msgstr ""
+
+#: includes/sync.php:1435
+msgid "Departments/types"
+msgstr ""
+
+#: includes/sync.php:1441
+msgid "continuing …"
+msgstr ""
+
+#: includes/sync.php:1445
+msgid "errors"
+msgstr ""
+
+#: includes/sync.php:1456
+msgid "<strong>How syncing works:</strong> each site pulls the changes of the other. For posts the most recently changed version wins. If the same file was changed on both sites, the newer one wins – the other is kept as “…-konflikt-{site}-{date}”. A change wins over a deletion. Files deleted on the other site end up in the recycle bin here. For reliable syncing, set up a cron job on both servers for"
+msgstr ""
+
+#: includes/sync.php:1456
+msgid ". The interface uses the WordPress REST API ("
+msgstr ""
+
+#: includes/sync.php:1456
+msgid ") – security plugins must not block it."
+msgstr ""
+
+#: includes/templates.php:27 includes/templates.php:29
+msgid "Document templates"
+msgstr ""
+
+#: includes/templates.php:28
+msgid "Document template"
+msgstr ""
+
+#: includes/templates.php:30 includes/templates.php:489
+msgid "Edit template"
+msgstr ""
+
+#: includes/templates.php:169
+msgid "Who may use this template?"
+msgstr ""
+
+#: includes/templates.php:314 includes/templates.php:328 includes/templates.php:479
+msgid "You are not allowed to change this template."
+msgstr ""
+
+#: includes/templates.php:382
+msgid "Template saved."
+msgstr ""
+
+#: includes/templates.php:383
+msgid "Template deleted."
+msgstr ""
+
+#: includes/templates.php:384
+msgid "Sample templates created: letter, invoice and memo."
+msgstr ""
+
+#: includes/templates.php:390
+msgid "📄 Document templates"
+msgstr ""
+
+#: includes/templates.php:394
+msgid "Templates are frames for new documents. Write placeholders as {{Name}} – for example {{Customer}} or {{Project number}}. {{Datum}}, {{Benutzer}}, {{Abteilung}} and {{Titel}} are filled in automatically."
+msgstr ""
+
+#: includes/templates.php:398
+msgid "➕ New template"
+msgstr ""
+
+#: includes/templates.php:401
+msgid "✨ Create sample templates (letter, invoice, memo)"
+msgstr ""
+
+#: includes/templates.php:404
+msgid "← Back to the form"
+msgstr ""
+
+#: includes/templates.php:427
+msgid "No templates yet."
+msgstr ""
+
+#: includes/templates.php:430
+msgid "Template"
+msgstr ""
+
+#: includes/templates.php:432
+msgid "Visible for"
+msgstr ""
+
+#: includes/templates.php:433
+msgid "Placeholders"
+msgstr ""
+
+#: includes/templates.php:448
+msgid "📝 Use"
+msgstr ""
+
+#: includes/templates.php:453
+msgid "Delete this template?"
+msgstr ""
+
+#: includes/templates.php:490
+msgid "Placeholders: write {{Name}} in the text. {{Datum}}, {{Benutzer}}, {{Abteilung}} and {{Titel}} are filled in automatically, all others are asked for when a document is created."
+msgstr ""
+
+#: includes/templates.php:495
+msgid "Name of the template *"
+msgstr ""
+
+#: includes/templates.php:501
+msgid "Content"
+msgstr ""
+
+#: includes/templates.php:506
+msgid "💾 Save template"
+msgstr ""
+
+#: includes/templates.php:533
+msgid "Start from a template:"
+msgstr ""
+
+#: includes/templates.php:535
+msgid "— Empty document —"
+msgstr ""
+
+#: includes/templates.php:563
+msgid "Without type"
+msgstr ""
+
+#: includes/templates.php:570
+msgid "Use"
+msgstr ""
+
+#: includes/templates.php:573
+msgid "📄 Manage templates"
+msgstr ""
+
+#. translators: %s: template name
+#: includes/templates.php:617
+#, php-format
+msgid "New document from “%s”"
+msgstr ""
+
+#: includes/templates.php:627
+msgid "Date, user, department and title are filled in automatically."
+msgstr ""
+
+#: includes/templates.php:628
+msgid "Create document"
+msgstr ""
+
+#: includes/templates.php:692
+msgid "Your Company Ltd"
+msgstr ""
+
+#: includes/templates.php:693
+msgid "Sample Street 1 · 8000 Zurich"
+msgstr ""
+
+#: includes/templates.php:694
+msgid "Phone +41 00 000 00 00 · info@example.com · www.example.com"
+msgstr ""
+
+#: includes/templates.php:703
+msgid "Recipient"
+msgstr ""
+
+#: includes/templates.php:703 includes/templates.php:715
+msgid "Street"
+msgstr ""
+
+#: includes/templates.php:703 includes/templates.php:715
+msgid "Postcode and town"
+msgstr ""
+
+#: includes/templates.php:704
+msgid "Place"
+msgstr ""
+
+#: includes/templates.php:706
+msgid "Dear Sir or Madam"
+msgstr ""
+
+#: includes/templates.php:707 includes/templates.php:745
+msgid "Write your text here."
+msgstr ""
+
+#: includes/templates.php:708
+msgid "Kind regards"
+msgstr ""
+
+#: includes/templates.php:715
+msgid "Customer"
+msgstr ""
+
+#: includes/templates.php:716 includes/templates.php:751
+msgid "Invoice"
+msgstr ""
+
+#: includes/templates.php:717
+msgid "Invoice number:"
+msgstr ""
+
+#: includes/templates.php:717
+msgid "Invoice number"
+msgstr ""
+
+#: includes/templates.php:718
+msgid "Invoice date:"
+msgstr ""
+
+#: includes/templates.php:719
+msgid "Customer number:"
+msgstr ""
+
+#: includes/templates.php:719
+msgid "Customer number"
+msgstr ""
+
+#: includes/templates.php:720
+msgid "Payable by:"
+msgstr ""
+
+#: includes/templates.php:720
+msgid "Due date"
+msgstr ""
+
+#: includes/templates.php:724
+msgid "Item"
+msgstr ""
+
+#: includes/templates.php:724
+msgid "Quantity"
+msgstr ""
+
+#: includes/templates.php:724
+msgid "Price"
+msgstr ""
+
+#: includes/templates.php:724
+msgid "Amount"
+msgstr ""
+
+#: includes/templates.php:731
+msgid "Subtotal"
+msgstr ""
+
+#: includes/templates.php:732
+#, php-format
+msgid "VAT 8.1 %"
+msgstr ""
+
+#: includes/templates.php:733
+msgid "Total"
+msgstr ""
+
+#: includes/templates.php:734
+msgid "Payable within 30 days without deduction. Thank you for your order."
+msgstr ""
+
+#: includes/templates.php:736
+msgid "IBAN CH00 0000 0000 0000 0000 0 · VAT no. CHE-000.000.000"
+msgstr ""
+
+#: includes/templates.php:739 includes/templates.php:752
+msgid "Memo"
+msgstr ""
+
+#: includes/templates.php:740
+msgid "Date:"
+msgstr ""
+
+#: includes/templates.php:741
+msgid "Written by:"
+msgstr ""
+
+#: includes/templates.php:743
+msgid "Participants:"
+msgstr ""
+
+#: includes/templates.php:743
+msgid "Participants"
+msgstr ""
+
+#: includes/templates.php:744
+msgid "Subject:"
+msgstr ""
+
+#: includes/templates.php:747
+msgid "Internal"
+msgstr ""
+
+#: includes/templates.php:750
+msgid "Letter"
+msgstr ""
+
+#: includes/user-pages.php:62 includes/user-pages.php:123
+msgid "Employee:"
+msgstr ""
+
+#: includes/user-pages.php:201
+msgid "This user no longer exists."
+msgstr ""
+
+#: includes/user-pages.php:205
+msgid "This page is only visible to the employee it belongs to."
+msgstr ""
+
+#: includes/user-pages.php:290
+msgid "Files"
+msgstr ""
+
+#: includes/user-pages.php:299
+msgid "📄 Posts & documents"
+msgstr ""
+
+#: includes/user-pages.php:303
+msgid "+ New post / document"
+msgstr ""
+
+#: includes/user-pages.php:308
+msgid "No posts yet."
+msgstr ""
+
+#: includes/user-pages.php:355
+msgid "🗄️ Personal file store"
+msgstr ""
+
+#: includes/user-pages.php:358
+msgid "⚠️ Emergency access active. You are viewing the personal file store of"
+msgstr ""
+
+#: includes/user-pages.php:359
+msgid ". Access is time-limited and has been logged."
+msgstr ""
+
+#: includes/user-pages.php:362
+msgid "These files are only visible to you – administrators have no access either, unless they explicitly take over."
+msgstr ""
+
+#: includes/user-pages.php:390
+msgid "👤 My page"
+msgstr ""
+
+#: includes/user-pages.php:415
+msgid "The employee pages are not shared."
+msgstr ""
+
+#: includes/user-pages.php:426
+msgid "No employees found."
+msgstr ""
+
+#: includes/user-pages.php:434
+msgid "No department"
+msgstr ""
+
+#: includes/user-pages.php:463
+msgid "A page is created automatically for every department and every user. Missing pages can be generated here at any time."
+msgstr ""
+
+#: includes/user-pages.php:472
+msgid "🏢 Department pages"
+msgstr ""
+
+#: includes/user-pages.php:486 includes/user-pages.php:514
+msgid "Open page"
+msgstr ""
+
+#: includes/user-pages.php:497
+msgid "👤 User pages"
+msgstr ""
+
+#: includes/user-pages.php:499
+msgid "Visibility:"
+msgstr ""
+
+#: includes/user-pages.php:499
+msgid "All employees see the profiles"
+msgstr ""
+
+#: includes/user-pages.php:499
+msgid "Only the user + admins"
+msgstr ""
+
+#: includes/user-pages.php:500
+msgid "– can be changed in the “Settings” tab.<br> Administrators have no access to the <strong>personal file store</strong>. Emergency access in the <strong>📂 Folders</strong> tab."
+msgstr ""
+
+#: includes/user-pages.php:503
+msgid "Personal folder"
+msgstr ""
+
+#: includes/user-pages.php:523
+msgid "Access taken over"
+msgstr ""
+
+#: includes/user-roles.php:21
+msgid "RIICT Intranet – Departments"
+msgstr ""
+
+#: includes/user-roles.php:27
+msgid "No departments yet. Go to <strong>RIICT Intranet → Settings</strong>."
+msgstr ""
+
+#: includes/user-roles.php:37
+msgid "Departments are assigned as additional roles. The main role is kept."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid " Formula(s) referring to other sheets or unknown functions were applied as values."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid " Image(s) in an unsupported format (e.g. EMF/WMF) were omitted."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid " columns applied."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid " for the whole text element"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid " rows applied."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid " was skipped."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "+ Add item"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "+ Bullet list"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "+ Column"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "+ Image"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "+ New slide"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "+ Row"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "+ Text box"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Align left"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Align right"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "An image in "
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Apply"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Apply number format, alignment and color of this cell to the whole column (without header)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "AutoSum: sum of the numbers above (or to the left)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Basic"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Border"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Bring selected object to front"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Bullet list"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Bulleted list"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Cell"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Choose icon"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Clean up pasted formatting"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Clear formatting"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Click a circle to change its icon. Use “+ Add item” or the ✕ next to an item to extend or shorten the list."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Click in the list and press Enter to add more items."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Click to insert an image"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Code is stored unchanged as text. Tab indents. Press Enter in an empty last line to end the block."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Color"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Column "
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Column to the left"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Column to the right"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Columns"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Default"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Delete column"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Delete row"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Delete rows"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Delete selected object (Del)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Divider"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Drag to resize"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Duplicate"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Edit"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Edit content"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Element"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Enter code…"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Enter heading"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Enter list item – press Enter for more items"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Enter text…"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Font size"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Formula"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Group list"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Header background"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Header row"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Header text"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Heading 1"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Heading 2"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Heading 3"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Heading 4"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Height"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Icon color"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Increase indent"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert bullet list"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert column to the right"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert element"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert link"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert link (Ctrl+K)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert page break"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert rectangle"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert row below"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert text box"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Integer"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Layout"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "List"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Media"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "No"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "No color"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "No content fields are available for this element."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "No content yet"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "No matching element"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "No tab stops – the Tab key advances by 12.5 mm."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Number 0.00"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Number format"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Numbered list"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Object"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Object: fill"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Object: vertical text"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Open file: Word (.docx), Excel (.xlsx, .csv) or PowerPoint (.pptx)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Open the elements and choose one — tap to insert it, or drag it onto the page with the mouse."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Paragraph style"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Percent"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Please choose an image in JPG, PNG, GIF or WebP format."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Please click in a text paragraph first."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Please enter an address with http:// or https://."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Please select text first."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Presentation from this slide (full screen)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Presentation title"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Quote"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Reading file …"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Remove cell color"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Remove item"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Remove link"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Remove tab stop"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Removes foreign fonts, sizes, colors and nested markup — paragraphs, lists, bold/italic and links are preserved."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Replace the current content with the Word document?"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Replace the current content with the presentation?"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Resize"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Row"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Row above"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Row below"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Rows"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Search elements…"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Send selected object to back"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Sheet “"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Show slides as presentation (full screen)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Show/hide elements"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Size"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Slide"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Spacer"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Tab moves to the next cell; in the last cell a new row is created. Tables copied from Excel or Word are distributed across the cells."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Table"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "The Office functions are not loaded."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "The Word document could not be opened: "
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "The file contains no data."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "The file could not be opened: "
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "The image could not be read."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "The presentation contains no slides."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "The source below the quote is optional and only appears when filled in."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "This document does not contain any slides yet. Insert a slide via “Elements → Slide” or open a PowerPoint file."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "This format is not supported (.xlsx, .csv or .pptx)."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Tip: you can also drag an image file directly onto the page. Change its size in the “Style” tab or with the handle at the bottom right of the image."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Title and content"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Title only"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Undo (Ctrl+Z)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Value or =SUM(B2:B5)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Width"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "With header row"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Yes"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Yes / No"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "not a valid .docx file"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "not a valid .docx file (save older .doc files as .docx in Word first)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Σ Sum"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "“: only the first "
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "• Bullet list"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "→ whole column"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "− Column"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "− Row"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "▶ Present from here"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "⬆ To front"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "⬇ To back"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "🗑 Object"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Bold (Ctrl+B)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Button"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Font color"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Highlight"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Image"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Italic (Ctrl+I)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Link (Ctrl+K)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Page break"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Redo (Ctrl+Shift+Z)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Short description"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Strikethrough"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Subscript"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Superscript"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Tab stops are available in text elements."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Underline (Ctrl+U)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Back to editing"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Choose image from computer…"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Choose image…"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Enter quote…"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert image by URL…"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert image from computer"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Insert new slide after this one"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Paste image URL:"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Preview: this is how the content will look"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Source (optional)"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Tab stops <small>(measured from the left text edge, in mm)</small>"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Two contents"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Write directly in the text block. Text pasted from Word, e-mails or websites is simplified automatically: paragraphs, lists, bold, italic and links remain, foreign fonts, sizes and colors are removed."
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "drop elements here"
+msgstr ""
+
+#: includes/fpb-i18n.php
+#. translators: %s is the name of an editor element.
+msgid "Add %s"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Button text"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "Clean up"
+msgstr ""
+
+#: includes/fpb-i18n.php
+msgid "https://… or e-mail"
+msgstr ""
+
+#. translators: %d: number of unread mails.
+#: includes/mail.php:2432
+msgid "%d new Mails"
+msgstr ""
+
+#: includes/chat.php:355
+msgid "Cannot chat with yourself."
+msgstr ""
+
+#: includes/chat.php:429 includes/mail.php:1053
+msgid "Chat contacts"
+msgstr ""
+
+#. translators: %s: name of the chat partner.
+#: includes/chat.php:436
+msgid "Chat with %s"
+msgstr ""
+
+#: includes/chat.php:432 includes/mail.php:1059
+msgid "Choose a person to start chatting."
+msgstr ""
+
+#: includes/chat.php:430 includes/mail.php:1058
+msgid "Conversation"
+msgstr ""
+
+#: includes/mail.php:2406
+msgid "E-Mail (new Mails)"
+msgstr ""
+
+#: includes/mail.php:1039
+msgid "Mail and chat"
+msgstr ""
+
+#: includes/chat.php:438
+msgid "Message too long."
+msgstr ""
+
+#: includes/chat.php:431
+msgid "No users available."
+msgstr ""
+
+#: includes/chat.php:437
+msgid "Please enter a message."
+msgstr ""
+
+#: includes/chat.php:435 includes/mail.php:1055
+msgid "Search people …"
+msgstr ""
+
+#: includes/chat.php:405
+msgid "The message could not be saved."
+msgstr ""
+
+#: includes/chat.php:433
+msgid "Write a message …"
+msgstr ""
+
+#. translators: %s: subject of a new e-mail.
+#: includes/mail.php:2455
+msgid "↳ %s"
+msgstr ""
+
+#: includes/chat.php:434
+msgid "➤ Send"
+msgstr ""
+
+#: includes/mail.php:1041
+msgid "💬 Chat"
+msgstr ""
+
+#: includes/fpb-editor.php:306
+msgid "Style"
+msgstr ""
+
+#: includes/chat.php:1065
+msgid "%d members"
+msgstr ""
+
+#: includes/chat.php:1051 includes/mail.php:1061
+msgid "Choose a person or group to start chatting."
+msgstr ""
+
+#: includes/mail.php:1213
+msgid "Create folder"
+msgstr ""
+
+#: includes/chat.php:1062
+msgid "Create group"
+msgstr ""
+
+#: includes/chat.php:711
+msgid "File store not available."
+msgstr ""
+
+#: includes/mail.php:1215
+msgid "Folder name"
+msgstr ""
+
+#: includes/chat.php:1068 includes/mail.php:1081
+msgid "From the computer"
+msgstr ""
+
+#: includes/chat.php:1069 includes/mail.php:1082
+msgid "From the file store"
+msgstr ""
+
+#: includes/chat.php:663 includes/chat.php:1060 includes/chat.php:1063 includes/fpb-i18n.php:77
+msgid "Group"
+msgstr ""
+
+#: includes/chat.php:663 includes/chat.php:1063
+msgid "Group name"
+msgstr ""
+
+#: includes/chat.php:663
+msgid "Group name too long."
+msgstr ""
+
+#: includes/chat.php:1064 includes/chat.php:1065
+msgid "Members"
+msgstr ""
+
+#: includes/mail.php:1214
+msgid "Parent folder"
+msgstr ""
+
+#: includes/chat.php:666 includes/chat.php:1067
+msgid "Please choose at least one member."
+msgstr ""
+
+#: includes/mail.php:1218 includes/mail.php:1678
+msgid "Please enter a folder name."
+msgstr ""
+
+#: includes/chat.php:660 includes/chat.php:1066
+msgid "Please enter a group name."
+msgstr ""
+
+#: includes/chat.php:982 includes/chat.php:1056
+msgid "Please enter a message or attach a file."
+msgstr ""
+
+#: includes/chat.php:1071 includes/mail.php:1216 includes/mail.php:1218 includes/mail.php:1244
+msgid "Root"
+msgstr ""
+
+#: includes/chat.php:681
+msgid "The group could not be saved."
+msgstr ""
+
+#: includes/chat.php:887 includes/chat.php:924
+msgid "This file type cannot be attached."
+msgstr ""
+
+#: includes/mail.php:1217 includes/mail.php:1690
+msgid "This folder already exists."
+msgstr ""
+
+#: includes/mail.php:1219 includes/mail.php:1686
+msgid "Too many folders."
+msgstr ""
+
+#: includes/chat.php:669
+msgid "Too many members."
+msgstr ""
+
+#: includes/mail.php:1216
+msgid "Top level"
+msgstr ""
+
+#: includes/chat.php:737 includes/chat.php:967
+msgid "You are not a member of this conversation."
+msgstr ""
+
+#: includes/backend-users.php:194 includes/backend-users.php:196 includes/chat.php:572 includes/custom-login.php:162 includes/custom-login.php:277 includes/folder-system.php:1439 includes/fpb-i18n.php:211 includes/fpb-i18n.php:214 includes/frontend-admin.php:128 includes/mail-imap.php:181 includes/mail.php:247 includes/mail.php:506 includes/mail.php:743 includes/mail.php:849 includes/mail.php:875 includes/mail.php:910 includes/mail.php:951 includes/mail.php:1026 includes/mail.php:1068 includes/mail.php:1228 includes/mail.php:1235 includes/mail.php:1238 includes/mail.php:1251 includes/mail.php:1322 includes/mail.php:2257 includes/mail.php:2532 includes/mail.php:2967
+msgid "e-mail"
+msgstr ""
+
+#: includes/chat.php:1072
+msgid "↑ Up"
+msgstr ""
+
+#: includes/mail.php:1212
+msgid "＋ New folder"
+msgstr ""
+
+#: includes/chat.php:1061
+msgid "＋ New group"
+msgstr ""
+
+#: includes/mail.php:1210
+msgid "💾 Save mail in the file store"
+msgstr ""
+
+#: includes/mail.php
+msgid "Open in tab"
+msgstr ""
+
+#: includes/mail.php
+msgid "Close tab"
+msgstr ""
+
+#: includes/mail.php
+msgid "%d selected"
+msgstr ""
+
+#: includes/mail.php
+msgid "Select all"
+msgstr ""
+
+#: includes/mail.php
+msgid "Clear selection"
+msgstr ""
+
+#: includes/mail.php
+msgid "Delete selected"
+msgstr ""
+
+#: includes/mail.php
+msgid "Move selected to …"
+msgstr ""
+
+#: includes/mail.php
+msgid "Delete the selected messages permanently?"
+msgstr ""
+
+#: includes/mail.php
+msgid "Mark as read"
+msgstr ""
+
+#: includes/mail.php
+msgid "Undo"
+msgstr ""
+
+#: includes/mail.php
+msgid "%1$d moved to %2$s."
+msgstr ""
+
+#: includes/mail.php
+msgid "The action has been undone."
+msgstr ""
+
+#: includes/mail.php
+msgid "Deleted permanently."
+msgstr ""
+
+#: includes/mail.php
+msgid "No archive folder found."
+msgstr ""
+
+#: includes/mail.php
+msgid "Unread only"
+msgstr ""
+
+#: includes/mail.php
+msgid "🗑 Empty trash"
+msgstr ""
+
+#: includes/mail.php
+msgid "🗑 Empty junk"
+msgstr ""
+
+#: includes/mail.php
+msgid "Delete all messages in this folder permanently?"
+msgstr ""
+
+#: includes/mail.php
+msgid "%d messages deleted permanently."
+msgstr ""
+
+#: includes/mail.php
+msgid "Searching all folders"
+msgstr ""
+
+#: includes/mail.php
+msgid "🖨 Print"
+msgstr ""
+
+#: includes/mail.php
+msgid "💾 Save draft"
+msgstr ""
+
+#: includes/mail.php
+msgid "Edit draft"
+msgstr ""
+
+#: includes/mail.php
+msgid "Draft saved: %s"
+msgstr ""
+
+#: includes/mail.php
+msgid "Attachments are not saved in drafts."
+msgstr ""
+
+#: includes/mail.php
+msgid "🏖 Absence"
+msgstr ""
+
+#: includes/mail.php
+msgid "Absence note"
+msgstr ""
+
+#: includes/mail.php
+msgid "Absence note active"
+msgstr ""
+
+#: includes/mail.php
+msgid "From (date)"
+msgstr ""
+
+#: includes/mail.php
+msgid "Until (date)"
+msgstr ""
+
+#: includes/mail.php
+msgid "Subject of the absence note"
+msgstr ""
+
+#: includes/mail.php
+msgid "Text of the absence note"
+msgstr ""
+
+#: includes/mail.php
+msgid "While the note is active, everyone who writes to this mailbox automatically gets this reply (at most once per sender and 4 days)."
+msgstr ""
+
+#: includes/mail.php
+msgid "The absence note has been saved."
+msgstr ""
+
+#: includes/mail.php
+msgid "Search subject, sender, recipient, text …"
+msgstr ""
+
+#: includes/mail.php
+msgid "All folders"
+msgstr ""
+
+#: includes/mail.php
+msgid "Virtual folders cannot be emptied."
+msgstr ""
+
+#: includes/mail.php
+msgid "Only the trash and the junk folder can be emptied."
+msgstr ""
+
+#: includes/mail.php
+msgid "Out of office"
+msgstr ""
+
+#: includes/mail.php
+msgid "Thank you for your message. I am absent and will answer as soon as possible."
+msgstr ""
+
+#: includes/mail.php
+msgid "RIICT mail absence check (15 minutes)"
+msgstr ""
+
+#: includes/mail.php
+msgid "The message was deleted permanently."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Search the intranet …"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "No results."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Searching …"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Person"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "More new posts …"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Nothing new."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "new chat messages"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "new e-mails"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "New for me"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Mark all as seen"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Keyboard shortcuts"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Next / previous message (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Reply (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Reply to all (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Forward (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Archive (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Only unread messages (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Print the opened message (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Jump to the search field (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Delete the opened/selected message (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Undo the last move or delete (e-mail client)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Show this overview"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Close dialogs and overlays"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "New in the intranet: %s"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "A new post has been published in the intranet:"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Open post"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "New posts in the intranet of the last 24 hours for %s:"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "New in the intranet (%s)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "The code is not valid. Please try again."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Login protection"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Please enter the current code of your authenticator app."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Trust this device for 30 days"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "The login protection is active now."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "The login protection has been switched off."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "At least one code was not valid. Please try again."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "All trusted devices have been forgotten."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "🔐 Login protection (2FA)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "The protection is active: besides your password, a code from your authenticator app is asked on every login (trusted devices: 30 days)."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Switch off the protection"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Forget all trusted devices"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Scan the following data with an authenticator app (e.g. Google Authenticator) or enter the code manually. Then enter two current codes to switch the protection on."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Open on this device"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Code 1"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Code 2 (a little later)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Switch on the protection"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "If you lose your device, an administrator can switch the protection off in your WordPress profile."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "RIICT login protection"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Switch off (reset for lockout)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "The employee has to set up the authenticator app again."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Files moved."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Files deleted."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "The ZIP file could not be created (no file selected or ZIP is not available on the server)."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "%d skipped (no permission or not found)."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "This link is no longer valid."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Link expired"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Target folder"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Move"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Download as ZIP"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Share link"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "selected"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Delete the selected files?"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Please select at least one file."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Share file"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Create link"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Copy"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Copied."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Revoke"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "unlimited"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Expires:"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "1 day"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "7 days"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "30 days"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Anyone with this link can download the file – without logging in."
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Notification for new posts"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "E-mail immediately"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Daily overview (one mail per day)"
+msgstr ""
+
+#: includes/core.php includes/post-mails.php includes/totp.php includes/folder-system.php includes/settings.php includes/sidebar-user.php
+msgid "Employees who may see a new post get an e-mail with a link (sent by WordPress)."
+msgstr ""
+
+msgid "Trusted devices: %d."
+msgid_plural "Trusted devices: %d."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d file processed."
+msgid_plural "%d files processed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "%s is part of the Pro license of RIICT Intranet."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "With a Pro license you unlock e-mail, chat, extended file store, Office preview, drawings, sync and notification mails."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Get the Pro license"
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "The Pro license expires on %s. Please renew in time, otherwise the Pro features will be locked."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Pro license active: %1$d seats, valid until %2$s."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "The Pro license has expired. The Pro features are locked – please renew the license."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "This license was issued for another website. The Pro features are locked."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "No valid Pro license. Community edition: posts, templates, forms, file store, login protection (2FA)."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "The e-mail client is part of the Pro license."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Chat is part of the Pro license."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Site synchronisation is part of the Pro license."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "This feature is part of the Pro license."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Share links are part of the Pro license of RIICT Intranet."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Pro license"
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "License"
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Community edition (free): posts, templates, forms, file store, login protection (2FA). The Pro license additionally unlocks the e-mail client, chat, extended file store (snapshots, batch, share links), Office preview, drawings, synchronisation and notification mails."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "License key"
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Paste the license key you received. It is verified offline against the domain of this installation."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Save and verify"
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "Get your Pro license at %s."
+msgstr ""
+
+#: includes/edition.php includes/settings.php includes/folder-system.php includes/mail.php includes/chat.php includes/sync.php
+msgid "The license has been saved and verified."
+msgstr ""
+
+#: includes/edition.php includes/settings.php
+msgid "With a Pro license you unlock the e-mail client, chat, batch actions and share links in the file store, and notification mails for new posts."
+msgstr ""
+
+#: includes/edition.php includes/settings.php
+msgid "No valid Pro license. Community edition: posts, templates, forms, file store incl. versions and preview, drawings, synchronisation and login protection (2FA)."
+msgstr ""
+
+#: includes/edition.php includes/settings.php
+msgid "Community edition (free): posts, templates, forms, file store incl. daily snapshots, recycle bin, file preview, drawings and synchronisation, login protection (2FA). The Pro license additionally unlocks the e-mail client, chat, batch actions and share links in the file store, and notification mails for new posts."
+msgstr ""

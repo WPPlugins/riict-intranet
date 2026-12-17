@@ -1,0 +1,297 @@
+/* RIICT Intranet – e-mail client ([riict_mail]) */
+
+.riict-mail-wrap { max-width: none; }
+.riict-mail {
+    --m-border: #e2e5ea;
+    --m-muted: #64748b;
+    --m-hover: #f3f4f6;
+    --m-active: #e8f0fe;
+    --m-accent: var(--riict-btn-action-bg, #2563eb);
+    position: relative;
+    border: 1px solid var(--m-border);
+    border-radius: 10px;
+    background: #fff;
+    color: #1c1d21;
+    font-size: 14px;
+    overflow: hidden;
+}
+.riict-mail button { font: inherit; }
+
+/* bar */
+.riict-mail-bar { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--m-border); background: #fafbfc; flex-wrap: wrap; }
+.riict-mail-bar .riict-new-post-btn { margin: 0; padding: 8px 16px; font-size: 14px; border: 0; cursor: pointer; }
+.riict-mail-search { flex: 1 1 220px; min-width: 160px; padding: 8px 10px; border: 1px solid var(--m-border); border-radius: 6px; font-size: 14px; }
+.riict-mail-refresh { border: 1px solid var(--m-border); background: #fff; border-radius: 6px; width: 36px; height: 36px; cursor: pointer; font-size: 18px; line-height: 1; }
+.riict-mail-who { color: var(--m-muted); font-size: 13px; }
+.riict-mail-account { font-size: 13px; text-decoration: none; }
+
+/* three panes */
+.riict-mail-main { display: grid; grid-template-columns: 210px minmax(260px, 360px) 1fr; height: min(78vh, 900px); min-height: 480px; }
+.riict-mail-folders { border-right: 1px solid var(--m-border); overflow-y: auto; padding: 6px 0; background: #fafbfc; }
+.riict-mail-folder { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; border: 0; background: none; padding: 7px 10px; cursor: pointer; color: inherit; border-radius: 0; }
+.riict-mail-folder:hover { background: var(--m-hover); }
+.riict-mail-folder.is-active { background: var(--m-active); font-weight: 600; }
+.riict-mail-folder.is-drop { outline: 2px dashed var(--m-accent); outline-offset: -3px; }
+.riict-mail-folder-name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.riict-mail-badge { background: var(--m-accent); color: #fff; border-radius: 999px; font-size: 11px; padding: 1px 7px; font-weight: 600; }
+
+.riict-mail-list { border-right: 1px solid var(--m-border); overflow-y: auto; }
+.riict-mail-row { padding: 9px 12px; border-bottom: 1px solid #f0f1f3; cursor: pointer; border-left: 3px solid transparent; }
+.riict-mail-row:hover { background: var(--m-hover); }
+.riict-mail-row.is-active { background: var(--m-active); border-left-color: var(--m-accent); }
+.riict-mail-row.is-unread .riict-mail-row-who, .riict-mail-row.is-unread .riict-mail-row-subject { font-weight: 700; }
+.riict-mail-row.is-unread { border-left-color: #93c5fd; }
+.riict-mail-row-top { display: flex; justify-content: space-between; gap: 8px; }
+.riict-mail-row-who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.riict-mail-row-meta { display: flex; gap: 5px; color: var(--m-muted); font-size: 12px; white-space: nowrap; align-items: center; }
+.riict-mail-flag { color: #dc2626; }
+.riict-mail-row-subject { color: #334155; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-top: 2px; }
+.riict-mail-pager { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; color: var(--m-muted); font-size: 12px; }
+.riict-mail-loading, .riict-mail-empty { padding: 24px; color: var(--m-muted); text-align: center; }
+
+/* reading pane */
+.riict-mail-read { overflow-y: auto; display: flex; flex-direction: column; min-width: 0; }
+.riict-mail-tools { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px; border-bottom: 1px solid var(--m-border); position: sticky; top: 0; background: #fff; z-index: 2; }
+.riict-mail-btn { border: 1px solid var(--m-border); background: #fff; border-radius: 6px; padding: 5px 10px; cursor: pointer; font-size: 13px; color: #1f2937; }
+.riict-mail-btn:hover { background: var(--m-hover); }
+.riict-mail-btn.is-danger { color: #b91c1c; }
+.riict-mail-btn.is-primary { background: var(--m-accent); border-color: var(--m-accent); color: #fff; }
+.riict-mail-btn:disabled { opacity: .5; cursor: default; }
+.riict-mail-back { display: none; }
+.riict-mail-move { border: 1px solid var(--m-border); border-radius: 6px; padding: 4px 6px; font-size: 13px; background: #fff; }
+.riict-mail-head { padding: 14px 16px 6px; }
+.riict-mail-subject { font-size: 20px; margin: 0 0 8px; line-height: 1.3; }
+.riict-mail-meta { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0; font-size: 13px; }
+.riict-mail-meta dt { color: var(--m-muted); }
+.riict-mail-meta dd { margin: 0; word-break: break-word; }
+.riict-mail-remote { margin: 6px 16px; padding: 8px 12px; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 6px; font-size: 13px; }
+.riict-mail-atts { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 16px; }
+.riict-mail-att { display: flex; align-items: center; gap: 8px; border: 1px solid var(--m-border); border-radius: 8px; padding: 6px 10px; background: #fafbfc; font-size: 13px; }
+.riict-mail-att-name { font-weight: 600; text-decoration: none; }
+.riict-mail-att-size { color: var(--m-muted); font-size: 12px; }
+.riict-mail-link { border: 0; background: none; color: var(--m-accent); cursor: pointer; padding: 0 2px; font-size: 13px; text-decoration: underline; }
+.riict-mail-link:disabled { color: #9ca3af; text-decoration: none; cursor: default; }
+.riict-mail-frame { width: 100%; border: 0; min-height: 160px; flex: 0 0 auto; }
+
+/* compose */
+html.riict-mail-composing { overflow: hidden; }
+.riict-mail-compose { position: fixed; inset: 0; z-index: 99990; background: rgba(15, 23, 42, .45); display: flex; align-items: flex-start; justify-content: center; padding: max(3vh, 48px) 12px 3vh; overflow-y: auto; }
+.riict-mail-compose[hidden] { display: none; }
+.riict-mail-compose-form { background: #fff; border-radius: 10px; width: min(1100px, 100%); box-shadow: 0 20px 50px rgba(0,0,0,.3); display: flex; flex-direction: column; }
+.riict-mail-compose-head { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid #e2e5ea; font-size: 16px; }
+.riict-mail-x { border: 0; background: none; font-size: 18px; cursor: pointer; }
+.riict-mail-fields { padding: 8px 16px 0; }
+.riict-mail-fields label { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #f0f1f3; padding: 4px 0; color: #64748b; font-size: 13px; }
+.riict-mail-fields label[hidden] { display: none; }
+.riict-mail-fields input { flex: 1; border: 0; padding: 7px 4px; font-size: 14px; outline: none; color: #1c1d21; background: transparent; }
+.riict-mail-compose-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 16px; }
+.riict-mail-compose-tools .riict-doc-download-btn { padding: 6px 12px; font-size: 13px; border: 0; cursor: pointer; }
+.riict-mail-template { padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; max-width: 280px; }
+.riict-mail-attach-list { list-style: none; margin: 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.riict-mail-attach-list li { background: #f3f4f6; border-radius: 999px; padding: 3px 6px 3px 10px; font-size: 13px; display: flex; align-items: center; gap: 4px; }
+.riict-mail-editor { padding: 8px 16px; }
+.riict-mail-compose-foot { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-top: 1px solid #e2e5ea; }
+.riict-mail-compose-foot .riict-new-post-btn { margin: 0; border: 0; cursor: pointer; }
+.riict-mail-status { color: #64748b; }
+
+/* dialogs */
+.riict-mail-dialog { position: fixed; inset: 0; z-index: 99995; background: rgba(15, 23, 42, .45); display: flex; align-items: center; justify-content: center; padding: 12px; }
+.riict-mail-dialog-box { background: #fff; border-radius: 10px; width: min(560px, 100%); max-height: 86vh; overflow: auto; padding: 18px; box-shadow: 0 20px 50px rgba(0,0,0,.3); }
+.riict-mail-dialog-box h3 { margin: 0 0 10px; font-size: 17px; }
+.riict-mail-crumbs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; font-size: 13px; }
+.riict-mail-store { border: 1px solid #e2e5ea; border-radius: 8px; max-height: 50vh; overflow: auto; }
+.riict-mail-store-row { display: flex; align-items: center; gap: 4px; padding: 7px 10px; border-bottom: 1px solid #f0f1f3; font-size: 14px; cursor: pointer; }
+.riict-mail-store-row small { color: #64748b; }
+.riict-mail-dialog-foot { display: flex; gap: 8px; justify-content: flex-end; margin-top: 14px; }
+.riict-mail-field { display: block; margin-bottom: 10px; font-size: 13px; }
+.riict-mail-field > span { display: block; color: #64748b; margin-bottom: 3px; }
+.riict-mail-field input, .riict-mail-field select { width: 100%; padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; }
+.riict-mail-field label input { width: auto; }
+
+.riict-mail-toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 99999; background: #0f5132; color: #fff; padding: 10px 16px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.25); font-size: 14px; max-width: 90vw; }
+.riict-mail-toast.is-error { background: #991b1b; }
+.riict-mail-toast a { color: #fff; text-decoration: underline; margin-left: 6px; }
+.riict-mail-toast-action { margin-left: 10px; border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; border-radius: 5px; padding: 2px 8px; cursor: pointer; font: inherit; font-weight: 700; }
+.riict-mail-toast-action:hover { background: rgba(255,255,255,.12); }
+.riict-mail-toast[hidden] { display: none; }
+
+.riict-mail-setup { max-width: 560px; }
+
+/* narrow screens: list or message */
+@media (max-width: 900px) {
+    .riict-mail-main { grid-template-columns: 1fr; height: auto; min-height: 0; }
+    .riict-mail-folders { display: flex; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--m-border); padding: 0; }
+    .riict-mail-folder { width: auto; white-space: nowrap; padding: 8px 12px !important; }
+    .riict-mail-list { border-right: 0; max-height: 70vh; }
+    .riict-mail-read { display: none; }
+    .riict-mail.show-read .riict-mail-list, .riict-mail.show-read .riict-mail-folders { display: none; }
+    .riict-mail.show-read .riict-mail-read { display: flex; }
+    .riict-mail-back { display: inline-block; }
+    .riict-mail-who { display: none; }
+    .riict-mail-compose { padding: 0; }
+    .riict-mail-compose-form { border-radius: 0; min-height: 100%; }
+}
+
+/* 5.1: several mailboxes, own servers, signature choice */
+.riict-mail-boxes { border: 1px solid var(--m-border); border-radius: 6px; padding: 7px 8px; font-size: 13px; background: #fff; max-width: 260px; }
+.riict-mail-sigsel { padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; max-width: 240px; }
+.riict-mail-from { color: #475569 !important; }
+.riict-mail-serverbox { border: 1px solid #e2e5ea; border-radius: 8px; padding: 8px 14px 12px; margin: 0 0 14px; }
+.riict-mail-serverbox legend { font-weight: 600; padding: 0 6px; }
+.riict-mail-manual[hidden], .riict-mail-sig-own[hidden] { display: none; }
+.riict-mail-srvrow { display: grid; grid-template-columns: 1fr 90px 130px; gap: 8px; }
+.riict-mail-srvrow input, .riict-mail-srvrow select { width: 100%; padding: 8px; box-sizing: border-box; }
+.riict-mail-setup { max-width: 760px; }
+@media (max-width: 600px) { .riict-mail-srvrow { grid-template-columns: 1fr 1fr; } }
+
+/* 5.2.0: Outlook-inspired refinements, tabs, virtual folders and chat */
+.riict-mail { --m-shade: #f5f8fc; --m-line: #dbe3ee; }
+.riict-mail-bar { gap: 8px; }
+.riict-mail-bar .riict-new-post-btn { box-shadow: 0 1px 2px rgba(15, 23, 42, .12); }
+.riict-mail-tabs { display: flex; gap: 2px; padding: 6px 12px 0; background: var(--m-shade); border-bottom: 1px solid var(--m-line); }
+.riict-mail-tab { position: relative; display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; color: #475569; font-size: 13px; font-weight: 600; padding: 9px 14px 11px; border-radius: 6px 6px 0 0; cursor: pointer; }
+.riict-mail-tab:hover { background: #eaf0f8; color: #1e293b; }
+.riict-mail-tab.is-active { background: #fff; color: var(--m-accent); box-shadow: inset 0 -2px 0 var(--m-accent); }
+.riict-chat-tab-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--m-accent); color: #fff; font-size: 11px; font-weight: 700; }
+.riict-chat-tab-badge[hidden] { display: none; }
+.riict-mail-view-chat[hidden], .riict-mail-view-mail[hidden] { display: none !important; }
+.riict-mail-anchor { display: block; scroll-margin-top: 24px; }
+
+.riict-mail-folders { background: var(--m-shade); }
+.riict-mail-folders-title { display: flex; align-items: center; justify-content: space-between; padding: 8px 12px 6px; color: #7c8a9d; font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+.riict-mail-folder-add { border: 0; background: transparent; color: var(--m-accent); font-size: 16px; line-height: 1; cursor: pointer; padding: 0 4px; }
+.riict-mail-folder { border-radius: 5px; margin: 0 6px 2px; width: calc(100% - 12px); }
+.riict-mail-folder.is-virtual { color: #334155; }
+.riict-mail-folder.is-active { box-shadow: inset 3px 0 0 var(--m-accent); }
+.riict-mail-row { padding: 10px 14px; }
+.riict-mail-row.is-unread { background: #f8fbff; }
+.riict-mail-row.is-unread .riict-mail-row-subject::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: var(--m-accent); vertical-align: 1px; }
+.riict-mail-row-who { color: #263344; font-weight: 600; }
+.riict-mail-row-subject { color: #475569; }
+.riict-mail-read { background: #fff; }
+.riict-mail-tools { background: #fbfcfe; border-bottom-color: var(--m-line); }
+.riict-mail-head { border-bottom: 1px solid #f0f2f6; }
+.riict-mail-subject { color: #172033; font-weight: 650; }
+
+/* chat tab */
+.riict-mail-view-chat { display: grid; grid-template-columns: 290px minmax(280px, 1fr); height: min(78vh, 900px); min-height: 480px; }
+.riict-chat-people { display: flex; flex-direction: column; min-width: 0; border-right: 1px solid var(--m-border); background: var(--m-shade); }
+.riict-chat-people-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px 4px; font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #7c8a9d; }
+.riict-chat-group-add { border: 0; background: transparent; color: var(--m-accent); font-size: 16px; line-height: 1; cursor: pointer; padding: 0 4px; }
+.riict-chat-search { margin: 6px 10px 8px; padding: 8px 10px; border: 1px solid var(--m-line); border-radius: 6px; font-size: 13px; background: #fff; box-sizing: border-box; width: calc(100% - 20px); }
+.riict-chat-people-list { flex: 1; overflow-y: auto; }
+.riict-chat-person { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 12px; border: 0; border-left: 3px solid transparent; background: none; text-align: left; cursor: pointer; color: inherit; }
+.riict-chat-person:hover { background: #eaf0f8; }
+.riict-chat-person.is-active { background: #fff; border-left-color: var(--m-accent); }
+.riict-chat-person.is-group .riict-chat-avatar { background: #e7f0e9; color: #256b3a; font-size: 15px; }
+.riict-chat-person-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.riict-chat-person-top { display: flex; justify-content: space-between; gap: 6px; }
+.riict-chat-person-name { font-weight: 600; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.riict-chat-person-time, .riict-chat-person-last { color: var(--m-muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.riict-chat-avatar { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 50%; background: #dbe7f6; color: #294b78; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; overflow: hidden; }
+.riict-chat-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.riict-chat-avatar.is-small { width: 26px; height: 26px; font-size: 10px; }
+.riict-chat-thread { display: flex; flex-direction: column; min-width: 0; background: #fff; }
+.riict-chat-head { display: flex; align-items: center; gap: 10px; padding: 10px 16px; border-bottom: 1px solid var(--m-border); background: #fbfcfe; }
+.riict-chat-head-name { font-size: 14px; }
+.riict-chat-head-meta { color: var(--m-muted); font-size: 12px; }
+.riict-chat-messages { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; background: #f8fafc; }
+.riict-chat-message { display: flex; align-items: flex-end; gap: 8px; max-width: 82%; }
+.riict-chat-message.is-mine { margin-left: auto; flex-direction: row-reverse; }
+.riict-chat-bubble { background: #fff; border: 1px solid var(--m-line); border-radius: 12px 12px 12px 3px; padding: 8px 11px; box-shadow: 0 1px 1px rgba(15, 23, 42, .04); min-width: 0; }
+.riict-chat-message.is-mine .riict-chat-bubble { background: #e8f0fe; border-color: #cbdcf8; border-radius: 12px 12px 3px 12px; }
+.riict-chat-sender { color: var(--m-accent); font-size: 11px; font-weight: 700; margin-bottom: 2px; }
+.riict-chat-text { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.45; }
+.riict-chat-atts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.riict-chat-att { display: inline-block; padding: 4px 8px; border: 1px solid #cbdcf8; border-radius: 6px; background: #f5f9ff; color: #1a4f9c; font-size: 12px; text-decoration: none; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.riict-chat-att:hover { background: #e8f0fe; }
+.riict-chat-time { color: var(--m-muted); font-size: 11px; text-align: right; margin-top: 3px; }
+.riict-chat-empty { padding: 24px; color: var(--m-muted); text-align: center; }
+.riict-chat-messages .riict-chat-empty { margin: auto; }
+.riict-chat-form { display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding: 10px 14px 14px; border-top: 1px solid var(--m-border); }
+.riict-chat-input { flex: 1; resize: vertical; min-height: 44px; max-height: 160px; padding: 10px 12px; border: 1px solid var(--m-line); border-radius: 8px; font: inherit; font-size: 13px; box-sizing: border-box; }
+.riict-chat-form-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.riict-chat-attach { padding: 6px 10px; font-size: 12px; }
+.riict-chat-send { white-space: nowrap; margin-left: auto; }
+.riict-chat-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.riict-chat-chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 6px; border-radius: 6px; background: #eef4ff; color: #23508f; font-size: 12px; max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.riict-chat-chip.is-store { background: #eaf6ec; color: #256b3a; }
+.riict-chat-chip-x { border: 0; background: transparent; color: inherit; cursor: pointer; font-size: 14px; line-height: 1; padding: 0 2px; }
+.riict-chat-field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; font-size: 13px; }
+.riict-chat-field input { padding: 8px 10px; border: 1px solid var(--m-line); border-radius: 6px; font: inherit; }
+.riict-chat-members-title { font-size: 12px; font-weight: 700; color: #7c8a9d; margin-bottom: 4px; }
+.riict-chat-members { max-height: 180px; overflow-y: auto; border: 1px solid var(--m-line); border-radius: 6px; padding: 6px; margin-bottom: 10px; }
+.riict-chat-member { display: flex; align-items: center; gap: 6px; padding: 3px; font-size: 13px; }
+.riict-chat-store-item { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+
+@media (max-width: 900px) {
+    .riict-mail-view-chat { grid-template-columns: 1fr; height: auto; min-height: 0; }
+    .riict-chat-people { border-right: 0; border-bottom: 1px solid var(--m-border); max-height: 40vh; }
+    .riict-chat-people-list { display: flex; flex-wrap: wrap; overflow-x: auto; }
+    .riict-chat-person { width: auto; min-width: 190px; border-left: 0; border-bottom: 2px solid transparent; }
+    .riict-chat-person.is-active { border-left-color: transparent; border-bottom-color: var(--m-accent); }
+    .riict-chat-thread { min-height: 420px; }
+    .riict-chat-messages { max-height: 52vh; }
+}
+
+/* 5.2: selecting several messages and opening messages in tabs */
+.riict-mail-row { display: flex; align-items: flex-start; gap: 8px; }
+.riict-mail-row-body { flex: 1; min-width: 0; }
+.riict-mail-check { flex: 0 0 auto; margin: 3px 0 0; width: 15px; height: 15px; accent-color: var(--m-accent); cursor: pointer; }
+.riict-mail-row.is-selected { background: #eef4ff; }
+.riict-mail-row.is-selected.is-active { background: #e3edff; }
+.riict-mail-row-tab { border: 0; background: none; color: var(--m-muted); cursor: pointer; font-size: 14px; line-height: 1; padding: 0 2px; opacity: .45; }
+.riict-mail-row:hover .riict-mail-row-tab, .riict-mail-row-tab:focus-visible { opacity: 1; }
+
+.riict-mail-selbar { position: sticky; top: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; background: #eef4ff; border-bottom: 1px solid var(--m-line); }
+.riict-mail-selall { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: #334155; cursor: pointer; }
+.riict-mail-selall input { accent-color: var(--m-accent); }
+.riict-mail-selcount { font-size: 12px; font-weight: 700; color: #1e3a8a; }
+.riict-mail-selbar .riict-mail-move { max-width: 190px; }
+.riict-mail-selact { padding: 3px 7px; font-size: 13px; line-height: 1.2; color: #334155; background: #fff; border-color: #c7d7f5; }
+.riict-mail-selact:hover { background: #dbe8ff; }
+.riict-mail-selclear { border: 0; background: none; color: #475569; cursor: pointer; font-size: 15px; line-height: 1; padding: 2px 4px; }
+
+@media (max-width: 900px) {
+    .riict-mail-selbar { gap: 5px; padding: 6px 8px; }
+    .riict-mail-selact { padding: 2px 5px; }
+    .riict-mail-selbar .riict-mail-move { max-width: 150px; }
+}
+
+/* 5.4.0: unread filter, empty trash/junk, all-folders search, drafts */
+.riict-mail-all-label { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: #475569; white-space: nowrap; cursor: pointer; }
+.riict-mail-all-label input { accent-color: var(--m-accent); margin: 0; }
+.riict-mail-vacation-btn.is-active { background: #dbe8ff; border-color: #93c5fd; }
+.riict-mail-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 6px 12px; background: #fbfcfe; border-bottom: 1px solid var(--m-line); }
+.riict-mail-tool { padding: 3px 9px; font-size: 13px; line-height: 1.3; color: #334155; background: #fff; border: 1px solid #c7d7f5; border-radius: 5px; cursor: pointer; }
+.riict-mail-tool:hover { background: #eef4ff; }
+.riict-mail-tool.is-on { background: #dbe8ff; border-color: #93c5fd; color: #1e3a8a; font-weight: 600; }
+.riict-mail-tool.is-danger:hover { background: #fee2e2; border-color: #fca5a5; color: #b91c1c; }
+.riict-mail-tools-note { font-size: 12px; color: var(--m-muted); }
+.riict-mail-row-folder { max-width: 110px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; color: #1e3a8a; background: #e8eef7; border: 1px solid #dbe5f1; border-radius: 4px; padding: 0 5px; }
+.riict-mail-draft { color: #b45309; font-size: 12px; }
+.riict-mail-field textarea { width: 100%; padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; font-size: 14px; resize: vertical; box-sizing: border-box; }
+.riict-mail-check-label { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #1c1d21; }
+.riict-mail-check-label input { width: auto; accent-color: var(--m-accent); }
+.riict-mail-vac-hint { margin: 4px 0 0; font-size: 12px; color: var(--m-muted); }
+
+@media (max-width: 900px) {
+    .riict-mail-tools { gap: 5px; padding: 5px 8px; }
+    .riict-mail-tool { padding: 2px 6px; font-size: 12px; }
+}
+
+.riict-mail-msg-tabs { display: flex; gap: 2px; padding: 6px 10px 0; background: #e8eef7; border-bottom: 1px solid var(--m-line); overflow-x: auto; }
+.riict-mail-msg-tabs[hidden] { display: none; }
+.riict-mail-msg-tab { display: inline-flex; align-items: center; gap: 2px; flex: 0 0 auto; max-width: 260px; background: #dbe5f1; border: 1px solid transparent; border-bottom: 0; border-radius: 6px 6px 0 0; color: #475569; }
+.riict-mail-msg-tab:hover { background: #eef4ff; color: #1e293b; }
+.riict-mail-msg-tab.is-active { background: #fff; color: var(--m-accent); box-shadow: inset 0 -2px 0 var(--m-accent); }
+.riict-mail-msg-tab-label { border: 0; background: none; color: inherit; font: inherit; font-size: 13px; font-weight: 600; padding: 8px 4px 9px 10px; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+.riict-mail-msg-tab.is-home .riict-mail-msg-tab-label, .riict-mail-msg-tab.is-home > span { padding: 8px 12px 9px; }
+.riict-mail-msg-tab-x { border: 0; background: none; color: #64748b; font-size: 14px; line-height: 1; padding: 4px 8px 6px 2px; cursor: pointer; border-radius: 0 6px 0 0; }
+.riict-mail-msg-tab-x:hover { background: #f1f5f9; color: #b91c1c; }
+.riict-mail-main.is-tabbed { grid-template-columns: 1fr; }
+.riict-mail-main.is-tabbed .riict-mail-folders,
+.riict-mail-main.is-tabbed .riict-mail-list { display: none; }
+.riict-mail-main.is-tabbed .riict-mail-read { display: flex; }
+.riict-mail-main.is-tabbed .riict-mail-back { display: inline-block; }
+

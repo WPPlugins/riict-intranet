@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "policy": "reviewed-release-only",
+  "note": "Vendor files are pinned. Replace them only in a new plugin release after API, checksum and license review. No runtime update.",
+  "checked_on": "2026-11-25",
+  "libraries": [
+    {
+      "id": "libredwg-web",
+      "version": "0.7.17",
+      "source": "https://github.com/mlightcad/libredwg-web",
+      "license": "GPL-3.0-or-later",
+      "license_file": "assets/vendor/libredwg/COPYING.txt",
+      "license_markers": [
+        "GNU GENERAL PUBLIC LICENSE",
+        "Version 3, 29 June 2007"
+      ],
+      "api": {
+        "entry": "assets/vendor/libredwg/libredwg-web.js",
+        "markers": [
+          "async function createModule",
+          "var LibreDwg = class",
+          "static async create(filepath)",
+          "libredwg-web.wasm"
+        ],
+        "used_by": "assets/js/drawio.js"
+      },
+      "files": [
+        {
+          "path": "assets/vendor/libredwg/libredwg-web.js",
+          "bytes": 425930,
+          "sha256": "e717099003b35a083e792c1e6eaa7e68a9d2d35471e340ba40f177342a8c6777"
+        },
+        {
+          "path": "assets/vendor/libredwg/libredwg-web.wasm",
+          "bytes": 10816837,
+          "sha256": "2bd963e881cfa08d645e1c869f31ca7ae3e47552276c29e41829cd84250e301a"
+        },
+        {
+          "path": "assets/vendor/libredwg/COPYING.txt",
+          "bytes": 35147,
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        }
+      ]
+    },
+    {
+      "id": "docx-preview",
+      "version": "0.4.1",
+      "source": "https://github.com/VolodymyrBaydalka/docxjs",
+      "license": "Apache-2.0",
+      "license_file": "assets/vendor/office/LICENSE-docx-preview.txt",
+      "license_markers": [
+        "Apache License",
+        "Version 2.0, January 2004"
+      ],
+      "api": {
+        "entry": "assets/vendor/office/docx-preview.js",
+        "markers": [
+          "async function renderAsync",
+          "import JSZip from \"./jszip.js\";",
+          "docx-preview <https://github.com/VolodymyrBaydalka/docxjs>"
+        ],
+        "used_by": "assets/js/viewer.js"
+      },
+      "files": [
+        {
+          "path": "assets/vendor/office/docx-preview.js",
+          "bytes": 131825,
+          "sha256": "f15fc234dbf9ac9c17e6beada1bd61ea4d247e4c578b11efcfbb152a643fb325"
+        },
+        {
+          "path": "assets/vendor/office/LICENSE-docx-preview.txt",
+          "bytes": 11357,
+          "sha256": "0ed0b35bd10cb0d990fbecf7f1e05d113d785dfbbef8332e139fc10b84a4c3d7"
+        }
+      ]
+    },
+    {
+      "id": "jszip",
+      "version": "3.10.1",
+      "source": "https://github.com/Stuk/jszip",
+      "license": "MIT OR GPL-3.0-or-later",
+      "license_file": "assets/vendor/office/LICENSE-jszip.md",
+      "license_markers": [
+        "JSZip is dual licensed",
+        "The MIT License",
+        "GPLv3"
+      ],
+      "api": {
+        "entry": "assets/vendor/office/jszip.js",
+        "markers": [
+          "JSZip v3.10.1",
+          "version = \"3.10.1\"",
+          "loadAsync",
+          "JSZip = e()"
+        ],
+        "used_by": "assets/js/viewer.js, assets/js/office-lite.js, assets/fpb/fpb-office.js, assets/fpb/fpb-word.js"
+      },
+      "files": [
+        {
+          "path": "assets/vendor/office/jszip.js",
+          "bytes": 153399,
+          "sha256": "b8a22eddf753b4f854361a89c21e6b6dd3e52d068a663ee704c6e867e712ecd9"
+        },
+        {
+          "path": "assets/vendor/office/LICENSE-jszip.md",
+          "bytes": 33753,
+          "sha256": "566c953c6090b1218ca6217dd7359d45dde46581968586dc607d59a78af6a9c4"
+        }
+      ]
+    }
+  ]
+}

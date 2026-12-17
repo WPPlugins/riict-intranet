@@ -1,0 +1,19 @@
+/* RIICT Intranet – "new mails" entries added to the external account card.
+ * Only styles links created by includes/mail.php; the account card itself is
+ * not changed. */
+
+.rac-card .rac-nav-link[href*="#riict-mail-new"] {
+	font-weight: 700;
+}
+
+.rac-card .rac-nav-link[href*="riict_mail_uid="] {
+	padding-top: 5px;
+	padding-bottom: 5px;
+	font-size: 12px;
+	opacity: .92;
+}
+
+.rac-card .rac-nav-link[href*="riict_mail_uid="] .rac-nav-label {
+	white-space: normal;
+	line-height: 1.3;
+}
