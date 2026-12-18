@@ -113,7 +113,10 @@ function riict_license_check( $key ) {
 		$out['reason'] = 'invalid';
 		return $out;
 	}
-	if ( 'pro' !== (string) ( $data['plan'] ?? '' ) ) {
+	// 'full' is accepted as an alias for 'pro': the License Center generic
+	// workflow issues Intranet keys with plan 'full' by default.
+	$plan = (string) ( $data['plan'] ?? '' );
+	if ( 'pro' !== $plan && 'full' !== $plan ) {
 		$out['reason'] = 'wrong_plan';
 		return $out;
 	}
@@ -125,6 +128,7 @@ function riict_license_check( $key ) {
 	$nbf = ! empty( $data['nbf'] ) ? strtotime( $data['nbf'] . ' 00:00:00' ) : 0;
 	if ( $nbf && $now < $nbf ) {
 		$out['reason'] = 'not_yet';
+		$out['data']   = $data;
 		return $out;
 	}
 	$exp = ! empty( $data['exp'] ) ? strtotime( $data['exp'] . ' 23:59:59' ) : 0;
@@ -272,6 +276,34 @@ function riict_license_banner() {
 		return array(
 			'text'  => __( 'This license was issued for another website. The Pro features are locked.', 'riict-intranet' ),
 			'level' => 'error',
+		);
+	}
+	if ( 'unknown_key' === $status['reason'] ) {
+		return array(
+			'text'  => __( 'This key does not belong to RIICT Intranet (prefix or key ID mismatch). The Pro features remain locked.', 'riict-intranet' ),
+			'level' => 'error',
+		);
+	}
+	if ( 'invalid' === $status['reason'] ) {
+		return array(
+			'text'  => __( 'The license key is invalid (signature check failed). The Pro features remain locked.', 'riict-intranet' ),
+			'level' => 'error',
+		);
+	}
+	if ( 'wrong_plan' === $status['reason'] ) {
+		return array(
+			'text'  => __( 'This key was issued for a different product or plan. The Pro features remain locked.', 'riict-intranet' ),
+			'level' => 'error',
+		);
+	}
+	if ( 'not_yet' === $status['reason'] ) {
+		return array(
+			'text'  => sprintf(
+				/* translators: %s: first valid date */
+				__( 'This license key is not valid until %s.', 'riict-intranet' ),
+				isset( $status['data']['nbf'] ) ? date_i18n( get_option( 'date_format' ), strtotime( $status['data']['nbf'] ) ) : ''
+			),
+			'level' => 'warn',
 		);
 	}
 	return array(

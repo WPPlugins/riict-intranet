@@ -1,5 +1,13 @@
 == RIICT Intranet – Changelog ==
 
+= 5.0.2 =
+* License check: keys with plan 'full' issued by the RIICT License Center for RIICT Intranet (prefix RII2, e.g. 'RIICT Intranet Full') are now accepted as Pro. Previously such keys were rejected as wrong plan although signature, domain and expiry were valid.
+* No data changes: an already entered 'full' key unlocks the Pro features immediately after updating – no new key needed.
+
+= 5.0.1 =
+* License activation: saving a key now reports the actual verification result. Invalid, expired, wrong-site, wrong-plan or foreign keys show the specific reason in the license status instead of only the Community notice.
+* No data loss when switching editions: entering a Pro key unlocks the features in place; replacing the plugin files likewise keeps all options, posts, users and file-store data (see the FAQ entry in readme.txt).
+
 = 5.0.0 =
 * New: document templates with placeholders ({{Name}}; {{Datum}}, {{Benutzer}}, {{Abteilung}} and {{Titel}} are filled in automatically), assigned to a type, department and visibility; sample templates for a letter, an invoice and a memo are included.
 * New: Word-like editor – formatting bar, tab stops with ruler, header and footer, page breaks, calculating tables with formulas (also in English), number formats and AutoSum, slides with full-screen presentation, and opening Word (.docx), Excel (.xlsx/.csv) and PowerPoint (.pptx) files directly in the editor.

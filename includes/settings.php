@@ -378,7 +378,8 @@ function riict_process_settings() {
         $key = preg_replace( '/\s+/', '', $key );
         update_option( 'riict_license_key', $key );
         riict_license_flush();
-        $msg = 'license_saved';
+        $lic = riict_license_status();
+        $msg = ! empty( $lic['ok'] ) ? 'license_saved' : 'license_rejected';
     }
 
     elseif ( $action === 'generate_pages' ) {
@@ -540,6 +541,7 @@ function riict_render_settings_page() {
     $messages = array(
         'pages_saved'     => __( 'Pages saved.', 'riict-intranet' ),
         'license_saved'   => __( 'The license has been saved and verified.', 'riict-intranet' ),
+        'license_rejected' => __( 'The license key was saved, but it is not valid. The Pro features remain locked – please see the reason in the license status below.', 'riict-intranet' ),
         'pages_generated' => __( 'Missing pages and folders have been created.', 'riict-intranet' ),
         'abt_added'   => __( 'Department created.', 'riict-intranet' ),
         'abt_deleted' => __( 'Department deleted.', 'riict-intranet' ),

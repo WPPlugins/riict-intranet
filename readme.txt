@@ -4,7 +4,7 @@ Tags: intranet, document management, file manager, departments, access control
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 5.0.0
+Stable tag: 5.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -153,6 +153,10 @@ Yes – drag it onto the file browser or use "Choose folder". The folder structu
 
 Yes. All CSS classes use the prefix `riict-` and can be overridden in the theme.
 
+= How do I upgrade from Community to Pro – do I lose data? =
+
+No. Community and Pro are the same plugin, and all your data (posts, settings, users, the file store under uploads/riict and the mailboxes) stays untouched either way. Recommended: keep the Community installation from WordPress.org and simply enter the Pro license key under Settings & documentation → License. The Pro features unlock immediately – no file replacement, no data change – and the status then shows "Pro license active" with seats and expiry date. A key is issued for the exact domain of the installation (without www), so use the key for your live domain; a key for a test domain is rejected and the status shows the reason. If you prefer the Pro ZIP from RIICT instead: back up the site first, upload the ZIP over the existing plugin (do not delete the plugin or its folder first) and enter the key right afterwards – until then the extended features stay locked, but your data and settings remain intact. After a license expires, the Pro features lock again and unlock again as soon as a valid key is entered; the Community features keep working throughout. Never uninstall or delete the plugin just to switch editions.
+
 == External services ==
 
 This plugin connects to the following external services. All JavaScript libraries for the file preview are included in the plugin; files are always read from your own server.
@@ -193,6 +197,14 @@ These libraries are pinned, not auto-updated: version, license, API markers and 
 6. Frontend admin panel.
 
 == Changelog ==
+
+= 5.0.2 =
+* License check: keys with plan 'full' issued by the RIICT License Center for RIICT Intranet (prefix RII2, e.g. 'RIICT Intranet Full') are now accepted as Pro. Previously such keys were rejected as wrong plan although signature, domain and expiry were valid.
+* No data changes: an already entered 'full' key unlocks the Pro features immediately after updating – no new key needed.
+
+= 5.0.1 =
+* License activation: saving a key now reports the actual verification result. Invalid, expired, wrong-site, wrong-plan or foreign keys show the specific reason in the license status instead of only the Community notice.
+* No data loss when switching editions: entering a Pro key unlocks the features in place; replacing the plugin files likewise keeps all options, posts, users and file-store data (see the FAQ entry in readme.txt).
 
 = 5.0.0 =
 * New: document templates with placeholders ({{Name}}; {{Datum}}, {{Benutzer}}, {{Abteilung}} and {{Titel}} are filled in automatically), assigned to a type, department and visibility; sample templates for a letter, an invoice and a memo are included.

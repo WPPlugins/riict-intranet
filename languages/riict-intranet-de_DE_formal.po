@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: RIICT Intranet 5.0.0\n"
+"Project-Id-Version: RIICT Intranet 5.0.2\n"
 "Report-Msgid-Bugs-To: https://rineichen.ch\n"
 "POT-Creation-Date: 2026-11-05 08:28+0000\n"
 "PO-Revision-Date: 2026-11-29 12:00+0000
@@ -6000,3 +6000,23 @@ msgstr "Keine gültige Pro-Lizenz. Community-Edition: Beiträge, Vorlagen, Formu
 #: includes/edition.php includes/settings.php
 msgid "Community edition (free): posts, templates, forms, file store incl. daily snapshots, recycle bin, file preview, drawings and synchronisation, login protection (2FA). The Pro license additionally unlocks the e-mail client, chat, batch actions and share links in the file store, and notification mails for new posts."
 msgstr "Community-Edition (kostenlos): Beiträge, Vorlagen, Formulare, Dateiablage inkl. täglicher Snapshots, Papierkorb, Dateivorschau, Zeichnungen und Synchronisation, Login-Schutz (2FA). Die Pro-Lizenz schaltet zusätzlich den E-Mail-Client, Chat, Batch-Aktionen und Freigabelinks in der Dateiablage sowie Benachrichtigungs-Mails für neue Beiträge frei."
+
+#: includes/edition.php includes/settings.php
+msgid "The license key was saved, but it is not valid. The Pro features remain locked – please see the reason in the license status below."
+msgstr "Der Lizenzschlüssel wurde gespeichert, ist aber nicht gültig. Die Pro-Funktionen bleiben gesperrt – bitte den Grund im Lizenzstatus unten prüfen."
+
+#: includes/edition.php includes/settings.php
+msgid "This key does not belong to RIICT Intranet (prefix or key ID mismatch). The Pro features remain locked."
+msgstr "Dieser Schlüssel gehört nicht zu RIICT Intranet (Präfix oder Schlüsselkennung stimmt nicht). Die Pro-Funktionen bleiben gesperrt."
+
+#: includes/edition.php includes/settings.php
+msgid "The license key is invalid (signature check failed). The Pro features remain locked."
+msgstr "Der Lizenzschlüssel ist ungültig (Signaturprüfung fehlgeschlagen). Die Pro-Funktionen bleiben gesperrt."
+
+#: includes/edition.php includes/settings.php
+msgid "This key was issued for a different product or plan. The Pro features remain locked."
+msgstr "Dieser Schlüssel wurde für ein anderes Produkt oder einen anderen Plan ausgestellt. Die Pro-Funktionen bleiben gesperrt."
+
+#: includes/edition.php includes/settings.php
+msgid "This license key is not valid until %s."
+msgstr "Dieser Lizenzschlüssel ist erst ab dem %s gültig."
